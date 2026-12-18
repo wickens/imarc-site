@@ -1,6 +1,6 @@
 # iMarc Admin
 
-`iMarc Admin` is a Blazor Server admin UI for editing `wickens/imarc-site`.
+`iMarc Admin` is a Blazor Server admin UI for editing a blog repository backed by git.
 
 It assumes access is controlled outside the app, using Apache Basic Auth on the Pi plus WireGuard access to your home LAN.
 

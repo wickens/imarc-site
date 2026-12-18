@@ -29,13 +29,13 @@ Before these checks, make sure:
 - `Admin:BlogRepoPath` points at a clean service-owned clone
 - the Pi can push to GitHub with the configured deploy key
 - Apache is reverse-proxying to `http://127.0.0.1:5005`
-- Apache Basic Auth is enabled for `admin.imarc.co.uk`
+- Apache Basic Auth is enabled for your internal admin hostname, for example `admin.example.test`
 - your WireGuard clients can reach the Pi's LAN IP
 
 ### Create a post
 
 1. Connect to WireGuard.
-2. Open `http://admin.imarc.co.uk`.
+2. Open your internal admin hostname, for example `http://admin.example.test`.
 3. Confirm the browser prompts for Basic Auth credentials.
 4. Enter the `htpasswd` username and password.
 5. Create a new post.
@@ -108,7 +108,7 @@ Before these checks, make sure:
 
 1. Confirm `http://127.0.0.1:5005` is reachable locally on the Pi.
 2. Confirm `/healthz` remains reachable for liveness checks.
-3. Confirm `http://admin.imarc.co.uk` prompts for Basic Auth credentials.
+3. Confirm your internal admin hostname prompts for Basic Auth credentials.
 4. On iPhone or iPad, browse around after logging in and note whether Safari still re-prompts after reconnects or tab restores; occasional repeats are expected with HTTP Basic Auth.
 5. Confirm the app is reachable over WireGuard only after successful Basic Auth.
 6. Confirm port `5005` is not exposed directly on the LAN or internet.

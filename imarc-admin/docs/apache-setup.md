@@ -3,6 +3,8 @@
 Use Apache on the Raspberry Pi as the only exposed web server for `imarc-admin`.
 The app itself should stay bound to `127.0.0.1:5005`.
 
+In the examples below, replace placeholder values such as `admin.example.test` and `editor` with your own hostname and username.
+
 ## Required modules
 
 Enable:
@@ -26,7 +28,7 @@ sudo systemctl restart apache2
 Create a local password file with a single admin user:
 
 ```bash
-sudo htpasswd -c /etc/apache2/.htpasswd-imarc-admin marc
+sudo htpasswd -c /etc/apache2/.htpasswd-imarc-admin editor
 sudo chown root:www-data /etc/apache2/.htpasswd-imarc-admin
 sudo chmod 640 /etc/apache2/.htpasswd-imarc-admin
 ```
@@ -35,11 +37,11 @@ Use a different username if you prefer; Apache only needs a valid user in the fi
 
 ## Virtual host
 
-Example vhost for `admin.imarc.co.uk` over plain HTTP:
+Example vhost for `admin.example.test` over plain HTTP:
 
 ```apache
 <VirtualHost *:80>
-    ServerName admin.imarc.co.uk
+    ServerName admin.example.test
 
     <Location />
         AuthType Basic
@@ -83,14 +85,14 @@ After the new `imarc-admin` build is deployed and healthy on `127.0.0.1:5005`:
 2. Enable the Apache modules.
 3. Add the vhost.
 4. Reload Apache.
-5. Visit `http://admin.imarc.co.uk` while on WireGuard.
+5. Visit `http://admin.example.test` while on WireGuard.
 6. Confirm the browser shows a Basic Auth prompt before loading the app.
 
 ## Network model
 
 - `imarc-admin` listens only on `127.0.0.1:5005`
 - Apache listens on the Pi's LAN IP
-- WireGuard clients reach Apache using `http://admin.imarc.co.uk`
+- WireGuard clients reach Apache using your chosen internal admin hostname such as `http://admin.example.test`
 - Apache Basic Auth is the only application-facing auth layer
 - no direct access to port `5005` should be allowed from the LAN or internet
 

@@ -1,161 +1,113 @@
-# iMarc Site Agent Notes
+# AGENT.md
 
-This repository is Marc Wickens' personal blog at [www.imarc.co.uk](https://www.imarc.co.uk). It is a small Eleventy site with hand-authored Markdown content, a lightweight custom theme, a few utility templates, and a GitHub Actions deploy pipeline.
+## Purpose
 
-## What this site is
+This repository contains the `iMarc` website and a separate admin tool used to edit and publish blog content.
+Use this file as the quick-start guide before making changes.
 
-- Primary purpose: a personal technology blog with long-form posts, a simple chronological archive, a gear page, a projects page, and a few bespoke/static pages.
-- Stack: Eleventy 3, Nunjucks templates, Markdown content, RSS plugin, Luxon date formatting, a little vanilla JS.
-- Tone/design: deliberately simple, content-first, mostly single-column, minimal chrome, magenta accent, system-style typography with Fira Sans/Fira Mono loaded from Google Fonts.
+## Project Overview
 
-## Source of truth
+- Root project: an Eleventy 3 static site.
+- Nested project: `imarc-admin/`, a Blazor Server admin app for editing posts in a separate managed clone of this repo.
+- Primary content model: Markdown posts with YAML front matter under `src/posts/`.
+- Primary output: generated static site in `_site/`.
 
-When changing the live site, the main source files are:
+## Root Site Architecture
 
-- `src/posts/*.md`: blog posts. These are the main content body of the site.
-- `src/pages/*.md`: standalone pages such as `/gear/`, `/projects/`, `/riseley/`, and redirects/holding pages like `/about/`.
-- `src/_includes/base.njk`: global page shell, header/footer, nav, search box, GoatCounter analytics, compare slider JS include.
-- `src/_includes/post.njk`: post wrapper layout.
-- `.eleventy.js`: collections, filters, passthrough copies, Markdown config, and the custom image-compare shortcode.
-- `static/`: CSS, JS, favicon, and a standalone `aboutmarc.html` page that is copied through directly.
-- `uploads/`: local copy of WordPress-era media, published as `/wp-content/uploads/...`.
+- `src/posts/*.md`: blog posts. These are the main content source.
+- `src/pages/*.md`: standalone pages such as About and Projects.
+- `src/_includes/base.njk`: global page shell, navigation, metadata, GoatCounter script, shared assets.
+- `src/_includes/post.njk`: default post layout.
+- `src/index.njk`: paginated home page using `collections.posts`.
+- `src/archive.njk`: full archive page.
+- `src/search/index.njk`: client-side search UI.
+- `src/search-index.json.njk`: generated search index consumed by the search page.
+- `src/feed.njk` and `src/sitemap.njk`: RSS and sitemap generation.
+- `src/tags.njk`: tag archive generation.
+- `src/_data/site.js` and `src/_data/metadata.json`: site-wide title, description, and canonical URL data.
+- `.eleventy.js`: Eleventy configuration, Markdown setup, passthrough copies, filters, collections, and shortcodes.
+- `static/`: static assets such as CSS, JS, images, and icon files.
+- `uploads/`: media files copied through to `/wp-content/uploads`.
+- `scripts/`: one-off maintenance and migration scripts, including the WordPress import script.
 
-Generated output should not be treated as source:
+## Important Eleventy Behaviors
 
-- `_site/` is the default local Eleventy output directory.
-- GitHub Actions deploys from `public/`, not `_site/`, by invoking Eleventy with `--output=public`.
+- Posts are collected from `src/posts/**/*.md` and sorted newest first.
+- Post permalinks are computed in `src/posts/posts.11tydata.js` as `/{yyyy}/{MM}/{dd}/{slug}/` unless front matter already defines `permalink`.
+- Markdown uses `markdown-it` with raw HTML enabled and footnotes support.
+- `uploads/` is published as `/wp-content/uploads`.
+- `static/` is copied through unchanged.
+- The custom paired `{% compare %}` shortcode turns two Markdown images into a before/after slider.
+- Search is entirely static: the JSON index is generated at build time and filtered client-side in the browser.
 
-## Build and run
+## Content Conventions
 
-- `npm run dev`: runs Eleventy in serve mode.
-- `npm run build`: builds to `_site/`.
-- `npm run migrate`: converts the legacy WordPress XML export to Markdown.
-- `npm run rebuild`: reruns migration, then rebuilds.
+- Treat existing post URLs as stable. Be careful when changing `date`, `slug`, or explicit `permalink`.
+- Existing posts are single Markdown files in `src/posts/`; there are no per-post folders in source.
+- Front matter commonly includes `title`, `date`, `slug`, `layout`, `excerpt`, `categories`, `tags`, and sometimes legacy keys such as `wordpress_id`.
+- Preserve unknown front matter keys unless there is a good reason to remove them.
+- Media referenced in posts should use `/wp-content/uploads/...` paths, not raw `uploads/...` paths.
 
-Dependencies show this is a mostly static build:
+## Commands
 
-- `@11ty/eleventy`
-- `@11ty/eleventy-plugin-rss`
-- `date-fns`, `luxon`
-- `fast-xml-parser`, `turndown`, `slugify`, `node-fetch`
-- `markdown-it` with `markdown-it-footnote`
+From the repo root:
 
-## Content model
+- `npm run dev`: start Eleventy in serve mode.
+- `npm run build`: build the static site into `_site/`.
+- `npm run migrate`: convert a WordPress export to Markdown using `scripts/wp-export-to-md.js`.
+- `npm run rebuild`: rerun migration and then rebuild the site.
 
-Posts generally look like:
+From `imarc-admin/`:
 
-- `title`
-- `date`
-- `permalink`
-- `slug`
-- `categories`
-- optional `tags`
-- `layout: post.njk`
-- `excerpt`
+- `dotnet run --project src/ImarcAdmin/ImarcAdmin.csproj`: run the admin UI locally.
+- `dotnet run --project tests/ImarcAdmin.Specs/ImarcAdmin.Specs.csproj`: run the lightweight offline specs.
 
-Pages generally use:
+## Admin App Overview
 
-- `layout: base.njk`
-- an explicit `permalink`
-- long-form Markdown or inline HTML
+The admin app is not the public site. It is an internal editing tool that works against a separate clean clone of the blog repo.
 
-The homepage (`src/index.njk`) paginates the `posts` collection 10 at a time and renders full post content, not just excerpts. The archive page (`src/archive.njk`) lists every post in reverse chronological order.
+- `imarc-admin/src/ImarcAdmin/Program.cs`: app startup, DI, static routes, health endpoint, temp upload routes, preview asset routes.
+- `imarc-admin/src/ImarcAdmin/Services/GitContentRepository.cs`: core workflow for listing, loading, publishing, and deleting posts via git.
+- `imarc-admin/src/ImarcAdmin/Services/FrontMatterService.cs`: parse and serialize post front matter while preserving unknown fields.
+- `imarc-admin/src/ImarcAdmin/Services/PostEditorStateService.cs`: slug and permalink editing behavior.
+- `imarc-admin/src/ImarcAdmin/Services/TempUploadService.cs`: staged upload handling before publish.
+- `imarc-admin/src/ImarcAdmin/Services/MarkdownPreviewService.cs`: live preview rendering and staged upload rewriting.
+- `imarc-admin/src/ImarcAdmin/Pages/PostEditor.razor`: main editing UI.
+- `imarc-admin/src/ImarcAdmin/appsettings.json`: production-style defaults for the managed clone path and push behavior.
+- `imarc-admin/src/ImarcAdmin/appsettings.Development.json`: local development overrides. In development, pushing is disabled.
 
-Current content footprint when this file was written:
+## Admin App Rules
 
-- about 143 posts in `src/posts`
-- 8 Markdown pages in `src/pages`
+- The managed clone must be clean before the admin app will operate.
+- The app refreshes from `origin/main` before listing posts, opening a post, publishing, or deleting.
+- Publishing and deleting are blocked if the repo head changed after the editor was opened.
+- New posts are saved as `src/posts/<slug>.md` in the managed clone.
+- Uploaded images are staged temporarily, then committed into `uploads/YYYY/MM/` on publish.
+- Do not point the admin app at this working repository unless you explicitly want it acting as the managed clone.
 
-## Eleventy behavior
+## Safe Editing Guidance
 
-Important bits from `.eleventy.js`:
+- Prefer editing source files under `src/`, `static/`, `scripts/`, and `imarc-admin/src/`.
+- Do not edit `_site/`; it is generated.
+- Do not edit `imarc-admin/bin/`, `imarc-admin/obj/`, or `node_modules/`; they are generated.
+- Be cautious with large-scale search/replace in posts because canonical URLs, excerpts, and old media paths matter.
+- If changing shared layout or CSS, check both normal pages and post pages.
+- If changing permalink logic, verify archive pages, tag pages, RSS, sitemap, and search still point to valid URLs.
+- If changing admin serialization or editor logic, run the offline specs afterward.
 
-- Passthrough copy:
-  - `uploads -> wp-content/uploads`
-  - `static/ -> static/`
-  - `static/imarc-icon.png -> /imarc-icon.png`
-- Custom Markdown:
-  - raw HTML enabled
-  - linkify enabled
-  - typographer enabled
-  - footnotes restyled to avoid the default separator rule
-- Collections:
-  - `posts`
-  - `pages`
-  - `tagList`
-  - `categoryList`
-- Filters:
-  - date helpers
-  - `truncate`
-  - `limit`
-  - taxonomy helpers
-  - JSON dump/stringify helpers
-- Shortcode:
-  - paired `{% compare %}` shortcode turns two Markdown images into a draggable before/after component
+## Verification
 
-## Special pages and features
+These commands were validated in this workspace on August 12, 2026:
 
-- `src/feed.njk`: RSS XML feed.
-- `src/feed-redirect.njk`: HTML redirect from `/feed/` to `/feed/index.xml`.
-- `src/sitemap.njk`: sitemap based on `collections.all`.
-- `src/search/index.njk`: client-side search UI that fetches `/search/index.json`.
-- `src/search-index.json.njk`: JSON search index.
-- `src/404.njk`: custom 404 page.
-- `src/pages/riseley.md`: a substantial image-heavy history page that exercises the compare shortcode heavily.
-- `static/aboutmarc.html`: standalone static page outside the Eleventy template flow.
+- Root site: `npm run build`
+- Admin specs: `dotnet run --project tests/ImarcAdmin.Specs/ImarcAdmin.Specs.csproj`
 
-## Publishing flow
+The .NET run emitted an offline NuGet vulnerability warning because network access was unavailable, but the spec suite still passed.
 
-Deployment is handled by `.github/workflows/deploy.yml`.
+## Good First Places To Look
 
-- Trigger: push to `main` or manual dispatch.
-- CI steps:
-  - checkout
-  - `npm ci`
-  - `npx @11ty/eleventy --input=src --output=public`
-  - deploy `public/` to GitHub Pages via `peaceiris/actions-gh-pages`
-- Custom domain: `www.imarc.co.uk`
-
-This means the content and templates in this repo are the publishing source; the GitHub Pages branch is a deploy artifact produced by automation.
-
-## Legacy / migration context
-
-This repo still carries clear WordPress migration history.
-
-- `scripts/wordpress-export.xml` is the source export.
-- `scripts/wp-export-to-md.js` converts published WordPress posts/pages into Markdown under `src/posts` and `src/pages`.
-- The migration script also downloads referenced media into `uploads/`.
-- The generated front matter structure in the current content largely comes from that script.
-
-Because of that history, some pages are clearly transitional:
-
-- `/about/` is now a move notice pointing to `marc.wickens.org.uk`.
-- `/archives/` points readers to an older archived blog.
-- some pages are sparse or clearly placeholders, such as `/test/`.
-
-## Quirks worth knowing before editing
-
-- Post pages link tags to `/tag/<tag>/`, but active tag archive generation does not currently appear to be enabled. There is an old `src/tags.njk.old`, suggesting taxonomy pages were started and then disabled.
-- The search page expects an `excerpt` field in the fetched JSON, but `src/search-index.json.njk` currently only emits `title`, `url`, and `tags`. Search still works on titles, but excerpt scoring/rendering looks incomplete.
-- Local builds default to `_site/`, while CI deploys `public/`. If a change depends on generated output, keep that split in mind.
-- `_site/` is present in the repo, so it is easy to confuse generated output with maintainable source. Prefer editing `src/`, `static/`, `uploads/`, scripts, and config.
-- Some migrated content has minor inconsistencies typical of automated import: empty excerpts, occasional odd typography/quotes, inconsistent filenames, and a few pages with legacy links.
-- The WordPress export may contain more than just clean public post content; treat it as legacy data, not a file to casually reshape.
-
-## Safe working assumptions for future agents
-
-- Preserve the simple single-column presentation unless the task explicitly calls for redesign.
-- Keep content edits in Markdown where possible rather than baking content into templates.
-- Do not manually edit `_site/` or `public/` as source.
-- If touching deployment, verify whether the intended output directory is `_site` or `public`.
-- If improving search or tags, check both the data emitted by Eleventy and the template/runtime expectations.
-- If re-running migration, expect it to overwrite generated Markdown because `OVERWRITE_EXISTING` is currently `true`.
-
-## Practical mental model
-
-Think of this repo as:
-
-1. A Markdown-first personal blog in `src/posts`.
-2. A thin Eleventy layer that adds layout, pagination, feed/search/sitemap output, and a custom compare component.
-3. A repository with visible WordPress migration residue, so some rough edges are historical rather than architectural.
-4. A GitHub Actions driven publishing setup where `main` is the authoring branch and GitHub Pages receives built output automatically.
+- For site rendering issues: `.eleventy.js`, `src/_includes/base.njk`, `src/_includes/post.njk`, `static/css/site.css`
+- For missing or broken post URLs: `src/posts/posts.11tydata.js`
+- For search issues: `src/search/index.njk`, `src/search-index.json.njk`
+- For content migration work: `scripts/wp-export-to-md.js`
+- For admin publish behavior: `imarc-admin/src/ImarcAdmin/Services/GitContentRepository.cs`

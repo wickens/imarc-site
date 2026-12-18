@@ -72,7 +72,7 @@ Expose it on your LAN through Apache instead of binding the app directly to a pu
 If the Pi is still running an older build that expects the Cloudflare header:
 
 1. Publish the current repo state on your Mac.
-2. Copy the publish output to a staging folder under your Pi user account, for example `/home/marc/imarc-admin-publish`.
+2. Copy the publish output to a staging folder under your Pi user account, for example `/home/<deploy-user>/imarc-admin-publish`.
 3. Stop the service:
 
 ```bash
@@ -82,7 +82,7 @@ sudo systemctl stop imarc-admin
 4. Replace the app files:
 
 ```bash
-sudo rsync -av /home/marc/imarc-admin-publish/ /srv/imarc-admin/app/
+sudo rsync -av /home/<deploy-user>/imarc-admin-publish/ /srv/imarc-admin/app/
 sudo chown -R imarc-admin:imarc-admin /srv/imarc-admin/app
 ```
 
