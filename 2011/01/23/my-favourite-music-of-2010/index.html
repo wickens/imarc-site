@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Yes I know its nearly February but here’s what grabbed my attention the most last year (in no particular order)."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>My favourite music of 2010</h1>
-  <p class="meta">23 Jan 2011</p>
+  <h1 class="post-title">My favourite music of 2010</h1>
+  <p class="meta"><time datetime="2011-01-23T13:17:00.000+00:00">23 Jan 2011</time></p>
   <p>Yes I know its nearly February but here’s what grabbed my attention the most last year (in no particular order).</p>
 <h3>Arcade Fire – The Suburbs</h3>
 <p>The <a href="http://www.bbc.co.uk/6music/news/20101224_aotd_arcadefire.shtml" title="Listen to an interview">Arcade Fire’s third album</a> is one of those albums that sounds better as a whole that any single track. From the epic orchestral thumping of “Rococo” to the quiet introspection of “Wasted Hours” to the delightfully poppy “Sprawl II (Mountains Beyond Mountains)” this collection of songs deserves your full attention while listening. While it probably is slightly too long, I couldn’t pick a song to drop and I’m glad they didn’t. There really is no filler on this album, a rarity indeed. Original,  catchy, melancholic this if my favourite album of the past 5 years, let alone 2010. It just hooks me every time, it has its rockier moments, it’s quiet moments but they all feel like one. The hallmark of a great album is one where your favourite track changes regularly, for now my favourite track is ‘We Used to Wait’ (<a href="http://www.thewildernessdowntown.com/">checkout this amazing dynamic video</a>) but in the past it has been Rococo, Deep Blue, Ready To Start (in fact they’ve all been a favourite at times). Brilliant.</p>
@@ -89,6 +92,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

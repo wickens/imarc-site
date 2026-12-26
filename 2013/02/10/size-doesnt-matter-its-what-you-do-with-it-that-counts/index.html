@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Size doesn’t matter, it’s what you do with it that counts</h1>
-  <p class="meta">10 Feb 2013</p>
+  <h1 class="post-title">Size doesn’t matter, it’s what you do with it that counts</h1>
+  <p class="meta"><time datetime="2013-02-10T17:41:47.000+00:00">10 Feb 2013</time></p>
   <p><img src="/wp-content/uploads/lostinlogic/2013/02/size-doesn-t-matter-it-s-what-you-do-with-it-that-counts-1.jpg" alt=""></p>
 <p>Apple seems to be getting a lot of bad press recently because of their refusal to release a larger iPhone. That and the fact that iOS is apparently getting ‘stale’ because hasn’t changed much since its release in 2007.</p>
 <p>I completely disagree with this criticisms – and here’s why: Firstly, when it comes to a phone, I don’t believe bigger is better. What matters to me is the portability of the device, coupled with software which is of a high standard and turns this ‘black mirror’ into something useful. If anything, quality and resolution of the screen matters far more than the dimensions.</p>
@@ -90,6 +93,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Botched Cosmetic Surgery</a></li>
+    
+      <li><a href="#post-2">Squashing Services Into Apps</a></li>
+    
+      <li><a href="#post-3">Moderating Directories, Not Podcasts</a></li>
+    
+      <li><a href="#post-4">The BBC Is Using Its Own ‘Dot BBC’ Domain</a></li>
+    
+      <li><a href="#post-5">Twitter Muscle Memory</a></li>
+    
+      <li><a href="#post-6">Working From Home in a Small Apartment</a></li>
+    
+      <li><a href="#post-7">Making Siri Timers More Timely</a></li>
+    
+      <li><a href="#post-8">A New Age of Web Censorship?</a></li>
+    
+      <li><a href="#post-9">What Is a Console?</a></li>
+    
+      <li><a href="#post-10">Microsoft Is Replacing Outlook With a Web App</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/18/botched-cosmetic-surgery/">Botched Cosmetic Surgery</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2021/02/18/botched-cosmetic-surgery/">Botched Cosmetic Surgery</a></h2>
   <p class="meta">
     <time datetime="2021-02-18T18:15:00.000+00:00">18 Feb 2021</time>
   </p>
@@ -82,10 +113,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p><img src="/wp-content/uploads/2021/02/microsoft-entoutage.png?w=1024" alt=""></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/18/squashing-services-into-apps/">Squashing Services Into Apps</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2021/02/18/squashing-services-into-apps/">Squashing Services Into Apps</a></h2>
   <p class="meta">
     <time datetime="2021-02-18T07:35:00.000+00:00">18 Feb 2021</time>
   </p>
@@ -96,10 +126,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Really, Fitness+ should be its own app, but that would make it easy to delete and forget about. Instead, Apple who were once leaders in user interface design (so much that they call it <em>human interface</em>), are using an entire tab (one whole third of the total tabs) to show a service many people (I’d wager <em>most</em>) won’t use. The original app was a joy to use, but the latest one just feels crowded. I hope Apple can find a way to promote services without lowering their famous user experience standards.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/17/moderating-directories-not-podcasts/">Moderating Directories, Not Podcasts</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2021/02/17/moderating-directories-not-podcasts/">Moderating Directories, Not Podcasts</a></h2>
   <p class="meta">
     <time datetime="2021-02-17T20:50:44.000+00:00">17 Feb 2021</time>
   </p>
@@ -113,10 +142,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>For better or worse I can see Apple expanding its moderation role for its podcast directory, but just as with the web, eager listeners will always be able to find shows from some other source and enter the URL manually. This is an inherent strength of podcasting, which unlike Twitter and YouTube, is not subject to the same <a href="https://www.scientificamerican.com/article/youtubes-recommendation-algorithm-has-a-dark-side/">algorithmic recommendation spirals</a>.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/13/the-bbc-is-using-its-own-dot-bbc-domain/">The BBC Is Using Its Own ‘Dot BBC’ Domain</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2021/02/13/the-bbc-is-using-its-own-dot-bbc-domain/">The BBC Is Using Its Own ‘Dot BBC’ Domain</a></h2>
   <p class="meta">
     <time datetime="2021-02-13T18:27:12.000+00:00">13 Feb 2021</time>
   </p>
@@ -128,10 +156,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>For me there is something about newer TLDs that make them less likely to stand out as web site addresses. If I saw <em>weather.bbc</em> or <em>visit.london</em> written somewhere, I wouldn’t necessarily think to visit them in a web browser, whereas anything ending in <em>.com</em> or <em>.co.uk</em> etc. is obviously a web address.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/08/twitter-muscle-memory/">Twitter Muscle Memory</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2021/02/08/twitter-muscle-memory/">Twitter Muscle Memory</a></h2>
   <p class="meta">
     <time datetime="2021-02-08T18:47:03.000+00:00">8 Feb 2021</time>
   </p>
@@ -143,10 +170,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Pleased to see more and more people coming round to this view. As I wrote in January, we all need to <a href="https://imarc.co.uk/2021/01/02/nurturing-your-default-network/">daydream a bit more</a>!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/04/working-from-home-in-a-small-apartment/">Working From Home in a Small Apartment</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2021/02/04/working-from-home-in-a-small-apartment/">Working From Home in a Small Apartment</a></h2>
   <p class="meta">
     <time datetime="2021-02-04T21:14:40.000+00:00">4 Feb 2021</time>
   </p>
@@ -159,10 +185,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Hopefully once we’ve moved I will be able to have a nicer desk and multiple monitor setup, but for now this inexpensive solution that cost a little over £70 (and would work with a <a href="https://www.amazon.co.uk/CiT-USB-Keyboard-Mouse-Combo/dp/B00647IDCU/ref=sr_1_3?crid=P75NBS3BYYHJ&amp;dchild=1&amp;keywords=basic+mouse+and+keyboard&amp;qid=1612473539&amp;sprefix=basic+mouse+and+%2Caps%2C148&amp;sr=8-3">cheap £10 keyboard and mouse</a> if you don’t already have them) has been a valuable pandemic investment. Contrast this with the narrative from some tech podcasters and bloggers who would have you think that you need to spend lots of money to be productive. You really don’t.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/02/01/making-siri-timers-more-timely/">Making Siri Timers More Timely</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2021/02/01/making-siri-timers-more-timely/">Making Siri Timers More Timely</a></h2>
   <p class="meta">
     <time datetime="2021-02-01T21:06:05.000+00:00">1 Feb 2021</time>
   </p>
@@ -176,10 +201,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>A small request, but if any company could pay attention to small features like this, it’s Apple.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/01/16/a-new-age-of-web-censorship/">A New Age of Web Censorship?</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2021/01/16/a-new-age-of-web-censorship/">A New Age of Web Censorship?</a></h2>
   <p class="meta">
     <time datetime="2021-01-16T14:30:00.000+00:00">16 Jan 2021</time>
   </p>
@@ -194,10 +218,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>This is where the concept of Net Neutrality is important. While I think it’s fine for AWS to not want to <em>host</em> certain content, it would be a sad day for the Internet if ISPs could choose not to <em>carry traffic</em> for sites they find objectionable.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/01/09/what-is-a-console/">What Is a Console?</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2021/01/09/what-is-a-console/">What Is a Console?</a></h2>
   <p class="meta">
     <time datetime="2021-01-09T18:22:40.000+00:00">9 Jan 2021</time>
   </p>
@@ -219,10 +242,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p><img src="/wp-content/uploads/2021/01/iphone_event.png?w=1024" alt=""></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/01/05/microsoft-is-replacing-the-outlook-app-with-a-web-app/">Microsoft Is Replacing Outlook With a Web App</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2021/01/05/microsoft-is-replacing-the-outlook-app-with-a-web-app/">Microsoft Is Replacing Outlook With a Web App</a></h2>
   <p class="meta">
     <time datetime="2021-01-05T20:51:00.000+00:00">5 Jan 2021</time>
   </p>
@@ -233,7 +255,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Of course if Outlook were Mac-only then it would be a no-brainier. The difficult choice would be between AppKit and UIKit.</p>
 
 </article>
-<hr>
 
 
 

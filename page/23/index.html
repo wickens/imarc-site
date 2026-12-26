@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">The Painted Man by Peter V Brett</a></li>
+    
+      <li><a href="#post-2">Trouble with Talk Talk</a></li>
+    
+      <li><a href="#post-3">Podcast Tool 1.2</a></li>
+    
+      <li><a href="#post-4">Iomega NAS Media Server Review</a></li>
+    
+      <li><a href="#post-5">The application bandwagon?</a></li>
+    
+      <li><a href="#post-6">Podcasts: 8 of the best</a></li>
+    
+      <li><a href="#post-7">Goodbye Nokia N95, Hello iPhone</a></li>
+    
+      <li><a href="#post-8">Podcast Tool: Updated</a></li>
+    
+      <li><a href="#post-9">Bing! And the work is done</a></li>
+    
+      <li><a href="#post-10">Announcing Podcast Tool</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2010/12/23/the-painted-man-by-peter-v-brett/">The Painted Man by Peter V Brett</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2010/12/23/the-painted-man-by-peter-v-brett/">The Painted Man by Peter V Brett</a></h2>
   <p class="meta">
     <time datetime="2010-12-23T11:50:00.000+00:00">23 Dec 2010</time>
   </p>
@@ -78,10 +109,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I highly recommend this book.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2010/09/25/trouble-with-talk-talk/">Trouble with Talk Talk</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2010/09/25/trouble-with-talk-talk/">Trouble with Talk Talk</a></h2>
   <p class="meta">
     <time datetime="2010-09-25T11:05:44.000+00:00">25 Sep 2010</time>
   </p>
@@ -93,10 +123,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So my advice would be, avoid Talk Talk like the plague!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2010/03/13/podcast-tool-1-2/">Podcast Tool 1.2</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2010/03/13/podcast-tool-1-2/">Podcast Tool 1.2</a></h2>
   <p class="meta">
     <time datetime="2010-03-13T20:05:19.000+00:00">13 Mar 2010</time>
   </p>
@@ -108,10 +137,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p><strong><a href="http://www.imarc.co.uk/podcast_tool/Podcast_Tool_Installer.exe">Download Podcast Tool</a> (freeware)</strong></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2010/03/11/from-the-archive-iomega-nas-media-server-review/">Iomega NAS Media Server Review</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2010/03/11/from-the-archive-iomega-nas-media-server-review/">Iomega NAS Media Server Review</a></h2>
   <p class="meta">
     <time datetime="2010-03-11T17:39:00.000+00:00">11 Mar 2010</time>
   </p>
@@ -129,10 +157,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I didn’t mention this before, but you can also plug in a USB drive and share it, or you can plug in a USB printer and then share that instead. Shame there’s no SSH access, however. :)</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2010/02/17/application-bandwagon/">The application bandwagon?</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2010/02/17/application-bandwagon/">The application bandwagon?</a></h2>
   <p class="meta">
     <time datetime="2010-02-17T22:30:47.000+00:00">17 Feb 2010</time>
   </p>
@@ -141,10 +168,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I liked that promise, in a world where Microsoft Outlook takes about 10 times longer than the combination of Google Chrome and Gmail to load, web based software certainly seems to me to be the future. So I was surprised today when I discovered that the BBC is launching some new pieces of client software for mobile phones. These days, all the major web sites have their own ‘app’ – The Guardian, RadioTimes, WordPress, even the White House to name just a few examples – yet nearly all of those apps could work just fine in the web browser. Does this mean the web application is dead? I pondered this, and came to the conclusion that no, web apps aren’t dead. The fact that The Guardian and The Whitehouse haven’t released an application for Windows or MacOSX tells me that this is just a mobile thing, and that installable applications are perhaps easier to use than web sites, with their caching, gestures and smooth animations. The BBC’s applications will feature high-quality flash, something Apple don’t allow inside the iPhone’s web browser so that’s probably their reasoning. Installable applications (on the iPhone in particular) create a desktop presence, you can bet that people who’ve installed The Guardian’s app visit The Guardian more often that those who have a bookmark buried away somewhere, or type the address manually, so there is added benefit to the content provider. Of course, as the Windows Quick Launch area taught us, too much branding on the desktop can get annoying, so maybe it is a fad after all, and we’ll all be using web based mobile apps in 2 years time?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2009/07/25/podcasts-8-of-the-best/">Podcasts: 8 of the best</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2009/07/25/podcasts-8-of-the-best/">Podcasts: 8 of the best</a></h2>
   <p class="meta">
     <time datetime="2009-07-25T22:20:00.000+00:00">25 Jul 2009</time>
   </p>
@@ -170,10 +196,9 @@ I’ve been listening to this podcast on and off for over a year now. It’s a s
 This podcast is a repeat of Mark Kermode’s regular Friday afternoon section on BBC Radio Five Live. Kermode, along with host Simon May do an excellent job of providing information and reviews on the new releases each week. If Mark recommends a film, it’s a good sign that it’s worth seeing. Nice way to start the weekend.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2009/07/08/goodbye-nokia-n95-hello-iphone/">Goodbye Nokia N95, Hello iPhone</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2009/07/08/goodbye-nokia-n95-hello-iphone/">Goodbye Nokia N95, Hello iPhone</a></h2>
   <p class="meta">
     <time datetime="2009-07-08T20:14:00.000+00:00">8 Jul 2009</time>
   </p>
@@ -192,10 +217,9 @@ This podcast is a repeat of Mark Kermode’s regular Friday afternoon section on
 <p>Overall, I’m glad I upgraded – though I do miss a few key features!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2009/06/26/podcast-tool-updated/">Podcast Tool: Updated</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2009/06/26/podcast-tool-updated/">Podcast Tool: Updated</a></h2>
   <p class="meta">
     <time datetime="2009-06-26T22:30:59.000+00:00">26 Jun 2009</time>
   </p>
@@ -209,10 +233,9 @@ This podcast is a repeat of Mark Kermode’s regular Friday afternoon section on
 <p>Again, feedback and suggestions are welcome, so please send me an email if you use the application.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2009/06/08/bing-and-the-work-is-done/">Bing! And the work is done</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2009/06/08/bing-and-the-work-is-done/">Bing! And the work is done</a></h2>
   <p class="meta">
     <time datetime="2009-06-08T22:53:08.000+00:00">8 Jun 2009</time>
   </p>
@@ -221,10 +244,9 @@ This podcast is a repeat of Mark Kermode’s regular Friday afternoon section on
 <p>Where Google really comes in handy is tring to find an answer to an error message or programming query. I’ll be giving Bing a test over the next few weeks.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2009/05/10/announcing-podcast-tool/">Announcing Podcast Tool</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2009/05/10/announcing-podcast-tool/">Announcing Podcast Tool</a></h2>
   <p class="meta">
     <time datetime="2009-05-10T21:28:45.000+00:00">10 May 2009</time>
   </p>
@@ -234,7 +256,6 @@ This podcast is a repeat of Mark Kermode’s regular Friday afternoon section on
 <p>If you too download a lot of podcasts, then <a href="http://www.lostinlogic.com/PodcastApp/publish.htm">please give it a test</a>.</p>
 
 </article>
-<hr>
 
 
 

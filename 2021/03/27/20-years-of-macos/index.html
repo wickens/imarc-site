@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>20 Years of macOS</h1>
-  <p class="meta">27 Mar 2021</p>
+  <h1 class="post-title">20 Years of macOS</h1>
+  <p class="meta"><time datetime="2021-03-27T18:01:04.000+00:00">27 Mar 2021</time></p>
   <p>It is 2021 and would you believe it, macOS is 20 years old. Like someone who found out about band before they became famous, I used Mac OS X back when it was a strangely futuristic operating system that most people had never heard of.</p>
 <p>I left school in the summer of 2001 and to help jumpstart my journey into further education, I used some money gifted to me by my grandparents to buy a G3 Snow <a href="https://512pixels.net/2016/07/summer-2001-imac-g3/">iMac</a>. Already a bit of a geek, I knew enough about Macs to know that they were now capable of running OS X, which was Unix based. This meant I could use it do geeky things like running Apache and PHP, and also write up college homework in Microsoft Office. Buying an G3 iMac in the summer of 2001 was also exceptionally poor timing because weeks later Apple would release an updated G4 model, which ran Mac OS X much more smoothly.</p>
 <p>My early memories of Mac OS X were mainly of disappointment. Here was an exceedingly beautiful and stable operating system, but it was frustratingly slow. It would take many minutes to boot up, and simple tasks like opening a pulldown menu or resizing a window would cause it to chug. Until I received my <a href="https://www.macworld.com/article/151808/25osx-2.html">free 10.1 upgrade</a> from John Lewis, it was unusable, and so I stuck with MacOS 9.</p>
@@ -117,6 +120,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

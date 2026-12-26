@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Forever Getting “Please Seek Assistance” as You Exit the Train Station? It’s Your AirPods</a></li>
+    
+      <li><a href="#post-2">Error: Workshop! Only leave vehicle in position P</a></li>
+    
+      <li><a href="#post-3">Three books that changed the way I think</a></li>
+    
+      <li><a href="#post-4">Four years of ambient computing</a></li>
+    
+      <li><a href="#post-5">Renting music</a></li>
+    
+      <li><a href="#post-6">An Echo from the void</a></li>
+    
+      <li><a href="#post-7">We need better standards</a></li>
+    
+      <li><a href="#post-8">Ticketmaster – a user hostile experience</a></li>
+    
+      <li><a href="#post-9">watchOS 4 – A mixed update</a></li>
+    
+      <li><a href="#post-10">Does Apple really slow your phone down? Perhaps</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2019/09/09/forever-getting-please-seek-assistance-as-you-exit-the-train-station-its-your-airpods/">Forever Getting “Please Seek Assistance” as You Exit the Train Station? It’s Your AirPods</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2019/09/09/forever-getting-please-seek-assistance-as-you-exit-the-train-station-its-your-airpods/">Forever Getting “Please Seek Assistance” as You Exit the Train Station? It’s Your AirPods</a></h2>
   <p class="meta">
     <time datetime="2019-09-09T09:43:57.000+00:00">9 Sep 2019</time>
   </p>
@@ -78,10 +109,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Paper train tickets probably aren’t long for this world anyway, but if you’re also experiencing the humiliation of having to speak to an actual human being on your commute, check your AirPods or other devices bearing magnets aren’t near your ticket.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2019/08/25/error-workshop-only-leave-vehicle-in-position-p/">Error: Workshop! Only leave vehicle in position P</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2019/08/25/error-workshop-only-leave-vehicle-in-position-p/">Error: Workshop! Only leave vehicle in position P</a></h2>
   <p class="meta">
     <time datetime="2019-08-25T10:49:06.000+00:00">25 Aug 2019</time>
   </p>
@@ -102,10 +132,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>If you experience this error, don’t give up. Mine got worse over time, so get it fixed- no matter how many times they push you away with free confectionary. It’s the gear selector!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2019/07/14/three-books-that-changed-the-way-i-think/">Three books that changed the way I think</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2019/07/14/three-books-that-changed-the-way-i-think/">Three books that changed the way I think</a></h2>
   <p class="meta">
     <time datetime="2019-07-14T21:08:24.000+00:00">14 Jul 2019</time>
   </p>
@@ -136,10 +165,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 </ul>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2019/07/07/four-years-of-ambient-computing/">Four years of ambient computing</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2019/07/07/four-years-of-ambient-computing/">Four years of ambient computing</a></h2>
   <p class="meta">
     <time datetime="2019-07-07T08:35:05.000+00:00">7 Jul 2019</time>
   </p>
@@ -156,10 +184,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Overall though, I’ll admit I’m hooked.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2019/01/26/renting-music/">Renting music</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2019/01/26/renting-music/">Renting music</a></h2>
   <p class="meta">
     <time datetime="2019-01-26T08:41:13.000+00:00">26 Jan 2019</time>
   </p>
@@ -179,10 +206,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 </ul>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2018/04/22/an-echo-from-the-void/">An Echo from the void</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2018/04/22/an-echo-from-the-void/">An Echo from the void</a></h2>
   <p class="meta">
     <time datetime="2018-04-22T11:50:49.000+00:00">22 Apr 2018</time>
   </p>
@@ -199,10 +225,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>With my Sonos, iPhone, laptop and Apple Watch I feel as though if any of these broke I would want to replace them. With the Echo, I don’t think I’d miss it at all. Just as my Kindle sits on the shelf (I call it a ‘black hole for books’ because I usually forget about the books that are on it, unlike physical books which I almost always finish because they are sat there on my bedside table), I wonder if the Amazon Echo will be a passing craze and that the product category will need to evolve in some significant way before it can really become a mainstream device like smartphones or televisions.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2018/02/04/we-need-better-standards/">We need better standards</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2018/02/04/we-need-better-standards/">We need better standards</a></h2>
   <p class="meta">
     <time datetime="2018-02-04T21:29:14.000+00:00">4 Feb 2018</time>
   </p>
@@ -215,10 +240,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>My worry is that email is next. Google is pushing users towards its Gmail app, and withdraws features such as Push email from users who choose to use a different app. We are lucky that at the low-level, technical details such as how to implement HDR are still agreed as standards. But for how long? What we need is government regulation or oversight to ensure that technology companies compete on the merits of their products, rather than the vendor lock-in they manufacture. Interoperability didn’t stifle innovation or harm profits in the previous century, and it won’t in this one.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/11/23/ticketmaster-a-user-hostile-experience/">Ticketmaster – a user hostile experience</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2017/11/23/ticketmaster-a-user-hostile-experience/">Ticketmaster – a user hostile experience</a></h2>
   <p class="meta">
     <time datetime="2017-11-23T08:59:02.000+00:00">23 Nov 2017</time>
   </p>
@@ -235,10 +259,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Unfortunately you can’t easily avoid doing business with Ticketmaster, because if you want to see a particular band on a certain day, they’re your only choice. Still, I’m looking forward to the gig.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/11/12/watchos-4-a-mixed-update/">watchOS 4 – A mixed update</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2017/11/12/watchos-4-a-mixed-update/">watchOS 4 – A mixed update</a></h2>
   <p class="meta">
     <time datetime="2017-11-12T20:03:59.000+00:00">12 Nov 2017</time>
   </p>
@@ -247,10 +270,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So yes it’s nice to have these new features, but like everything in life, they come at a cost.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/10/12/does-apple-slow-your-phone-down/">Does Apple really slow your phone down? Perhaps</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2017/10/12/does-apple-slow-your-phone-down/">Does Apple really slow your phone down? Perhaps</a></h2>
   <p class="meta">
     <time datetime="2017-10-12T21:21:37.000+00:00">12 Oct 2017</time>
   </p>
@@ -268,7 +290,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>But is it <em>intentional</em> or not? Of course it is. I’m sure there is a business decision made by Apple on how much time to spend optimising software for older devices. It’s a tradeoff. iOS versions are made in less than a year. At some point you have to balance the needs of the ecosystem (having as many users as possible running the latest software), the cost of development, and the needs of users – which includes having a device that runs at an acceptable speed, as well as having the latest security updates and new features.  I’m don’t think it’s a bad tradeoff, but to say a smart company like Apple does this unintentionally doesn’t sit right with me.</p>
 
 </article>
-<hr>
 
 
 

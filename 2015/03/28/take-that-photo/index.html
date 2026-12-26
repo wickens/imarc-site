@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Take That Photo</h1>
-  <p class="meta">28 Mar 2015</p>
+  <h1 class="post-title">Take That Photo</h1>
+  <p class="meta"><time datetime="2015-03-28T15:11:00.000+00:00">28 Mar 2015</time></p>
   <p><img src="/wp-content/uploads/2015/03/pexels-thibault-trillet-44912-167628.jpg?w=1024" alt=""></p>
 <p>These days, we all carry cameras in our pockets. We can capture and record any event with very little effort and at a moment’s notice. Not surprisingly, a backlash has occurred. (From experience, anything that’s easy and rewarding enough for mass adoption is eventually frowned upon by early adopters.)</p>
 <p>People are now criticised for filming events instead of ‘being in the moment’. Kate Bush even banned cameras from her much-hyped comeback shows. Amongst all groups of friends, there’s always the inevitable member who photographs and videos the goings-on (that’s usually me), and while they might seem annoying now, in 20 years’ time, when you want to look back, you’ll be glad for their amateur documentaries.</p>
@@ -77,6 +80,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

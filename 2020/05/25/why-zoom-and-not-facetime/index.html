@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Why Zoom and not FaceTime?</h1>
-  <p class="meta">25 May 2020</p>
+  <h1 class="post-title">Why Zoom and not FaceTime?</h1>
+  <p class="meta"><time datetime="2020-05-25T14:30:00.000+00:00">25 May 2020</time></p>
   <p>Bradley Chambers writing on 9to5Mac:</p>
 <blockquote>
 <p>The rise of Zoom could be the headline for the 2020 technology scene. Zoom has replaced classrooms, board meetings, concerts, and even some low budget sporting events. What I find interesting about Zoom is how it took off for video communications while we had other services that were better in a lot of ways. I particularly want to look at FaceTime during COVID-19, and how despite having a nearly decade long existence and being built into every iOS and macOS device, it didn’t have its ‘Zoom’ moment, and why Zoom became the new default group video service. It doesn’t work on Windows, Android, and the web</p>
@@ -77,6 +80,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

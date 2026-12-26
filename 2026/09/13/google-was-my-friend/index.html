@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Google is no longer my friend</h1>
-  <p class="meta">13 Sep 2026</p>
+  <h1 class="post-title">Google is no longer my friend</h1>
+  <p class="meta"><time datetime="2026-09-13T14:45:00.000+00:00">13 Sep 2026</time></p>
   <p><img src="/wp-content/uploads/2026/09/google-account-locked.png" alt=""></p>
 <p>“Google is your friend” is a phrase that any older millennial like me will recognise. When Google was the cool new thing that it felt like only you knew about, it was a common refrain when a topic came up in the pub that descended into a debate, or if someone at work asked a question whose answer would surely be found at the top of a simple search query. (Yes, back then we used to talk about random things and even casually debate them in person – a great way to decide what you think about something or have your mind changed – a far cry from today’s online-first world).</p>
 <p>Google is no longer my friend. I’ve had 3 Google accounts since Gmail first launched in April 2004. The first one in 2004, and then for some reason, 23-year-old me decided to ditch this one in 2008 because I wanted a different email address and create my second Google account. It was this that would be my primary email account for many years afterwards, although I later switched to Fastmail.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

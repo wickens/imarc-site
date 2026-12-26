@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 60">
+  <defs>
+    <path id="leaf" d="M0 0Q-6-1-9-5Q-10-8-15-8Q-13-11-18-15Q-14-14-10-17Q-9-13-4-13Q-5-9-1-7Z"/>
+  </defs>
+  <g transform="translate(140 26)">
+    <use href="#leaf" fill="#087453" transform="rotate(14) scale(.83)"/>
+    <use href="#leaf" fill="#149161" transform="scale(-1 1) rotate(8) scale(.9)"/>
+  </g>
+  <g fill="#fff" stroke="#83b7d4" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M28 17Q29 12 35 13Q41 11 42 16Q44 20 40 20Q37 18 35 21Q32 23 31 19Q27 20 28 17Z"/>
+    <path d="M59 17Q60 12 65 13Q71 11 72 17Q74 20 70 21Q67 18 65 21Q62 23 61 20Q57 20 59 17Z"/>
+    <path d="M81 27Q85 21 93 23Q100 23 101 28Q99 31 95 28Q91 27 89 30Q86 32 85 28Q80 30 81 27Z"/>
+    <path d="M137 29Q143 21 152 25Q158 27 155 30Q151 31 148 28Q144 28 142 31Q137 33 137 29Z"/>
+  </g>
+  <g fill="#fff" stroke="#83b7d4" stroke-width="1">
+    <circle cx="48" cy="8" r="2"/>
+    <circle cx="83" cy="12" r="2.3"/>
+    <circle cx="105" cy="6" r="1.6"/>
+    <circle cx="122" cy="8" r="2"/>
+  </g>
+</svg>

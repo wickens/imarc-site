@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Windows 8, by trying to be like iOS and Android and providing a simplified "one app at a time" interface (or more precisely 1.3 apps at a time) means that Windows is no longer good at what Windows was always good at. I already have a tablet, and I reach for my Windows laptop when I need to do something my iPad can't. That inevitably means I head straight to the desktop. This is why Windows has failed to reinvigorate the PC market, Windows no longer offers a great desktop experience or a mature tablet experience. I'm sure it will get better, and really hope we see Office for Metro sometime soon."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,14 +67,15 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>The Windows 8 Problem</h1>
-  <p class="meta">11 Apr 2013</p>
+  <h1 class="post-title">The Windows 8 Problem</h1>
+  <p class="meta"><time datetime="2013-04-11T19:49:16.000+00:00">11 Apr 2013</time></p>
   <p>Windows 8, by trying to be like iOS and Android and providing a simplified “one app at a time” interface (or more precisely 1.3 apps at a time) means that Windows is no longer good at what Windows was always good at. I already have a tablet, and I reach for my Windows laptop when I need to do something my iPad can’t. That inevitably means I head straight to the desktop. This is why Windows has failed to reinvigorate the PC market, Windows no longer offers a great desktop experience or a mature tablet experience. I’m sure it will get better, and really hope we see Office for Metro sometime soon.</p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

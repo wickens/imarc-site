@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,16 +67,17 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>A Great Website for UK Train Commuters</h1>
-  <p class="meta">29 Oct 2024</p>
+  <h1 class="post-title">A Great Website for UK Train Commuters</h1>
+  <p class="meta"><time datetime="2024-10-29T08:59:00.000+00:00">29 Oct 2024</time></p>
   <p>Having become a semi-regular commuter to London, I’ve found that the various well-known apps for checking train times are all terrible. There isn’t an app where you can simply say: h<em>ere is my regular commute; I just need to know the next train, which platform it’s on, and whether it’s delayed.</em>
 TheTrainLine is arguably focused on planning journeys, and the National Rail app is just plain awful, especially in areas with poor signal.</p>
 <p>Enter <a href="https://trntxt.uk"><strong>trntxt.uk</strong></a>. It’s a simple website that lets you enter your starting station and destination, generating a unique URL you can bookmark or add to your phone’s home screen. You can instantly see the next train, its duration (helpful for avoiding the slow ones), its ETA, and the platform. It’s perfect for commuters — and it’s free.</p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

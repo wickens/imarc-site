@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Google Glasses reminds me of something Microsoft would have released in the early to mid 00’s. The idea has merit, but it strikes me as not being thought through properly. Think Windows XP Tablet PC Edition, or the"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Google Glasses: Something Microsoft Would Have Done (Ten Years Ago)</h1>
-  <p class="meta">2 Mar 2013</p>
+  <h1 class="post-title">Google Glasses: Something Microsoft Would Have Done (Ten Years Ago)</h1>
+  <p class="meta"><time datetime="2013-03-02T13:06:56.000+00:00">2 Mar 2013</time></p>
   <p>Google Glasses reminds me of something Microsoft would have released in the early to mid 00’s. The idea has merit, but it strikes me as not being thought through properly. Think Windows XP Tablet PC Edition, or the Origami.</p>
 <p>Yes it’s a cool idea to be able to see a computer screen on a pair of glasses, as well as take video from your personal perspective – but will people really want to a) wear glasses all the time (for this to make sense, you need to wear it every waking hour of the day) b) interact with other people who may or may not be busy using their glasses while you talk to them c) interact with people who may or may not be videoing you while you’re talking to them.</p>
 <p>Just as people didn’t want to prod a Desktop PC interface with a stylus, I can’t see these glasses being accepted by the masses in their current form. I think the idea does have merit, and would love to see something less intrusive that somehow manages to overcome these social barriers.</p>
@@ -86,6 +89,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

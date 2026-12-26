@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Hey.com should be an email client, not provider</h1>
-  <p class="meta">20 Jun 2020</p>
+  <h1 class="post-title">Hey.com should be an email client, not provider</h1>
+  <p class="meta"><time datetime="2020-06-20T09:16:43.000+00:00">20 Jun 2020</time></p>
   <p>With all the <a href="https://twitter.com/search?q=Hey.com&amp;src=typed_query">kerfuffle</a> over <a href="http://Hey.com">Hey.com</a> - an exciting new email service from the makers of Basecamp, it’s important to remember that if it takes off, <a href="http://Hey.com">Hey.com</a> will be in a similar position to Apple. Groundskeeper of the walled garden.</p>
 <p><a href="https://twitter.com/dhh/status/1272968382329942017">https://twitter.com/dhh/status/1272968382329942017</a></p>
 <p>While the service appears to be a refreshingly original rethink on how email should work (I’ve not signed up myself), it appears to be designed to lock users in. There is no way to use an external email client, and right now there is no support for custom domains (despite being targeted at business users with a $99/year charge - they say its coming). You’ll also have to continue to pay if you decide to move to a different provider but want to keep your <a href="http://Hey.com">Hey.com</a> address forwarding. I see no reason why the features advertised (great as they are) couldn’t be part of an email client designed by <a href="http://Hey.com">Hey.com</a> - using a combination of cloud services and native clients, Hey could provide a powerful front-end to any open email service such as <a href="http://Outlook.com">Outlook.com</a> or Gmail which provide access via IMAP.</p>
@@ -76,6 +79,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

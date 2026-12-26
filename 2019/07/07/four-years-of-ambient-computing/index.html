@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="It's been four years since the Apple Watch was released, and I've worn a variant of the miniature device pretty much every day of my life for most of this time. You see them everywhere now, but in 2015, wearing a smart watch was a novel idea. I've always been interested in gadgets, owning my first "smartwatch", as Casio Databank, when I was in secondary school. I remember the sum of £40 seeming like a huge amount when I bought the Casio watch, and to be fair, for a 12 year old in 1997, it was. I would marvel with amazement that a Casio Databank watch could store and entire 50 names and phone numbers, schedule alarms way off into the future, and knew how many days were in each month (no need to manually skip over the date for shorter months). The idea of walking around with all that information and potential on my wrist was both mysterious and exciting. How exactly did such a small device know to sound an alarm at precisely the time I'd chosen? Where exactly did all those names and number go when I entered them? I studied computer science and got a job as a software developer and so now it's much less of a mystery to me how it all works, but my curiosity for these kind of smart devices never went away."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Four years of ambient computing</h1>
-  <p class="meta">7 Jul 2019</p>
+  <h1 class="post-title">Four years of ambient computing</h1>
+  <p class="meta"><time datetime="2019-07-07T08:35:05.000+00:00">7 Jul 2019</time></p>
   <p>It’s been four years since the Apple Watch was released, and I’ve worn a variant of the miniature device pretty much every day of my life for most of this time. You see them everywhere now, but in 2015, wearing a smart watch was a novel idea. I’ve always been interested in gadgets, owning my first “smartwatch”, as Casio Databank, when I was in secondary school. I remember the sum of £40 seeming like a huge amount when I bought the Casio watch, and to be fair, for a 12 year old in 1997, it was. I would marvel with amazement that a Casio Databank watch could store and entire 50 names and phone numbers, schedule alarms way off into the future, and knew how many days were in each month (no need to manually skip over the date for shorter months). The idea of walking around with all that information and potential on my wrist was both mysterious and exciting. How exactly did such a small device know to sound an alarm at precisely the time I’d chosen? Where exactly did all those names and number go when I entered them? I studied computer science and got a job as a software developer and so now it’s much less of a mystery to me how it all works, but my curiosity for these kind of smart devices never went away.</p>
 <h2>A UNIX Box on every wrist</h2>
 <p>Maybe it’s just because I’m now in my early thirties and relatively old, but it seems to me quite fantastical that the <a href="https://www.wired.com/2003/04/fossil/">smart watches</a>, especially the Apple Watch, are now mainstream. That it’s actually considered <em>normal</em> for someone to walk around with an always-on, UNIX-based computer strapped to their wrist - a computer far more powerful than any of the computers I grew up with back in the late nineties and early 2000s.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

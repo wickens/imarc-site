@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>How to Remove Clickbait Headlines From Apple News</h1>
-  <p class="meta">19 Jun 2021</p>
+  <h1 class="post-title">How to Remove Clickbait Headlines From Apple News</h1>
+  <p class="meta"><time datetime="2021-06-19T06:44:50.000+00:00">19 Jun 2021</time></p>
   <p>Apple News can be a nice way to catch up on the day’s events, however it can also be a source of clickbait headlines and celebrity gossip that I couldn’t care less about. I’m sure it’s the inverse for others too, perhaps you want to read celebrity gossip but keep getting exaggerated political controversies.</p>
 <p>Thankfully, there is an option hidden away in the iOS Settings app called “<em>Restrict Stories in Today</em>”. Turning it on will cause News to limit articles to those from publishers you actively follow.</p>
 <p>I definitely recommend following a wide variety of outlets to avoid a filter bubble, but I’ve found this option to be a great quality filter so far.</p>
@@ -75,6 +78,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

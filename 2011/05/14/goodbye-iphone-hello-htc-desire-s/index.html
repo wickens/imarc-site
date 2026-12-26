@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Goodbye iPhone, Hello HTC Desire S</h1>
-  <p class="meta">3 Aug 2011</p>
+  <h1 class="post-title">Goodbye iPhone, Hello HTC Desire S</h1>
+  <p class="meta"><time datetime="2011-08-03T19:46:01.000+00:00">3 Aug 2011</time></p>
   <p>So it’s nearly two years since <a href="/2009/07/08/goodbye-nokia-n95-hello-iphone/">I got my iPhone 3GS</a>, and I decided I wanted to change. Not because the old 3GS was feeling slow – it still felt snappy and the battery lasted two days. What made me change was those ever-so-annoying “<a href="http://www.youtube.com/watch?v=onLYKU-CNhM">if you don’t have an iPhone</a>” adverts. The thought of being associated with a brand that came across as self-obsessed and narcissistic had slowly been eating away at me, and when I read <a href="http://news.cnet.com/as-iflow-reader-app-closes-harsh-words-for-apple/8301-17938_105-20061802-1.html">this story</a>, my decision was made.</p>
 <p>Compared to iOS, Android has a very “home-brewed” feel to it. The interface is much more complex and far less intuitive. On the flip side, however, that means everything is a lot more configurable. In this respect, Android reminds me more of Windows Mobile and Symbian than it does of iOS. I can schedule my work email to only push new items during work hours, for example – something I missed from my Nokia, which the iPhone did not offer. The home screen is far superior to that of the iPhone, but it falls down on simple things. Renaming a folder was surprisingly difficult to work out; it turned out I needed to click and hold on the folder name in the folder’s pop-up. Dragging widgets is awkward, as you can’t seem to have more than one floating at once, so rearranging them when the screen is full is impossible.</p>
 <h2>Unlocked Doors</h2>
@@ -91,6 +94,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

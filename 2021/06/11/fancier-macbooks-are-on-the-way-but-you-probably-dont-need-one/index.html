@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Fancier MacBooks Are on the Way, but You Probably Don’t Need One</h1>
-  <p class="meta">11 Jun 2021</p>
+  <h1 class="post-title">Fancier MacBooks Are on the Way, but You Probably Don’t Need One</h1>
+  <p class="meta"><time datetime="2021-06-11T17:39:20.000+00:00">11 Jun 2021</time></p>
   <p><img src="/wp-content/uploads/2021/06/macbook-pro-m1.png?w=1024" alt=""></p>
 <p>Rumours are abundant, and so it <em>must</em> be true that in the coming months Apple will release updated versions its high-end computers. But for the majority of users, even us “professionals”, the current crop of M1 Macs will probably do just fine.</p>
 <p>I’ve been using an M1 MacBook Pro as my own personal laptop now for 3 and a half months and I have to admit, the hype is real. It’s a beast. Day to day it’s exceedingly fast at nearly everything I throw at it. Anything you could possibly consider “day to day” use doesn’t even warrant a mention - it’s blindingly fast. It breezed through more advanced photo editing, compiling apps using Xcode, editing video in the Photos app, and pretty much every other task I’ve thrown at it. Contrary to many reports however is the fan. It does get extremely loud when performing intense tasks. In my case, when transcoding video that wasn’t natively supported by the M1’s instruction set.</p>
@@ -77,6 +80,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

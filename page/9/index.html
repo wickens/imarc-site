@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Nurturing Your Default Network</a></li>
+    
+      <li><a href="#post-2">Tech Themes for 2021</a></li>
+    
+      <li><a href="#post-3">End of Year Housekeeping</a></li>
+    
+      <li><a href="#post-4">Is Chrome Bad?</a></li>
+    
+      <li><a href="#post-5">AirPods Pro Battery Degradation Over a Year</a></li>
+    
+      <li><a href="#post-6">The Smaller Joys of 2020</a></li>
+    
+      <li><a href="#post-7">Looking Back: Christmas Reading</a></li>
+    
+      <li><a href="#post-8">What’s in a Domain?</a></li>
+    
+      <li><a href="#post-9">“Do Not Disturb” as the Default</a></li>
+    
+      <li><a href="#post-10">Why Do Some Gamers Invert the Y Axis?</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/01/02/nurturing-your-default-network/">Nurturing Your Default Network</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2021/01/02/nurturing-your-default-network/">Nurturing Your Default Network</a></h2>
   <p class="meta">
     <time datetime="2021-01-02T13:00:00.000+00:00">2 Jan 2021</time>
   </p>
@@ -82,10 +113,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Those are my tweaks for 2021 and they won’t of course work for everyone. There are no doubt times when we <em>need to be distracted</em> and it’s <em>good</em> for our mental health. In those cases, I’m going to try reading books, listening to audiobooks or even getting back into coding. Let me know if you have tried any of the above or have any other recommendations.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/31/tech-themes-for-2021/">Tech Themes for 2021</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2020/12/31/tech-themes-for-2021/">Tech Themes for 2021</a></h2>
   <p class="meta">
     <time datetime="2020-12-31T18:00:25.000+00:00">31 Dec 2020</time>
   </p>
@@ -102,10 +132,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Those are just a few topics I think many of us will give thought to in 2021. Depending on how the pandemic plays out, I’m sure there will be many, many others too. With vaccine rollouts underway, let’s hope we can get back to some sense of normality soon. What do you think 2021 will bring? Let me know in the comments.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/30/end-of-year-housekeeping/">End of Year Housekeeping</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2020/12/30/end-of-year-housekeeping/">End of Year Housekeeping</a></h2>
   <p class="meta">
     <time datetime="2020-12-30T15:33:43.000+00:00">30 Dec 2020</time>
   </p>
@@ -122,10 +151,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Thank you for reading to the end - wishing you all the best for 2021!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/28/is-chrome-bad/">Is Chrome Bad?</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2020/12/28/is-chrome-bad/">Is Chrome Bad?</a></h2>
   <p class="meta">
     <time datetime="2020-12-28T19:07:02.000+00:00">28 Dec 2020</time>
   </p>
@@ -134,10 +162,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So is Chrome bad? My take is yes, probably, but not because of it’s auto-updater. The system slowness issue doesn’t appear to effect everyone, and may be an unintentional bug by either Google or Apple. Chrome is of course funded by advertising and so is likely using your browsing data in ways you might find creepy. With <a href="https://imarc.co.uk/2020/05/23/microsoft-edge-is-finally-very-good/">Microsoft Edge now being based on Chromium</a>, I’m not sure why anyone would use Chrome in 2020. Edge supports the same plugins, renders pages the same and includes lots of easy-to-find privacy enhancing settings that are burried in Chrome, and no it doesn’t use KeyStone to manage its updates. If you haven’t already, I urge you to <a href="https://www.microsoft.com/en-us/edge">give Edge a try</a>.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/28/airpods-pro-battery-degradation-over-a-year/">AirPods Pro Battery Degradation Over a Year</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2020/12/28/airpods-pro-battery-degradation-over-a-year/">AirPods Pro Battery Degradation Over a Year</a></h2>
   <p class="meta">
     <time datetime="2020-12-28T18:16:17.000+00:00">28 Dec 2020</time>
   </p>
@@ -147,10 +174,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I’ve had my AirPods Pro just shy of one year now. The left AirPod however was <a href="https://imarc.co.uk/2020/12/03/airpods-rapid-warranty-replacement/">replaced</a> a few weeks ago. I used them today for a couple of hours and noticed for the first time how much faster the battery drained on the older AirPod. 13%! What a difference a year makes. There could be other explanations of course, battery conditioning being the main one. (It is a common belief that our electronics are able to gauge how much battery power is remaining, however they cannot; they are only able to estimate how much power has been used and subtract that from the last known total capacity of the battery.) Additionally, we’ve only had the luxury of <a href="https://imarc.co.uk/2020/06/23/airpods-now-less-disposable/">smart charging</a> since September. The degradation won’t be as pronounced for people buying new AirPods today.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/27/the-smaller-joys-of-2020/">The Smaller Joys of 2020</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2020/12/27/the-smaller-joys-of-2020/">The Smaller Joys of 2020</a></h2>
   <p class="meta">
     <time datetime="2020-12-27T15:44:00.000+00:00">27 Dec 2020</time>
   </p>
@@ -171,10 +197,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So that was my lockdown entertainment. What was yours?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/24/looking-back-christmas-reading/">Looking Back: Christmas Reading</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2020/12/24/looking-back-christmas-reading/">Looking Back: Christmas Reading</a></h2>
   <p class="meta">
     <time datetime="2020-12-24T16:41:27.000+00:00">24 Dec 2020</time>
   </p>
@@ -186,10 +211,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p><a href="https://www.theregister.com/2012/11/28/the_bbc_news_online_story/">The inside story of the news website that saved the BBC</a> - A detailed look at how BBC News Online started. Back then nobody even knew what a news website should look like or how people would use it. They really were blazing the trail.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/20/whats-in-a-domain/">What’s in a Domain?</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2020/12/20/whats-in-a-domain/">What’s in a Domain?</a></h2>
   <p class="meta">
     <time datetime="2020-12-20T17:05:39.000+00:00">20 Dec 2020</time>
   </p>
@@ -199,10 +223,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So I’ve come to that conclusion that for most people domains do not matter. The web is now search-first. Gone are the days of meticulously typing <em><a href="http://www.bbc.co.uk">http://www.bbc.co.uk</a></em> into your web browser and smashing down with great satisfaction on the enter key; for most people, their browser either suggests the site or a Google search does instead. If domains don’t matter, maybe I should start registering random strings instead? <em><strong><a href="http://mimcxsxuqibozfq.com">mimcxsxuqibozfq.com</a></strong></em> is it!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/03/do-not-disturb-as-the-default/">“Do Not Disturb” as the Default</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2020/12/03/do-not-disturb-as-the-default/">“Do Not Disturb” as the Default</a></h2>
   <p class="meta">
     <time datetime="2020-12-03T16:43:22.000+00:00">3 Dec 2020</time>
   </p>
@@ -212,10 +235,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Instead, I wonder if the default should in fact be “<em>Do Not Disturb</em>” and that we should have to <em>choose</em> when we want notifications - with options to allow close friends and family to override the setting of course. If someone outside your close circle phones outside of your “<em>Disturb Me</em>” hours, Siri could take the call and inform them of when you’ll be available.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/03/why-do-some-gamers-invert-the-y-axis/">Why Do Some Gamers Invert the Y Axis?</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2020/12/03/why-do-some-gamers-invert-the-y-axis/">Why Do Some Gamers Invert the Y Axis?</a></h2>
   <p class="meta">
     <time datetime="2020-12-03T12:42:18.000+00:00">3 Dec 2020</time>
   </p>
@@ -227,7 +249,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I am one of those people who cannot play a game without inverting the Y axis. I struggled with early 2000’s classic <a href="https://en.wikipedia.org/wiki/TimeSplitters_2">TimeSplitters 2</a> because back then there was no systemwide setting to change the preference on PlayStation 2 (though I think the original Xbox had one). Why do I have such a preference? I can only think it’s because I used to play a lot of flight simulators, but will keenly await the results of the study.</p>
 
 </article>
-<hr>
 
 
 

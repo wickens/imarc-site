@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I’m not sold on the need for a cellular Apple Watch. While it’s a cool gadget and would be a nice luxury, I really wouldn’t recommend anyone buy it unless they are in the habit of upgrading their watch yearly. (Yes if"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,16 +67,17 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>You don’t need a new Apple Watch, but the ecosystem does</h1>
-  <p class="meta">27 Sep 2017</p>
+  <h1 class="post-title">You don’t need a new Apple Watch, but the ecosystem does</h1>
+  <p class="meta"><time datetime="2017-09-27T19:43:13.000+00:00">27 Sep 2017</time></p>
   <p>I’m not sold on the need for a cellular Apple Watch. While it’s a cool gadget and would be a nice luxury, I really wouldn’t recommend anyone buy it unless they are in the habit of upgrading their watch yearly. (Yes if the idea of upgrading your watch every year sounds ridiculous, that’s because is it.)</p>
 <p>Why don’t you need it? Well, you do, just not <em>yet</em>.  The battery seems to be <em>just able</em> to cope with the demands of a 4G connection, and it’s still very limited from a software standpoint. For example, if you dictate a long reply to a message, and the dictation inevitably gets a word wrong, you can’t edit that one word by hand,  you have to say the whole phrase again, or just leave the mistake in and hope the recipient understands you. Guaranteed to loose any kudos on the train you thought that red dot might have given you. Apple will get there of course, but by the time they do, a new model with better battery life and a faster processor will be with us. So while like any technology geek I think it’s a cool gadget and a genius piece of technology, I do feel it makes sense to wait until there’s a better version, unless money is no object of course, or you have an exceptional circumstance that means having a phone on you at all times is a burden you’d rather not carry.</p>
 <p>So why have Apple released it now, when it’s probably not ‘as ready’ as they’d like? My guess is that it helps the watch’s neglected app ecosystem. Now all of a sudden, rich people with their cellular Apple Watches are going to want to send WhatsApp messages from their watch. Time to build an app, WhatsApp. The same could be said for lots of the big players who’ve not yet bothered building watch apps. watchOS apps have been able to work somewhat independently from the phone for a couple of years now, by this I mean they can connect to the Internet (via WiFi or the phone), get their data and present it to the user interface without the phone. Original watchOS apps needed the phone for absolutely everything, including updating UI. Twitter and BBC News, to name just a few, still haven’t updated their apps to benefit from this new way of coding apps (which vastly improves performance), but now faced with a user base that doesn’t have their phone with them but expects the app to work, they might feel inclined to.</p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

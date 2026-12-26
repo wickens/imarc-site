@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Going Back to the Office for the Right Reasons</h1>
-  <p class="meta">6 Sep 2020</p>
+  <h1 class="post-title">Going Back to the Office for the Right Reasons</h1>
+  <p class="meta"><time datetime="2020-09-06T19:00:00.000+00:00">6 Sep 2020</time></p>
   <p><img src="/wp-content/uploads/2020/09/img_7090.jpg?w=300" alt=""></p>
 <p>In a <a href="https://www.theguardian.com/world/2020/aug/28/media-blitz-to-get-workers-back-to-offices-amid-pandemic">strange move for a Conservative government</a>, it was announced recently that workers will actively be encouraged to return to the office in order to help businesses such as coffee shops, who rely on the custom of office workers. I use the word ‘strange’ because asking the population to behave in a certain way in order to support part of the economy seems like the beginning of a <a href="https://en.wikipedia.org/wiki/Planned_economy">planned economy</a> – the antithesis of free market conservatism - proving it’s not the panacea they often claim. In addition, many local independent shops have actually <a href="https://www.theguardian.com/business/2020/aug/30/independent-shops-enjoy-business-boost-due-to-commuting-drop">enjoyed a boost</a> due to people staying at home in places that would usually be deserted during the day.</p>
 <p>I recently broke my streak of 115 days of home working and returned to the office for the first time since March. I eagerly anticipated not having to use Microsoft Teams video calls and seeing my colleagues for the first time in person. No more would I have to endure delay, frozen screens, and overhearing partners taking meetings with their own colleagues. I was granted the pleasure of instant conversation without the awkward fumbling of headsets and the repeated ‘Can you hear me now?’ punctuating every call. I thoroughly enjoyed casual chat and felt my wellbeing improve instantly. With a limited number of people allowed in the office, it felt different to the warm buzz that would usually emanate beneath rows of monitors, but it was still hugely valuable.</p>
@@ -77,6 +80,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

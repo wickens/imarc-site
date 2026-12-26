@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="So it seems iPad sales have fallen for yet another quarter. As someone whose iPad is their favourite computer; on the one hand this surprises me – why wouldn’t everyone and anyone want one of these fabulously useful and"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>On the demise of the iPad</h1>
-  <p class="meta">7 Feb 2016</p>
+  <h1 class="post-title">On the demise of the iPad</h1>
+  <p class="meta"><time datetime="2016-02-07T19:37:45.000+00:00">7 Feb 2016</time></p>
   <p>So it seems iPad sales have fallen for yet <em>another</em> quarter. As someone whose iPad is their favourite computer; on the one hand this surprises me – why wouldn’t everyone and anyone want one of these fabulously <em>useful and fun</em> gadgets? But on the other hand I can absolutely see why many people wouldn’t have a space for this relatively expensive, yet limited device in their lives.
 The problem is that a tablet does some things really well: browsing the web, watching videos, taking notes, editing photos. It also does some things very poorly: you can’t import music purchased from someone other than Apple into your music library (iTunes Match) for example and the apps are in general baby versions of their desktop counterparts. Need to rotate, annotate and save a PDF? Create a PivotChart? Have two Word documents open at the same time? You’re out of luck.</p>
 <h4>Most people don’t create</h4>
@@ -88,6 +91,7 @@ The problem is that a tablet does some things really well: browsing the web, wat
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

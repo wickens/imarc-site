@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I realised this week that it has been seven years since I got my first iPhone, a 3GS model, back in 2009. I happened to be in the same place, Newport, Isle of Wight, which made me reminisce about how much has changed in"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>7 Years of iPhone</h1>
-  <p class="meta">6 Jul 2016</p>
+  <h1 class="post-title">7 Years of iPhone</h1>
+  <p class="meta"><time datetime="2016-07-06T20:30:13.000+00:00">6 Jul 2016</time></p>
   <p>I realised this week that it has been seven years since I got my first iPhone, a 3GS model, back in 2009. I happened to be in the same place, Newport, Isle of Wight, which made me reminisce about how much has changed in 7 years.</p>
 <p>Back then I had a Nokia N95, which had a brilliant camera and proper GPS – none of which could be said for the iPhone 3GS. Back then it was so unbelievably cool to be able to download a entire web page on a phone, or even a large file such as a podcast over 3G. My network plan included something like 500MB of data, but I never got anywhere near that limit. My iPhone changed this. At the time I was familiar with iOS, having owned the first generation iPod Touch, so getting a phone that did the same but more – an always-on Internet connection, a compass, a camera, and it was so much faster too (the ‘S’ in 3GS was for ‘speed’ remember) was absolutely brilliant. At the time I’d been working as a junior developer for just over 18 months – my first proper job as I like to say.</p>
 <p>It’s amazing what a difference 7 years makes. Back then, sitting smugly on a train or in a dentist waiting room surfing the Internet was only something us geeks did. Tweeting what you had for lunch was a novelty. Now technology has gone mainstream. Everyone is on the Internet all of the time. The iPhone was to mobile phones as broadband was to the Internet. It redefined normal.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

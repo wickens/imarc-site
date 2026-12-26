@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>AirPods Pro</h1>
-  <p class="meta">5 Mar 2020</p>
+  <h1 class="post-title">AirPods Pro</h1>
+  <p class="meta"><time datetime="2020-03-05T14:06:06.000+00:00">5 Mar 2020</time></p>
   <p>I’ve had the AirPods Pro for just over two months now, so I’m posting my thoughts in the hope that someone might find it useful to get a ‘normal’ person’s review. By ‘normal’, I mean someone isn’t a technology reviewer by profession, and so doesn’t receive the latest gadgets on a weekly basis, and as someone who had to shell out their own hard earned money for the privilege! (On a tangent, there are some great YouTube channels out there reviewing gadgets, but as soon as the creator goes ‘pro’ and suddenly has a £2,000 laptop or £1,200 phone every week, they loose part of what made them interesting, in my humblest of opinions).</p>
 <h2>AirPods Classic</h2>
 <p>I’ve been using AirPods since 2017 – boy does time fly, it seems like yesterday. I was immediately a fan. The main selling point for me was the fact there was no ‘on/off’ button, and you didn’t need to worry about leaving them switched on. I was forever leaving my other bluetooth headphones powered on and in my bag, and then getting frustrated when Siri didn’t work because it was listening to me through the headset and not my phone’s microphone. AirPods solved this brilliantly. The fact they were such an elegant package, and worked so seamlessly with the Apple Watch was also really cool. I swear running without my brick of an iPhone 8 Plus helps me get a better time. I still use my 2017 ‘original generation’ AirPods regularly, although the battery life is now a little under 2 hours when listening to music, or about 45 minutes if making a call. I can’t help but think the relatively quick degradation of AirPods’ battery compared to say my Plantronics BackBeat FIT (which I’ve had since 2015 and still manage 5 hours) is due to the fact they are constantly charging in the case when not in use. Apple released a feature for the iPhone in iOS 13 that stops your phone from charging all night, in order to lengthen the battery longevity. Using that same logic, being plugged in 90% of the time must take its toll on the AirPods’ battery. Needless to say, the convenience, small size and sheer utility meant I was excited about upgrading the the AirPods Pro.</p>
@@ -83,6 +86,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

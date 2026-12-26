@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">How to make your Kindle work with a BT Home Hub 3</a></li>
+    
+      <li><a href="#post-2">Flash can’t even get this right</a></li>
+    
+      <li><a href="#post-3">10 Years of the iPod</a></li>
+    
+      <li><a href="#post-4">Using Dropbox to synchronise existing folders</a></li>
+    
+      <li><a href="#post-5">Samsung copying Apple?</a></li>
+    
+      <li><a href="#post-6">Steve Jobs</a></li>
+    
+      <li><a href="#post-7">Six months on, my Kindle thoughts</a></li>
+    
+      <li><a href="#post-8">I Bought an iPad</a></li>
+    
+      <li><a href="#post-9">Why the JavaScript obsession?</a></li>
+    
+      <li><a href="#post-10">Goodbye iPhone, Hello HTC Desire S</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/12/04/how-to-make-your-kindle-work-with-a-bt-home-hub-3/">How to make your Kindle work with a BT Home Hub 3</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2011/12/04/how-to-make-your-kindle-work-with-a-bt-home-hub-3/">How to make your Kindle work with a BT Home Hub 3</a></h2>
   <p class="meta">
     <time datetime="2011-12-04T19:04:00.000+00:00">4 Dec 2011</time>
   </p>
@@ -78,10 +109,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I hope this is of use to someone – let me know in the comments if you’ve had the same problem.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/12/04/flash-cant-even-get-this-right/">Flash can’t even get this right</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2011/12/04/flash-cant-even-get-this-right/">Flash can’t even get this right</a></h2>
   <p class="meta">
     <time datetime="2011-12-04T19:02:04.000+00:00">4 Dec 2011</time>
   </p>
@@ -92,10 +122,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Is this bad UX or am I just wrong? I’d be interested in hearing comments.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/11/06/10-years-of-the-ipod/">10 Years of the iPod</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2011/11/06/10-years-of-the-ipod/">10 Years of the iPod</a></h2>
   <p class="meta">
     <time datetime="2011-11-06T21:00:00.000+00:00">6 Nov 2011</time>
   </p>
@@ -110,10 +139,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So just some of my iPod memories! I wonder what I’ll be using in 10 years time?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/11/05/using-dropbox-to-synchronise-existing-folders/">Using Dropbox to synchronise existing folders</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2011/11/05/using-dropbox-to-synchronise-existing-folders/">Using Dropbox to synchronise existing folders</a></h2>
   <p class="meta">
     <time datetime="2011-11-05T13:57:48.000+00:00">5 Nov 2011</time>
   </p>
@@ -132,10 +160,9 @@ Example:
 <p>Hope this might be of use to someone, and I hope Dropbox make doing this easier like Windows Live Mesh. Happy syncing!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/11/02/samsung-copying-apple/">Samsung copying Apple?</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2011/11/02/samsung-copying-apple/">Samsung copying Apple?</a></h2>
   <p class="meta">
     <time datetime="2011-11-02T00:36:31.000+00:00">2 Nov 2011</time>
   </p>
@@ -149,10 +176,9 @@ Example:
 <p>So not a great experience, and nothing like getting a new Apple product. Can’t say I would be eager to try any other of their products after this – what are your experiences?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/10/08/steve-jobs/">Steve Jobs</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2011/10/08/steve-jobs/">Steve Jobs</a></h2>
   <p class="meta">
     <time datetime="2011-10-08T14:06:22.000+00:00">8 Oct 2011</time>
   </p>
@@ -162,10 +188,9 @@ Example:
 <p><em>RIP Steve</em>.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/10/02/six-months-on-my-kindle-thoughts/">Six months on, my Kindle thoughts</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2011/10/02/six-months-on-my-kindle-thoughts/">Six months on, my Kindle thoughts</a></h2>
   <p class="meta">
     <time datetime="2011-10-02T10:28:05.000+00:00">2 Oct 2011</time>
   </p>
@@ -179,10 +204,9 @@ Example:
 <p>Of course, there’s no getting away from the fact that these things cost a lot of money, and the books themselves aren’t really that much cheaper than their paper counterparts (thanks somewhat to UK VAT laws, which mean digital books are subject to VAT, but traditional paper books are not). Taking an expensive gadget everywhere isn’t always an option, and you’ll probably want to buy a case for it. Oh, and please don’t do what I did and put the Kindle in the same bag as a bottle of sunscreen (yes, the case was a good investment!). That said, I think the benefits outweigh the negatives, and my Kindle has survived trips to the beach. I’d definitely recommend a Kindle.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/08/06/i-bought-an-ipad/">I Bought an iPad</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2011/08/06/i-bought-an-ipad/">I Bought an iPad</a></h2>
   <p class="meta">
     <time datetime="2011-08-06T19:36:00.000+00:00">6 Aug 2011</time>
   </p>
@@ -198,10 +222,9 @@ Example:
 <p>Highly recommended.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/08/05/why-the-javascript-obsession/">Why the JavaScript obsession?</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2011/08/05/why-the-javascript-obsession/">Why the JavaScript obsession?</a></h2>
   <p class="meta">
     <time datetime="2011-08-05T19:49:18.000+00:00">5 Aug 2011</time>
   </p>
@@ -212,10 +235,9 @@ Example:
 <p>This reminds me of when “RAD” was big in the mid-nineties, Visual Basic was the future (remember, in VB there was the variant data type that could be anything). A few years later Java was the future, with its strict enforcement of OO practises. Now it’s swung the other way with JavaScript and Ruby be touted as the way forward. What will be next I wonder?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2011/05/14/goodbye-iphone-hello-htc-desire-s/">Goodbye iPhone, Hello HTC Desire S</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2011/05/14/goodbye-iphone-hello-htc-desire-s/">Goodbye iPhone, Hello HTC Desire S</a></h2>
   <p class="meta">
     <time datetime="2011-08-03T19:46:01.000+00:00">3 Aug 2011</time>
   </p>
@@ -242,7 +264,6 @@ Example:
 <p>A highly recommended phone!</p>
 
 </article>
-<hr>
 
 
 

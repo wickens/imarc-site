@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Apple Upgrade Regret</a></li>
+    
+      <li><a href="#post-2">Print vs Digital Magazines</a></li>
+    
+      <li><a href="#post-3">iPhone OS 3</a></li>
+    
+      <li><a href="#post-4">WWDC 2014 Opening Keynote Thoughts</a></li>
+    
+      <li><a href="#post-5">The Nifty MiniDrive</a></li>
+    
+      <li><a href="#post-6">Is it time to stop assuming users have Flash installed?</a></li>
+    
+      <li><a href="#post-7">Xbox One: Initial Thoughts</a></li>
+    
+      <li><a href="#post-8">My History in Phones</a></li>
+    
+      <li><a href="#post-9">Samsung Easy Settings on Windows 8</a></li>
+    
+      <li><a href="#post-10">Kindle Paperwhite Review</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/11/29/apple-upgrade-regret/">Apple Upgrade Regret</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2014/11/29/apple-upgrade-regret/">Apple Upgrade Regret</a></h2>
   <p class="meta">
     <time datetime="2014-11-29T11:10:49.000+00:00">29 Nov 2014</time>
   </p>
@@ -84,10 +115,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Writing bug free software isn’t easy, I know that all too well, so I don’t feel like its fair to call out Apple as being any different to say, Microsoft (one word: <em>Excel</em>). However Apple could make the lives of its users easier by letting them downgrade! There’s nothing wrong with trying something, deciding it’s not for you right now, and going back. <strong>Software should be running on a device because the user wants it, not because they have no way of removing it.</strong></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/11/09/print-vs-digital-magazines/">Print vs Digital Magazines</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2014/11/09/print-vs-digital-magazines/">Print vs Digital Magazines</a></h2>
   <p class="meta">
     <time datetime="2014-11-09T19:34:01.000+00:00">9 Nov 2014</time>
   </p>
@@ -99,10 +129,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So glad I made the switch. Not sure I’ll be taking my iPad with me to the beach though. Sand and screens have never been a great mix. For that I’ll resort to good old paper.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/07/13/iphone-os-3/">iPhone OS 3</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2014/07/13/iphone-os-3/">iPhone OS 3</a></h2>
   <p class="meta">
     <time datetime="2014-07-13T20:45:54.000+00:00">13 Jul 2014</time>
   </p>
@@ -132,10 +161,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Released in 2007, the iPod Touch got its last software update on <a href="http://support.apple.com/kb/HT4013">February 2nd 2010</a>.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/06/02/wwdc-2014-opening-keynote-thoughts/">WWDC 2014 Opening Keynote Thoughts</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2014/06/02/wwdc-2014-opening-keynote-thoughts/">WWDC 2014 Opening Keynote Thoughts</a></h2>
   <p class="meta">
     <time datetime="2014-06-02T20:34:32.000+00:00">2 Jun 2014</time>
   </p>
@@ -153,10 +181,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 </ul>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/05/17/the-nifty-minidrive/">The Nifty MiniDrive</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2014/05/17/the-nifty-minidrive/">The Nifty MiniDrive</a></h2>
   <p class="meta">
     <time datetime="2014-05-17T12:49:02.000+00:00">17 May 2014</time>
   </p>
@@ -180,10 +207,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So would I recommend the Nifty Minidrive? My answer is yes if you’re aware of it’s limitations. For people who routinely shutdown their Macs instead of using sleep, they shouldn’t notice any big changes in battery life. If you need to store large, rarely used files then you shouldn’t notice the performance issues either. Hopefully the next version of OS X will iron out the battery life issues, and faster microSD cards will be released in the future, making it a good investment.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/05/04/is-it-time-to-stop-assuming-users-have-flash-installed/">Is it time to stop assuming users have Flash installed?</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2014/05/04/is-it-time-to-stop-assuming-users-have-flash-installed/">Is it time to stop assuming users have Flash installed?</a></h2>
   <p class="meta">
     <time datetime="2014-05-04T20:06:34.000+00:00">4 May 2014</time>
   </p>
@@ -192,10 +218,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So when setting up my MacBook with a clean installation of OS X 10.9, I decided to see if it was possible to live without Flash. My guess was it would be, and why not? One less thing installed on your system means a reduced attack surface for malware, fewer processes running and hence better longer life, and in my experience, fewer browser hangs. I was wrong however - instead of using “feature detection” (as good web developers should) to determine whether the browser supports the Flash alternative to video, “HTML5 Video”- it seems the vast majority of sites employ user agent sniffing and will only show you the non-Flash version if you’re on a known mobile device. I kept on being asked to install Flash, even though my iPad works just fine without it. User agent sniffing is the reason why sites designed for IE6 will ask you to “upgrade” if you visit in IE11 -I can forgive any web developer working back when IE6 came out in 2001 for following what was then a standard industry practice, but User Agent Sniffing is now generally <a href="http://ejohn.org/blog/future-proofing-javascript-libraries/">considered outdated</a>, so why are so many sites still doing it when it comes to playing video?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2014/01/11/xbox-one-initial-thoughts2/">Xbox One: Initial Thoughts</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2014/01/11/xbox-one-initial-thoughts2/">Xbox One: Initial Thoughts</a></h2>
   <p class="meta">
     <time datetime="2014-01-11T22:31:54.000+00:00">11 Jan 2014</time>
   </p>
@@ -215,10 +240,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I hope (and predict) Microsoft will keep updating the Xbox One as they did with the 360. I’ve only used it for a couple of days so far and you can only fairly judge a a games console after many months of usage. Overall I’m very pleased with it, and look forward to more exciting releases.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2013/09/12/my-history-in-phones/">My History in Phones</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2013/09/12/my-history-in-phones/">My History in Phones</a></h2>
   <p class="meta">
     <time datetime="2013-09-12T19:45:10.000+00:00">12 Sep 2013</time>
   </p>
@@ -264,10 +288,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Whatever happens my current phone will have to last me least another 18 months, whether I get the iPhone 6 or switch to Windows Phone 8 depends… all I know is that I’m unlikely to switch back to Android – although I would consider a Nokia again, having played with some of their newer (much more sturdy) phones.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2013/06/09/samsung-easy-settings-on-windows-8/">Samsung Easy Settings on Windows 8</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2013/06/09/samsung-easy-settings-on-windows-8/">Samsung Easy Settings on Windows 8</a></h2>
   <p class="meta">
     <time datetime="2013-06-09T16:34:50.000+00:00">9 Jun 2013</time>
   </p>
@@ -283,10 +306,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>One nice addition if the ability to turn your laptop into a wireless Access Point (yes, Macs have had this feature for years I know, and it’s very useful).</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2013/05/11/kindle-paperwhite-review/">Kindle Paperwhite Review</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2013/05/11/kindle-paperwhite-review/">Kindle Paperwhite Review</a></h2>
   <p class="meta">
     <time datetime="2013-05-11T11:47:35.000+00:00">11 May 2013</time>
   </p>
@@ -297,7 +319,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So I’m mixed about this one. A great screen, but missing physical buttons. I guess Amazon needs to save something to tempt people into upgrading again next year 😉</p>
 
 </article>
-<hr>
 
 
 

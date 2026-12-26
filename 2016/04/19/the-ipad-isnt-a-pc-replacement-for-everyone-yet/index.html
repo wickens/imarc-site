@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="When Apple announced the new iPad last week, Phil Schiller made a point of highlighting it as a replacement for the 600 million PCs that are over 5 years old."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>The iPad isn’t a PC replacement for everyone, yet</h1>
-  <p class="meta">19 Apr 2016</p>
+  <h1 class="post-title">The iPad isn’t a PC replacement for everyone, yet</h1>
+  <p class="meta"><time datetime="2016-04-19T20:24:13.000+00:00">19 Apr 2016</time></p>
   <p>When Apple announced the new iPad last week, Phil Schiller made a point of highlighting it as a replacement for the 600 million PCs that are over 5 years old.</p>
 <p>While I like that Apple is pushing the iPad a PC replacement – for many people it is (including myself, mostly); I do think that people still using a 5 year old PC are likely to be in the ‘technologically conservative’ camp and will therefore run up against limitations if they tried to use an iPad as a replacement.</p>
 <p>For example:</p>
@@ -90,6 +93,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

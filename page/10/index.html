@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">AirPods Rapid Warranty Replacement</a></li>
+    
+      <li><a href="#post-2">Xbox Can’t Connect to DHCP Server</a></li>
+    
+      <li><a href="#post-3">Salesforce Buys Slack</a></li>
+    
+      <li><a href="#post-4">The Spirit of the Rules</a></li>
+    
+      <li><a href="#post-5">Leave Productivity to Economists</a></li>
+    
+      <li><a href="#post-6">Is That Recommended Song an Advertisement?</a></li>
+    
+      <li><a href="#post-7">Should Homeworkers Be Taxed for the Privilege?</a></li>
+    
+      <li><a href="#post-8">Should We Give Up Trying to Estimate How Long It Takes to Write Software?</a></li>
+    
+      <li><a href="#post-9">Keeping Up to Date With Twitter Without Using Twitter</a></li>
+    
+      <li><a href="#post-10">Samsung TV Ads: Greed or Poor Taste?</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/03/airpods-rapid-warranty-replacement/">AirPods Rapid Warranty Replacement</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2020/12/03/airpods-rapid-warranty-replacement/">AirPods Rapid Warranty Replacement</a></h2>
   <p class="meta">
     <time datetime="2020-12-03T01:00:00.000+00:00">3 Dec 2020</time>
   </p>
@@ -78,10 +109,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So great service from Apple, but I wish they’d just offered to replace both earbuds. It seems likely at some point in the future my right AirPod Pro is going to have the same issue, but for now they are back in business and Apple’s 2-year warranty programme will take me through to January 2022.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/02/xbox-cant-connect-to-dhcp-server/">Xbox Can’t Connect to DHCP Server</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2020/12/02/xbox-cant-connect-to-dhcp-server/">Xbox Can’t Connect to DHCP Server</a></h2>
   <p class="meta">
     <time datetime="2020-12-02T20:44:58.000+00:00">2 Dec 2020</time>
   </p>
@@ -89,10 +119,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   <p>After not switching on my Xbox One for a few months, it wouldn’t connected to my WiFi. It kept saying “Can’t connect to DHCP Server”. Rebooting the router, and forgetting the WiFi network made no difference. In the end, the way to fix it was to <strong>go into my router’s network settings, look for the list of devices that had previous connected (and been assigned an IP address), and remove the Xbox from the list. Within minutes, my Xbox was back on the Internet, and downloading updates.</strong></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/02/salesforce-buys-slack/">Salesforce Buys Slack</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2020/12/02/salesforce-buys-slack/">Salesforce Buys Slack</a></h2>
   <p class="meta">
     <time datetime="2020-12-02T11:02:49.000+00:00">2 Dec 2020</time>
   </p>
@@ -101,10 +130,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I don’t use CRM Systems on a daily basis, but I have had to work on products that integrate with them. Salesforce is far easier to use and develop for than Microsoft Dynamics, so I think this deal could bode well for Slack users.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/12/01/the-spirit-of-the-rules/">The Spirit of the Rules</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2020/12/01/the-spirit-of-the-rules/">The Spirit of the Rules</a></h2>
   <p class="meta">
     <time datetime="2020-12-01T17:35:18.000+00:00">1 Dec 2020</time>
   </p>
@@ -113,10 +141,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>It’s crazy to see the British tabloids egging people on in trying and find loopholes in the UK Government’s Coronavirus restrictions. A better headline would have been “<em>Ignore lightweight Agriculture Minister George Eustice, and keep to the spirit of the rules</em>. <em>Viruses don’t care about your intent, technicalities, or what the Government says</em>”. Then again, there’s a reason why I didn’t go into journalism.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/11/26/leave-productivity-to-economists/">Leave Productivity to Economists</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2020/11/26/leave-productivity-to-economists/">Leave Productivity to Economists</a></h2>
   <p class="meta">
     <time datetime="2020-11-26T20:25:00.000+00:00">26 Nov 2020</time>
   </p>
@@ -126,10 +153,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>While on the face of it, <em>Productivity Score</em> does sound somewhat Orwellian, I think this is down to poor naming. What it really seems to be is a measure of how people use various Microsoft products. If it helps companies measure their ROI on Office 365 and respects privacy, then so be it. While it’s possible some gullible manager somewhere might equate software usage to productivity, I have faith that in most organisations this will not be the prevailing view. Productivity is all about efficiency of work produced, and is something that evening leading economists <a href="https://en.wikipedia.org/wiki/Productivity_paradox">struggle to grapple with</a>. Anyone who has spent more than 10 minutes in a modern workplace will tell you that simply having conference calls and creating Powerpoint presentations does not equate to being productive. Calls, emails, spreadsheets and whatever else <em>Productivity Score</em> measures are byproducts of productivity, not evidence of it.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/11/14/is-that-recommended-song-an-advertisement/">Is That Recommended Song an Advertisement?</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2020/11/14/is-that-recommended-song-an-advertisement/">Is That Recommended Song an Advertisement?</a></h2>
   <p class="meta">
     <time datetime="2020-11-14T17:00:00.000+00:00">14 Nov 2020</time>
   </p>
@@ -139,10 +165,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I never really got on with Spotify’s user interface, but I do use Apple Music due to its Siri and Apple Watch integration. The recommendations seem to be very US centric and can be very hit and miss. I’ve found a couple of new artists via Apple Music, but mostly I find most of my new music via <a href="https://www.bbc.co.uk/sounds/play/live:bbc_6music">6 Music</a>. I can’t see Apple selling out like this.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/11/14/should-homeworkers-be-taxed-for-the-privilege/">Should Homeworkers Be Taxed for the Privilege?</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2020/11/14/should-homeworkers-be-taxed-for-the-privilege/">Should Homeworkers Be Taxed for the Privilege?</a></h2>
   <p class="meta">
     <time datetime="2020-11-14T16:10:31.000+00:00">14 Nov 2020</time>
   </p>
@@ -155,10 +180,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Many office workers do not buy expensive takeaway food every day as the article suggests. Anecdotally, when we were at the office, I noticed a lot of my colleagues used to simply bring in last night’s leftovers in for lunch. Those that do buy lunch every day will likely drive demand in local shops and cafes. Even in lockdown, my local village bakery frequently has people queuing out of the door at lunchtime. All of this is to say that such for some, such a tax could make it more expensive to work from home, especially those who drive to work rather than take more expensive public transport. Do we really want people driving to the office just to save money? Let’s hope governments skip past this one, as there are plenty of other ways to increase tax revenue.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/10/18/should-we-give-up-trying-to-estimate-how-long-it-takes-to-write-software/">Should We Give Up Trying to Estimate How Long It Takes to Write Software?</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2020/10/18/should-we-give-up-trying-to-estimate-how-long-it-takes-to-write-software/">Should We Give Up Trying to Estimate How Long It Takes to Write Software?</a></h2>
   <p class="meta">
     <time datetime="2020-10-18T08:06:03.000+00:00">18 Oct 2020</time>
   </p>
@@ -168,10 +192,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>That said I think shorter iterations are useful when you are unsure of the value of a certain feature. Building the smallest MVP allows you to test the market in order to determine the value. The idea of setting a time budget and giving the team a couple of months to build out a feature without the overhead and bureaucracy that Scrum entails does seem incising however, and may be appropriate in some cases. I will try to keep this in mind as I develop projects in the future.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/10/11/keeping-up-to-date-with-twitter-without-using-twitter/">Keeping Up to Date With Twitter Without Using Twitter</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2020/10/11/keeping-up-to-date-with-twitter-without-using-twitter/">Keeping Up to Date With Twitter Without Using Twitter</a></h2>
   <p class="meta">
     <time datetime="2020-10-11T07:56:31.000+00:00">11 Oct 2020</time>
   </p>
@@ -180,10 +203,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>To solve this, I’m using a feature of <a href="https://feedbin.me">Feedbin</a> - my RSS sync service of choice. Feedbin allows you to include Twitter accounts as part of your RSS feed. This means you don’t have to “follow” the account, you never see how many “likes” or “retweets” a post has, and you can easily read any linked articles alongside other RSS subscriptions. There are no advertisements, no “recommended for you” lists, and best of all, you can’t see any replies either. No snark, no “<a href="https://unherd.com/2020/01/cast-out-how-knitting-fell-into-a-purity-spiral/">purity spirals</a>”, no inclination to reply or retweet anything myself. I’ve found that being a passive onlooker instead of an active participant on Twitter drastically reduces its addictiveness.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2020/10/01/samsung-tv-ads-greed-or-poor-taste/">Samsung TV Ads: Greed or Poor Taste?</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2020/10/01/samsung-tv-ads-greed-or-poor-taste/">Samsung TV Ads: Greed or Poor Taste?</a></h2>
   <p class="meta">
     <time datetime="2020-10-01T19:48:11.000+00:00">1 Oct 2020</time>
   </p>
@@ -195,7 +217,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>This is why my Samsung TV is no longer connected to the Internet. Instead, I use an Apple TV to stream media. If you can’t do that, then I recommend using a Raspberry Pi and installing <a href="https://pi-hole.net/">PiHole</a> to block the ads. Even the cheapest model will run PiHole, and it’s laughably easy to install.</p>
 
 </article>
-<hr>
 
 
 

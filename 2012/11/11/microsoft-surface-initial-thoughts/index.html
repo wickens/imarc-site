@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I've been using the new Microsoft Surface running Windows RT this weekend, so I thought I'd post by initial thoughts. This was one borrowed from the office."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Microsoft Surface - Initial Thoughts</h1>
-  <p class="meta">11 Nov 2012</p>
+  <h1 class="post-title">Microsoft Surface - Initial Thoughts</h1>
+  <p class="meta"><time datetime="2012-11-11T21:10:49.000+00:00">11 Nov 2012</time></p>
   <p>I’ve been using the new Microsoft Surface running Windows RT this weekend, so I thought I’d post by initial thoughts. This was one borrowed from the office.</p>
 <p>I’d installed Windows 8 on my laptop and my first thoughts weren’t that good. The ‘Metro’ interface was vastly different to Windows 7, and having to right-click to get menus to appear seemed counter-intuitive. I couldn’t even work out how to copy a hyperlink from the built-in mail client. Having now used Windows 8 on a touch device for the first time, it finally made sense.</p>
 <p>Based on ARM, the Surface only runs apps downloaded from the Microsoft App Store. You get Office Home and Student bundled, although these run in desktop mode. The only reason I can assume they run on the desktop is because Microsoft didn’t have time to port them to Metro (no simple task, I’m sure). It does however make the surface confusing, since the desktop only shows up as 1 app when you use the Metro task switching functionality, when in reality you could have 3 or 4 apps open on the desktop.</p>
@@ -79,6 +82,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

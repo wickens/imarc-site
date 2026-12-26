@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Farewell .net Magazine</h1>
-  <p class="meta">21 Jun 2020</p>
+  <h1 class="post-title">Farewell .net Magazine</h1>
+  <p class="meta"><time datetime="2020-06-21T20:46:23.000+00:00">21 Jun 2020</time></p>
   <p>I recently came across the sad news that <em>.net - the internet magazine</em> published its last issue in April 2020.</p>
 <p>.net magazine was hugely influential to me as a teenager, capturing the excitement of the Internet in the late 90s. Some of my earliest memories of using the Internet revolve around .net magazine. Within its pages I learnt many things about how the Internet works; how to configure domain names, what emoticons meant, tips to avoid spam, what a flamewar was and how to solve problems with Netscape and Outlook Express, to name a few. The first issue I remember buying (issue 54 if I recall correctly, in late 1998) even had an interview with David Bowie, talking about amongst other things, his recently launched Internet Service Provider (ISP), BowieNet. Bowie was incredibly <a href="https://www.msn.com/en-gb/entertainment/music/this-david-bowie-clip-from-1999-eerily-predicted-how-we-use-the-internet-today/ar-BB15vKIC">forward thinking</a>, however music artists running their own ISPs never did take off (though I seem to recall some who’ve been successful at making headphones). <em><a href="https://imarc.co.uk/david-bowie-netmag-interview/">[Update: it was issue 55, and I’ve scanned the Bowie interview for anyone interested]</a></em></p>
 <p>Even now, 22 years later, I can recall the excitement of installing the Internet Explorer 5 beta from the cover CD and marvelling at how it dramatically changed the way Windows 98 operated. Strangely, I have a memory of disconnecting from the Internet, in order to phone a hotline to get a code that would let me use one of the applications included on the cover CD, “Starfish Internet Sidekick”. The code was “MANAGER”. It’s weird how such memories stick with us. My first look at Mac OS X was from a preview in .net magazine, which touted its photorealistic icons and UNIX underpinnings - I never thought back then that one day in the year 2020 I’d be sitting at a laptop writing this, running the same OS, still using essentially the same UI paradigm, only with far less photorealistic icons.</p>
@@ -84,6 +87,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

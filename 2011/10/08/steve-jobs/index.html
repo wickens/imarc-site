@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="A lot has been said about the passing of Steve Jobs. The reason I am sad about his death is that Apple (under his leadership) was the first company to make technology products mainstream and fashionable. Gadget lovers"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Steve Jobs</h1>
-  <p class="meta">8 Oct 2011</p>
+  <h1 class="post-title">Steve Jobs</h1>
+  <p class="meta"><time datetime="2011-10-08T14:06:22.000+00:00">8 Oct 2011</time></p>
   <p>A lot has been said about the passing of Steve Jobs. The reason I am sad about his death is that Apple (under his leadership) was the first company to make technology products mainstream and fashionable. Gadget lovers like me had long been on the side-lines with their PDAs and gigantic smartphones but Steve Jobs changed all that – the iPod and iPhone made it normal to want to carry more than 15 songs around with you on the train, or to sit in a coffee shop browsing the web on your phone. The iPad is at long last a device which can be switched on instantly like an appliance, but can do almost anything you would desire to do on a full-sized laptop.</p>
 <p>From the first Apple product I owned (the G3 slot loading iMac, released in 2001), to the  second (the first iPod – yes people laughed at me for wearing white headphones, and I still think the physical click-wheel device was the best of the classic iPods) to the iPad I purchased recently, they’ve all been accompanied by an enchanting Steve Jobs announcement. It will feel odd not seeing that again, and is something I will definitely miss.</p>
 <p><em>RIP Steve</em>.</p>
@@ -80,6 +83,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

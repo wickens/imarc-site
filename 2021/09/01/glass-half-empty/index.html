@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Glass: Half Empty</h1>
-  <p class="meta">1 Sep 2021</p>
+  <h1 class="post-title">Glass: Half Empty</h1>
+  <p class="meta"><time datetime="2021-09-01T07:56:56.000+00:00">1 Sep 2021</time></p>
   <p><img src="/wp-content/uploads/2021/09/glass-app-review.jpg?w=398" alt=""></p>
 <p>Like every other Apple-focused technology enthusiast with spare time on their hands, I’ve been trying out <a href="https://glass.photo/updates/hello">Glass</a>, a new app for sharing photos. Its biggest selling point according to the creators, is that they are in fact <em>selling</em> it. Unlike rivals Instagram and Flickr, Glass is not for <em>“selfies, stories, quick snaps, or influencers”</em> and there is no free tier. Instead, Glass costs £4.49 per month or £25.99 for the year as an introductory offer, going up to around £48.00 per annum after the introductory period is over.</p>
 <p>As someone who loves photography, but dislikes the way in which Instagram has turned into a late 90s glossy lifestyle magazine with its over-reliance on filters and airbrushing, Glass seemed like a breath of fresh air. In addition to selling this app instead of selling out their users, Glass also does away with traditional social media metrics: like counts and follower counts. While these seemed innocent and innovative in 2010, it has become apparent that such metrics though meaningless in themselves can be terrible for our mental health, and certainly do no correspond with any real sense of worth or value. The business model of selling the app instead of customer data means that in theory it doesn’t matter how long someone spends in Glass, because they are not optimising to maximise eyeballs on ads. This allows Glass to forego the algorithmic timeline that every other social media platform uses and instead offer a simple chronological timeline and feels more like Twitter circa 2009.</p>
@@ -80,6 +83,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

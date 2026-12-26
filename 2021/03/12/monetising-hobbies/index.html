@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Monetising Hobbies</h1>
-  <p class="meta">12 Mar 2021</p>
+  <h1 class="post-title">Monetising Hobbies</h1>
+  <p class="meta"><time datetime="2021-03-12T08:42:13.000+00:00">12 Mar 2021</time></p>
   <p><img src="/wp-content/uploads/2021/03/marc-running.jpg?w=1024" alt=""></p>
 <p><em>That’s me (right) - want your logo on display?</em></p>
 <p>I am looking for ways to monetise my running.  I usually run 5 kilometres a couple of times during the week and a longer 10 mile (16.10K) run at the weekend. This is a heavy time investment. The 5K runs take between 22 and 30 minutes depending on the weather, my energy levels and the incline of the route. Similarly, the 10 mile run takes usually takes around 1 hour and 26 minutes from my Sunday. This may seem like a small slice of the weekend, but I have to make sure I get up extra early and eat a good breakfast and then wait for a couple of hours before I’m ready to start pounding the pavement. On my return, I need a shower, followed by a long recovery period which involves eating again and then sitting still for a few hours. There are other costs too; a decent pair of running shoes costs between £100 and £120, and only last a year. I could pay less, but I like to support smaller, specialist running shops rather than the likes of Sports Direct. I also need shoes that offer strong support due to the weird way I run which increases the price still. Not forgetting too the copious amount of pasta and other carbohydrates I have to consume. Running costs more than you’d think.</p>
@@ -79,6 +82,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

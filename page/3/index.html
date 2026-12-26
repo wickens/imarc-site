@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Apple’s Notification Summaries: Why Starting Small Still Matters in AI</a></li>
+    
+      <li><a href="#post-2">A Great Website for UK Train Commuters</a></li>
+    
+      <li><a href="#post-3">On MKBHD’s New App</a></li>
+    
+      <li><a href="#post-4">Be the Main Character</a></li>
+    
+      <li><a href="#post-5">Troubleshooting GLIBCXX_3.4.26 Error on Raspberry Pi: .NET 9 Compatibility Issue</a></li>
+    
+      <li><a href="#post-6">Apple Vision Pro…blematic</a></li>
+    
+      <li><a href="#post-7">Microsoft: This Feels Desperate Now</a></li>
+    
+      <li><a href="#post-8">Fixing Focus Modes on iOS</a></li>
+    
+      <li><a href="#post-9">Why Is My Apple Watch Not Charging to 100%?</a></li>
+    
+      <li><a href="#post-10">Now in the Fediverse</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/12/19/apples-notification-summaries-why-starting-small-still-matters-in-ai/">Apple’s Notification Summaries: Why Starting Small Still Matters in AI</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2024/12/19/apples-notification-summaries-why-starting-small-still-matters-in-ai/">Apple’s Notification Summaries: Why Starting Small Still Matters in AI</a></h2>
   <p class="meta">
     <time datetime="2024-12-19T21:42:07.000+00:00">19 Dec 2024</time>
   </p>
@@ -86,10 +117,9 @@ The BBC made a complaint to the US tech giant after Apple Intelligence, which us
 <p>By starting small and focusing on where summarisation adds the most value, Apple could have delivered a more refined and impactful feature, avoiding many of the issues we’ve seen reported .</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2025/10/29/the-best-uk-train-times-service-for-commuters-no-app-needed/">A Great Website for UK Train Commuters</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2025/10/29/the-best-uk-train-times-service-for-commuters-no-app-needed/">A Great Website for UK Train Commuters</a></h2>
   <p class="meta">
     <time datetime="2024-10-29T08:59:00.000+00:00">29 Oct 2024</time>
   </p>
@@ -99,10 +129,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>Enter <a href="https://trntxt.uk"><strong>trntxt.uk</strong></a>. It’s a simple website that lets you enter your starting station and destination, generating a unique URL you can bookmark or add to your phone’s home screen. You can instantly see the next train, its duration (helpful for avoiding the slow ones), its ETA, and the platform. It’s perfect for commuters — and it’s free.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/09/25/on-mkbhds-new-app/">On MKBHD’s New App</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2024/09/25/on-mkbhds-new-app/">On MKBHD’s New App</a></h2>
   <p class="meta">
     <time datetime="2024-09-25T22:57:19.000+00:00">25 Sep 2024</time>
   </p>
@@ -114,10 +143,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>What’s even more annoying and depressing is the inability to separate the appreciation of art from the act of commerce. Perhaps people didn’t expect someone reportedly already making millions to charge so much for so little. The app description mentions “teaming up with top-tier digital artists,” so it’s not as if it’s even showcasing lesser-known artists who might benefit from the app’s exposure and thus warrant some philanthropy. Gruber is wrong here. You can appreciate good design while also thinking £12/month is a rip-off.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/09/21/be-the-main-character/">Be the Main Character</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2024/09/21/be-the-main-character/">Be the Main Character</a></h2>
   <p class="meta">
     <time datetime="2024-09-21T07:14:30.000+00:00">21 Sep 2024</time>
   </p>
@@ -129,10 +157,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>A social networking app where you are the centre of the universe, surrounded by bots constantly providing you with positive reinforcement and worshipping your every word. Elon Musk must be kicking himself – he could have saved $44 billion.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/08/15/troubleshooting-glibcxx3426-error-on-raspberry-pi-net-9-compatibility-issue/">Troubleshooting GLIBCXX_3.4.26 Error on Raspberry Pi: .NET 9 Compatibility Issue</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2024/08/15/troubleshooting-glibcxx3426-error-on-raspberry-pi-net-9-compatibility-issue/">Troubleshooting GLIBCXX_3.4.26 Error on Raspberry Pi: .NET 9 Compatibility Issue</a></h2>
   <p class="meta">
     <time datetime="2024-08-15T19:37:54.000+00:00">15 Aug 2024</time>
   </p>
@@ -144,10 +171,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>It turned out the issue was caused by using .NET 9. <strong>Downgrading the project to .NET 8 resolved it</strong>. I’m unsure whether Microsoft or Raspbian needs to address compatibility with .NET 9, but as it didn’t impact my code, it wasn’t a problem for me.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/04/30/apple-vision-problematic/">Apple Vision Pro…blematic</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2024/04/30/apple-vision-problematic/">Apple Vision Pro…blematic</a></h2>
   <p class="meta">
     <time datetime="2024-04-30T15:17:05.000+00:00">30 Apr 2024</time>
   </p>
@@ -160,10 +186,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>So, while the nerd in me is ready to be wowed by the Apple Vision Pro, I find myself despairing as I think about a potential future where we are always plugged in, online, and unable to escape work. I can’t help but think this isn’t what technology was supposed to be about. I have to ask myself, would the figure from Apple’s famous 1984 commercial who throws a sledgehammer at the big screen be wearing an Apple Vision Pro, does the screen itself represent Apple latest Vision?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2024/02/25/microsoft-this-feels-desperate-now/">Microsoft: This Feels Desperate Now</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2024/02/25/microsoft-this-feels-desperate-now/">Microsoft: This Feels Desperate Now</a></h2>
   <p class="meta">
     <time datetime="2024-02-25T09:08:53.000+00:00">25 Feb 2024</time>
   </p>
@@ -175,10 +200,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>Anyway, it’s a desperate look. Please Microsoft, show some class!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2023/12/03/fixing-focus-modes-on-ios/">Fixing Focus Modes on iOS</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2023/12/03/fixing-focus-modes-on-ios/">Fixing Focus Modes on iOS</a></h2>
   <p class="meta">
     <time datetime="2023-12-03T11:50:19.000+00:00">3 Dec 2023</time>
   </p>
@@ -190,10 +214,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>I’m not quite sure how Apple missed the obvious on this one. Perhaps they are stuck dealing with technical debt and the current system is a compromise based on what is technically achievable. Perhaps they genuinely think the current system is adequate. Perhaps I’m the outlier. Either way, I hope they address this issue. Currently, iOS still makes it far too difficult to separate work and personal content.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2023/10/13/why-is-my-apple-watch-not-charging-to-100/">Why Is My Apple Watch Not Charging to 100%?</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2023/10/13/why-is-my-apple-watch-not-charging-to-100/">Why Is My Apple Watch Not Charging to 100%?</a></h2>
   <p class="meta">
     <time datetime="2023-10-13T10:31:27.000+00:00">13 Oct 2023</time>
   </p>
@@ -210,10 +233,9 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
 <p>That said, the feature is it is perhaps not <em>visible</em> enough. Various technical support forms and subreddits have been flooded with people who think their watch is malfunctioning. As is often the case with Apple, you are probably best off simply not looking at the battery meter and just using the watch. If you do notice the battery is not fully charged but think you might need it to be, the support document details how to temporarily disable the feature (note, you need follow the instructions while the watch is connected to power).</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2023/10/11/now-in-the-fediverse/">Now in the Fediverse</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2023/10/11/now-in-the-fediverse/">Now in the Fediverse</a></h2>
   <p class="meta">
     <time datetime="2023-10-11T18:34:51.000+00:00">11 Oct 2023</time>
   </p>
@@ -221,7 +243,6 @@ TheTrainLine is arguably focused on planning journeys, and the National Rail app
   <p>Wordpress <a href="https://wordpress.com/blog/2023/10/11/activitypub/">have enabled support for ActivtyPub</a>. So you can now follow this blog on platforms such as Mastodon by searching for <strong><em><a href="mailto:imarc.co.uk@imarc.co.uk">imarc.co.uk@imarc.co.uk</a></em></strong> - let me know if it works by replying to this post.</p>
 
 </article>
-<hr>
 
 
 

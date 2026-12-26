@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="On my first day In San Francisco I decided to visit as much as I could on foot, given my jet lagged body state and the uncompromising value of the pound to the dollar making taxis (even Uber) very expensive. I started"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>First Day in San Francisco</h1>
-  <p class="meta">3 Sep 2016</p>
+  <h1 class="post-title">First Day in San Francisco</h1>
+  <p class="meta"><time datetime="2016-09-03T17:38:14.000+00:00">3 Sep 2016</time></p>
   <p>On my first day In San Francisco I decided to visit as much as I could on foot, given my jet lagged body state and the uncompromising value of the pound to the dollar making taxis (even Uber) very expensive. I started off by taking a walk to the Coit Tower. It was only a fifteen minute walk away, but I was quickly astounded by how steep the roads in San Francisco are – some of them even have steps instead of pathways because it would be impossible to walk up. I would not want to drive a manual car over here. With thanks to walking directions on my Apple Watch, I found the tower with no trouble and paid $8 to ride up in the lift. As I’ve always found on my trips to anywhere in the USA, the guides who work at these types of attractions are brilliant – brimming with a genuine love of what they do. The lady looking after the queue was as friendly as ever and gave me plenty of tips for other places to visit after this one. Once at the top of the tower the views were breathtaking – it’s not the tallest building in SF, but nevertheless the view is stunning.</p>
 <p>After spending a good 20 minutes taking in the view and getting some good photographs (I was paranoid about dropping my iPhone from the top – I wonder how many people actually do that?) I went back down and headed towards the bay, assuming there would be something interesting to see there. I was not wrong. Pier 39 was brimming with live music (I got a signed CD from a band called The Luck – I’m sure they will be huge one day), performers, shops and stalls selling donuts, cookies, pretzels and everything else you want to eat but know you shouldn’t.
 After watching a show and some excellent music, I mooched around for a bit, soaking up the atmosphere, before walking on to Fishermans Wharf. From here I caught a tour boat that took us out under the Golden Gate Bridge and around the former prison island of Alcatraz. It was a really fun trip, and the audio narration was decent. It did start to get rather choppy as we got all the way out to the Golden Gate Bridge, but this only added to the sense of fun.</p>
@@ -75,6 +78,7 @@ After watching a show and some excellent music, I mooched around for a bit, soak
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Goodbye Nokia N95, Hello iPhone</h1>
-  <p class="meta">8 Jul 2009</p>
+  <h1 class="post-title">Goodbye Nokia N95, Hello iPhone</h1>
+  <p class="meta"><time datetime="2009-07-08T20:14:00.000+00:00">8 Jul 2009</time></p>
   <p>For the past two years, I’ve been using the Nokia N95. At the time of its release, it was revolutionary. Even today, it holds its own when compared to the majority of phones on the market. From a top-quality camera with flash and autofocus, a GPS receiver and built-in sat-nav, DVD-quality video recording, to the more gimmicky two-way slider, the N95 really is the bee’s knees.</p>
 <p>However, it was time for an upgrade. I seriously contemplated sticking with T-Mobile and the N95, perhaps switching to a cheaper tariff. But the N95’s biggest flaw let me down: build quality. My first N95 had a loose keypad, and the volume-up button broke. After about 20 months, the volume-up button broke on my second handset as well. A quick Google search reveals it’s a common fault. Whereas Nokias were once virtually indestructible (think 3310), the N95 was a fragile ornament. Other aspects of the N95 began to bug me too. The upper keypad is too cramped, making it easy to accidentally exit an application when trying to press the ‘C’ key. Application start-up times are also slow; nothing feels seamless. I decided I needed a new phone.</p>
 <p>I was torn between the iPhone and the N97. After the disappointing build quality of the N95, I swore never to return to Nokia, which is a big deal for me. I’ve owned the 3330, 3510i, 6630, 6100, and 6230i – and of course the N95 – since 2001. I tried out the N97, and it looks amazing. The camera is top-notch, and it feels a lot more solid than the N95. However, the touchscreen is very poor. Like the 5800, it’s resistive, which means it works on pressure, making it a real chore to use. The UI isn’t designed for touch but rather adapted for it, and poorly in my opinion. Still, the slide-out keyboard and integrated flash in the browser were tempting enough to keep me interested. Yet, I decided to stick to my guns and not risk another N95 disappointment. I opted for the iPhone.</p>
@@ -83,6 +86,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

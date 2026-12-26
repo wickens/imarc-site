@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Microsoft: This Feels Desperate Now</h1>
-  <p class="meta">25 Feb 2024</p>
+  <h1 class="post-title">Microsoft: This Feels Desperate Now</h1>
+  <p class="meta"><time datetime="2024-02-25T09:08:53.000+00:00">25 Feb 2024</time></p>
   <p><img src="/wp-content/uploads/2024/02/microsoft-edge-dark-pattern.png?w=268" alt=""></p>
 <p>Andrew Cunningham at Ars Technica has written a nearly 3,000 word article explaining <a href="https://arstechnica.com/gadgets/2024/02/what-i-do-to-clean-up-a-clean-install-of-windows-11-23h2-and-edge/">how to remove advertisements and other annoyances from Windows 11 and Microsoft Edge</a>. Microsoft are not alone in degrading the quality of their software in order to sell more services, <a href="https://imarc.co.uk/2021/02/18/squashing-services-into-apps/">Apple has been doing this as lot recently too.</a> With Microsoft though it feels increasingly desperate. Its Copilot feature acts like a thin wrapper around the OpenAI API, no doubt created in order so that Microsoft can be seen as fully riding the LLM bandwagon. Of course the resulting stock price bump from this perception was probably factor here as well. Its garish icon is placed on the taskbar by default, yet has no intuitive way to be removed. You’d think would be able to simply right-click and unpin it like any other icon, right? Of course not. Instead, you have to dig around in the system settings app. Either their UX designers are bad at their jobs, or more likely a manager stepped in and said <em>“Actually, let’s enhance the friction in removing the icon; my forthcoming bonus hinges on maximising user engagements with it. (evil laugh)”</em></p>
 <p>The same is true in Microsoft Edge. Any setting that Microsoft would rather you didn’t change is unbelievably difficult to find. Want to remove the side bar, or change the default search engine from Bing? One might think, perhaps naively, that altering something as basic as the default search engine shouldn’t require a degree in computer science. Yet, here I am, resorting to the wisdom of Google search to uncover the elusive setting (I did try asking Microsoft Copilot, but alas, it came back with something completely unrelated). Edge is also desperate for me to make it the default browser. Instead of cutting to the chase, it dances around like a slick sales rep, coyly offering me the choice of “Microsoft’s Recommended Settings” as if I’m choosing to enhance my computer security, when really it’s more about padding Microsoft’s bottom line.</p>
@@ -76,6 +79,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

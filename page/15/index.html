@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">You don’t need a new Apple Watch, but the ecosystem does</a></li>
+    
+      <li><a href="#post-2">Some thoughts on the new Apple Watch Series 3</a></li>
+    
+      <li><a href="#post-3">AirPods</a></li>
+    
+      <li><a href="#post-4">Running Gadgets</a></li>
+    
+      <li><a href="#post-5">Apple Pay works over £30 in the UK</a></li>
+    
+      <li><a href="#post-6">2016 in Review</a></li>
+    
+      <li><a href="#post-7">Apple just gave me a new smartwatch, for free</a></li>
+    
+      <li><a href="#post-8">First Day in San Francisco</a></li>
+    
+      <li><a href="#post-9">Improving digital media rights</a></li>
+    
+      <li><a href="#post-10">On the plus side</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/09/27/you-dont-need-a-new-apple-watch-but-the-ecosystem-does/">You don’t need a new Apple Watch, but the ecosystem does</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2017/09/27/you-dont-need-a-new-apple-watch-but-the-ecosystem-does/">You don’t need a new Apple Watch, but the ecosystem does</a></h2>
   <p class="meta">
     <time datetime="2017-09-27T19:43:13.000+00:00">27 Sep 2017</time>
   </p>
@@ -77,10 +108,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So why have Apple released it now, when it’s probably not ‘as ready’ as they’d like? My guess is that it helps the watch’s neglected app ecosystem. Now all of a sudden, rich people with their cellular Apple Watches are going to want to send WhatsApp messages from their watch. Time to build an app, WhatsApp. The same could be said for lots of the big players who’ve not yet bothered building watch apps. watchOS apps have been able to work somewhat independently from the phone for a couple of years now, by this I mean they can connect to the Internet (via WiFi or the phone), get their data and present it to the user interface without the phone. Original watchOS apps needed the phone for absolutely everything, including updating UI. Twitter and BBC News, to name just a few, still haven’t updated their apps to benefit from this new way of coding apps (which vastly improves performance), but now faced with a user base that doesn’t have their phone with them but expects the app to work, they might feel inclined to.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/09/14/apple-watch-series-3/">Some thoughts on the new Apple Watch Series 3</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2017/09/14/apple-watch-series-3/">Some thoughts on the new Apple Watch Series 3</a></h2>
   <p class="meta">
     <time datetime="2017-09-14T20:25:07.000+00:00">14 Sep 2017</time>
   </p>
@@ -92,10 +122,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So will I be upgrading to the Series 3? In short, no. I bought an Apple Watch last year, and I’m going to make it last.⌚️</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/05/12/airpods/">AirPods</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2017/05/12/airpods/">AirPods</a></h2>
   <p class="meta">
     <time datetime="2017-05-12T19:41:00.000+00:00">12 May 2017</time>
   </p>
@@ -103,10 +132,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   <p>When Apple first announced the AirPods there was a lot of hyperbole in the media about them being Apple’s next big ‘wearable’ device. For a company that <a href="http://fortune.com/2011/03/05/apples-speeds-and-feeds-is-a-preemptive-strike/">famously said that speeds an feeds did not matter</a>, there was a of emphasis on the fact these headphones contained a “W1” chip that could do all sorts of smarts other headphones could not. I use Bluetooth headphones <a href="http://www.lostinlogic.com/blog/2017/04/running-gadgets/">extensively</a>: at work I have a pair of over-the-ear noice cancelling headphones that double up as a headset for making calls. They are excellent at both cancelling the noise around me so I can’t hear it when listening to music, and also at removing external noise so other people can’t hear me when I’m phoning them. I also use a different pair for running - they are average sound quality, but they are sweat proof and let in external noise making them safe for road-running. Both these headsets have an onboard chip: The big ones I use in the office are able to tell me if I start speaking and my microphone is muted, alleviating the frustration of sharing your greatest idea on a conference call and wondering why nobody even acknowledged you. The sports pair aren’t as sophisticated but can tell me how much battery life I have left, telling me there is some smarts going on inside the headphones. So having ‘smarts’ inside a pair of headphones is nothing new. I’m sure they could come up with a brand name for their silicone chips to, but to me, the W1 in the AirPods is meaningless in of itself. So what makes the AirPods better than any other headphones? It’s the integration between hardware and software - Apple’s usual strength. In this case not only the integration between hardware and software on the AirPods themselves, but also between the AirPods’ software and the iOS device they’re paired to. My biggest frustration with existing Bluetooth headphones is that they stay connected to my phone when I’m not wearing them. How many times have I tried to use Siri, and realised after 3 attempts that it’s not working because I’ve left my Bluetooth headphones on and they’re still connected but in my gym bag. AirPods solve this beautifully. The other big problem with Bluetooth that AirPods solve is pairing. Recent Bluetooth headphones are not difficult to pair: there’s no passcode (it was always 0000 anyway so it seemed pointless) it’s just a case of putting the headset into ‘pair mode’ and then choosing it from the Bluetooth menu. Unless you’ve paired it with another device since you last used it with the one you’re trying to use it with now, in which case you need to un-pair and re-pair. Usually you need to see a few error message before you realise this is the case. This of course means if you want to use them with that other device again you’ll need to repeat the process. Not a big hardship, but a small piece of friction that meant I rarely bothered to use my headphones with other devices. AirPods make switching devices as simple as selecting ‘Marc’s AirPods’ from a menu. No pairing, no need to remember about which device I used last. It’s not quite as magic as I had hoped for - it doesn’t just know I’m using an iPad now and so switch automatically, but hey you can’ have everything. So overall I am impressed with my third set of Bluetooth headphones. The AirPods won’t replace my headset at work for calls, because I need noise cancelling at work. I will use them for running, walking and working out however. They are especially good around the house while doing chores etc. Their frictionless nature means I’ll use them whenever I would have just use the phone’s external speaker before. The quality of phone calls is surprisingly low, making me think Apple’s switching to a different Bluetooth profile or something. Hopefully this will be fixed in a firmware update. Some other random thoughts: - Siri is pretty unreliable, it’s generally not worth the hassle. In the rare case that it understands what I meant, the phone will often respond by displaying an answer on the screen, defeating the point of using the headset. - They seem very secure in the ears. - They look silly, but so did white earbuds when they first came out. - i sometimes feel a bit self-conscious when wearing them, especially if I’m on a train wearing an Apple Watch and reading on an iPad. I feel like I’m in an Apple advertisement (though I’m not good looking enough to actually be in one). - It seems weird that if I go for a run with my Apple Watch, and my iPhone, and use Siri on the AirPods, I can’t start a workout using AirPods because they’re connected to the phone. This says more about Siri’s inconsistencies than the AirPods. - Opening the case near an iPhone causes a menu to show on the phone with details about the AirPods’ battery life. It doesn’t do this on iPads and Macs, presumably because it needs NFC, which they don’t have, but I’m not sure.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/04/01/running-gadgets/">Running Gadgets</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2017/04/01/running-gadgets/">Running Gadgets</a></h2>
   <p class="meta">
     <time datetime="2017-04-01T20:07:39.000+00:00">1 Apr 2017</time>
   </p>
@@ -123,10 +151,9 @@ My only complaint would be the way it’s worn. It’s a strap you wear around y
 <p>And that is ist. I’m not going to go into non-gadgety stuff like trainers and running clothes… because, well, I don’t really find any of that very interesting. Hope this was useful.  🙂</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2017/01/22/apple-pay-works-over-30-in-the-uk/">Apple Pay works over £30 in the UK</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2017/01/22/apple-pay-works-over-30-in-the-uk/">Apple Pay works over £30 in the UK</a></h2>
   <p class="meta">
     <time datetime="2017-01-22T19:01:07.000+00:00">22 Jan 2017</time>
   </p>
@@ -136,10 +163,9 @@ My only complaint would be the way it’s worn. It’s a strap you wear around y
 <p>So try it out in your local shops and see if they’re using the latest kit. You might find you can leave the wallet at home most days. Welcome to the future!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2016/12/29/2016-in-review/">2016 in Review</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2016/12/29/2016-in-review/">2016 in Review</a></h2>
   <p class="meta">
     <time datetime="2016-12-29T17:56:27.000+00:00">29 Dec 2016</time>
   </p>
@@ -175,10 +201,9 @@ As October began I’d still not made any progress with the mortgage offer – i
 <p>Congratulations on making it to the end of this article, wishing you Happy New Year!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2016/09/19/apple-just-gave-me-a-new-smartwatch-for-free/">Apple just gave me a new smartwatch, for free</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2016/09/19/apple-just-gave-me-a-new-smartwatch-for-free/">Apple just gave me a new smartwatch, for free</a></h2>
   <p class="meta">
     <time datetime="2016-09-19T20:33:31.000+00:00">19 Sep 2016</time>
   </p>
@@ -192,10 +217,9 @@ As October began I’d still not made any progress with the mortgage offer – i
 <p>I’ve always been compelled by the idea of having a computer strapped to my wrist, accessible at any time. This ‘ambient computing’ experience is finally realised with watchOS 3. What is really needed now is a watch with it’s own cellular modem, so the phone truly becomes an optional extra.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2016/09/03/san-francisco-day-1/">First Day in San Francisco</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2016/09/03/san-francisco-day-1/">First Day in San Francisco</a></h2>
   <p class="meta">
     <time datetime="2016-09-03T17:38:14.000+00:00">3 Sep 2016</time>
   </p>
@@ -206,10 +230,9 @@ After watching a show and some excellent music, I mooched around for a bit, soak
 <p>After this, feeling pretty exhausted (my body thought it was 3am still), I sat looking out over he bay and read a little on my Kindle, soaking up the sun (I am now bright red and have since picked up some some tan lotion from Walgreens!). After this I went and ordered some dinner in the Hard Rock Cafe on Pier 39. I have a thing about Hard Rock Cafe – wherever I see one I’ve not been before I like to visit it. So far I’ve been to about 5 around the world from Florida to Barcelona. I like the fact that they don’t jus pop up in any old place, even if the menu is a little limited. Now feeling tied, my body thinking it was 5am (the locally brewed larger probably didn’t help with the tiredness) I started the two mile walk back to my hotel, where I promptly fell asleep.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2016/08/29/improving-digital-media-rights/">Improving digital media rights</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2016/08/29/improving-digital-media-rights/">Improving digital media rights</a></h2>
   <p class="meta">
     <time datetime="2016-08-29T11:36:34.000+00:00">29 Aug 2016</time>
   </p>
@@ -220,10 +243,9 @@ Some services like Amazon Music and Google Play do offer cross-platform apps, so
 <p>Will it happen? Let’s say I’m not optimistic.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2016/08/26/on-the-plus-side/">On the plus side</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2016/08/26/on-the-plus-side/">On the plus side</a></h2>
   <p class="meta">
     <time datetime="2016-08-26T00:44:54.000+00:00">26 Aug 2016</time>
   </p>
@@ -234,7 +256,6 @@ Some services like Amazon Music and Google Play do offer cross-platform apps, so
 <p>So why am I writing this? Because frankly, over the past year I found that I became obsessed with what I thought was missing in my life, and forgot to be grateful  for what I actually have. If you have good friends, good health and a good job, then count yourself lucky too.</p>
 
 </article>
-<hr>
 
 
 

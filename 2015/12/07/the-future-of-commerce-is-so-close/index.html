@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="A couple of months ago Apple Pay was finally enabled for my bank account and credit card, which meant I was finally able to pay for things by either placing my phone on the card reader, or by bashing my watch against it"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>The future of commerce is so close</h1>
-  <p class="meta">7 Dec 2015</p>
+  <h1 class="post-title">The future of commerce is so close</h1>
+  <p class="meta"><time datetime="2015-12-07T21:40:38.000+00:00">7 Dec 2015</time></p>
   <p>A couple of months ago Apple Pay was finally enabled for my bank account and credit card, which meant I was finally able to pay for things by either placing my phone on the card reader, or by bashing my watch against it instead.</p>
 <p>I look forward to a day when I can leave the house with nothing in my pockets – my watch will have a cellular radio and be capable of keeping me in contact with the people that matter, so too will it allow me to unlock my car/house, in addition to letting me pay for things. While the first two in that list might be a few years away (decades at the rate I upgrade cars), my watch can actually make payments today, how cool is that?</p>
 <p>The reality is somewhat less cool. The problem is the payment limit. Since Apple Pay uses the existing ‘Contactless’ payment systems, it’s also hampered by the same £20 limit. While this limit makes sense with a contactless debit card (there is zero authentication), both the Apple Watch and iPhone are secure; the iPhone asks for your fingerprint, and the watch asks for a PIN when you first put it on, as long as it says in contact with your wrist it is authorised for Apple Pay.</p>
@@ -76,6 +79,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="There are many great new features in watchOS 4, that on balance it is worth the upgrade. Positives include being able to adjust music more easily during a workout, the excellent new Siri watch face which it almost like"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,15 +67,16 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>watchOS 4 – A mixed update</h1>
-  <p class="meta">12 Nov 2017</p>
+  <h1 class="post-title">watchOS 4 – A mixed update</h1>
+  <p class="meta"><time datetime="2017-11-12T20:03:59.000+00:00">12 Nov 2017</time></p>
   <p>There are many great new features in watchOS 4, that on balance it is worth the upgrade. Positives include being able to adjust music more easily during a workout, the excellent new Siri watch face which it almost like an new user interface more akin to Google Wear, but within one watch face. I’ve found my watch is better at realising when it’s no longer in range of my phone should start using WiFi instead. The downsides are the familiar Apple software upgrade problems: it will slow down your watch, so much so that it’s noticeable even when glancing down at your wrist to check the time. Battery life is also slightly diminished in my experience. Not great for any of you who spent ~£500 on a stainless steal model and strap a 18 months ago.</p>
 <p>So yes it’s nice to have these new features, but like everything in life, they come at a cost.</p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

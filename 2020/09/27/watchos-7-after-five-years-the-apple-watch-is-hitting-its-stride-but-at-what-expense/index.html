@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>watchOS 7: After Five Years, The Apple Watch Is Hitting Its Stride, but at What Price?</h1>
-  <p class="meta">27 Sep 2020</p>
+  <h1 class="post-title">watchOS 7: After Five Years, The Apple Watch Is Hitting Its Stride, but at What Price?</h1>
+  <p class="meta"><time datetime="2020-09-27T10:36:30.000+00:00">27 Sep 2020</time></p>
   <p><img src="/wp-content/uploads/2020/09/image-2.png?w=1024" alt=""></p>
 <p>It’s hard to believe that the Apple Watch has been a product now for over five years. It still seems like yesterday that I drove home from the Apple Store with the fancy new gadget in my bag, excited to see what it could do. That was June 2015. Over the past five years the product has evolved so gradually that if you’ve been paying close attention to each release, it would be difficult to pin down what exactly changed and when. However, just like seeing an infant relative for the first time in months and noticing how much they’ve grown, if you were to compare the current generation Apple Watch and its latest operating system to the original, it’s clear that the product released in 2015 and the product Apple sells today is vastly different.</p>
 <p>When Apple announced the Apple Watch in 2014, it was billed as three things:</p>
@@ -110,6 +113,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

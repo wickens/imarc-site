@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Electronic Arts have decided to discontinue some of their earlier Xbox 360 games, meaning players will no longer be able to play online. With the 360 still selling exceptionally well, the fact that games publishers are deprecating some of its older games must be worrying news for console owners. To think I can still play Team Fortress Classic, purchased in March 2000 to this day on my Windows 7 laptop - this amazing feat however is because the servers are not run by one company. Lesson learnt?"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,14 +67,15 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>When you buy software, how long should it reasonably continue to work for?</h1>
-  <p class="meta">15 Jan 2011</p>
+  <h1 class="post-title">When you buy software, how long should it reasonably continue to work for?</h1>
+  <p class="meta"><time datetime="2011-01-15T21:58:39.000+00:00">15 Jan 2011</time></p>
   <p>Electronic Arts have decided to <a href="http://news.cnet.com/8301-13506_3-20027365-17.html">discontinue some of their earlier Xbox 360 games</a>, meaning players will no longer be able to play online. With the 360 <a href="http://technologizer.com/2011/01/14/2010-game-sales-microsoft/">still selling exceptionally well</a>, the fact that games publishers are deprecating some of its older games must be worrying news for console owners. To think I can still play Team Fortress Classic, purchased in March 2000 to this day on my Windows 7 laptop - this amazing feat however is because the servers are not run by one company. <a href="http://www.overclockersclub.com/news/25732/">Lesson learnt?</a></p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

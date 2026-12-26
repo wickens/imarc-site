@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Kindle Paperwhite Review</h1>
-  <p class="meta">11 May 2013</p>
+  <h1 class="post-title">Kindle Paperwhite Review</h1>
+  <p class="meta"><time datetime="2013-05-11T11:47:35.000+00:00">11 May 2013</time></p>
   <p>I decided to upgrade my Kindle Keyboard to the new Kindle Paperwhite. I wouldn’t usually replace a device so soon (just two years after buying it), but my girlfriend was thinking of getting the basic £69 Kindle. I used that as an excuse to let her have my old one so I could try out the new model with the built-in light.</p>
 <p>My first impression is that the lighted screen is beautiful to read from, and it makes it easy to read in complete darkness. That’s the real benefit here. Whether in bed at night or outside in the sun, the screen looks great. You may read reviews complaining about some unevenness in the lighting along the bottom of the screen. Yes, I noticed that, but it’s really not an issue, since that part of the display only shows progress information, not the book’s text.</p>
 <p>Unfortunately, the touch screen is a major step backwards for page turning. Instead of two large buttons on each side of the device for backwards and forwards, there’s an invisible grid on the screen: tap on the far left to go back, tap in the middle or right to go forwards, and tap at the top to bring up the menu. It feels clumsy and keeps this device from being the perfect reading tool. The touch screen does make the virtual keyboard easy to use, so buying books is much simpler. However, I spend about 0.0001% of my time on the Kindle inputting text, so I’d be happy to do without that. I often find myself losing my place in a book because I’ve gone forwards instead of back by mistake.</p>
@@ -75,6 +78,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

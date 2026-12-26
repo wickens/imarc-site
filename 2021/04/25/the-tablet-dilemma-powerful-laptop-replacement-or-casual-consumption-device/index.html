@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>The Tablet Dilemma: Powerful Laptop Replacement or Casual Consumption Device?</h1>
-  <p class="meta">25 Apr 2021</p>
+  <h1 class="post-title">The Tablet Dilemma: Powerful Laptop Replacement or Casual Consumption Device?</h1>
+  <p class="meta"><time datetime="2021-04-25T15:55:23.000+00:00">25 Apr 2021</time></p>
   <p>Earlier this week Apple announced a new version of the iPad Pro, a £749 tablet that includes pretty much the same internals as the other recent Macs including the MacBook Air, MacBook Pro, iMac and Mac Mini. Once you up the storage to a more acceptable (but still bare minimum) 256GB and add in the optional Magic Keyboard, the cost ends up being £1,178, slightly more than a similar spec’d MacBook Air, which starts at £999.</p>
 <p>The iPad and Mac having comparable specifications is nothing new. For many years it has been apparent that Apple’s top end tablets could outperform even some of the higher end laptops on single core tasks. Now, with both products using the same chip, and with Apple giving the iPad Pro the same M1 processor they’ve used in Macs, many people are starting to wonder why the iPad is still so limited by its operating system. Harry McCracken, a longtime proponent of using iPads as a primary computing device wrote “[<em>The iPad Pro just got way more pro. Now it needs pro software</em>](<a href="http://The">http://The</a> iPad Pro just got way more pro. Now it needs pro software)”.  Over at The Verge, Monica Chin wrote “<a href="https://www.theverge.com/2021/4/22/22396449/apple-ipad-pro-macbook-air-macos-2021"><em>Put macOS on the iPad, you cowards</em></a>”, a headline that seems sure to fire up camaraderie on Twitter.  Jason Snell, one of my favourite writers about all things Mac, wrote “<a href="https://www.macworld.com/article/343907/ipad-pro-thunderbolt-micro-led-xdr-display-m1-apps-speed.html"><em>The iPad Pro is a killer machine but its software is killing me</em></a>”. It seems there is a consensus.</p>
 <p>For a long time this has been my view too. I’ve <a href="https://archive.lostinlogic.wickens.org.uk/content/2015/11/14/better-software-not-a-bigger-screen-is-what-the-ipad-needs/index.html">written</a> <a href="https://archive.lostinlogic.wickens.org.uk/content/2016/04/19/the-ipad-isnt-a-pc-replacement-for-everyone-yet/index.html">many</a> <a href="https://archive.lostinlogic.wickens.org.uk/content/2016/02/07/ipad-demise/index.html">times</a> <a href="https://imarc.co.uk/2015/05/03/can-an-ipad-replace-a-laptop-seriously/">before</a> that what holds back the <a href="https://archive.lostinlogic.wickens.org.uk/content/2011/08/06/i-did-it-i-bought-an-ipad/index.html">iPad</a> is its software not its hardware. The touch screen revolution didn’t quite happen as planned. 11 years after the iPad was first introduced, most people still turn to a desktop or laptop with a mouse and keyboard when they really want to get work done. But with tablet hardware so powerful, and with the software that feels ‘almost there’ it’s reasonable to ask why can’t we do more with our expensive iPads. The solution however, is not simple. Allowing users to reboot their iPad into macOS as Chin seems to suggest would be one answer, but it would require either macOS to be redesigned to accommodate touch input, or that Apple <em>require</em> users connect a trackpad and keypad to their iPad when using it in “Mac Mode”. This doesn’t seem very elegant to me - though technically probably not difficult, and Apple is all about elegance. Adding touch to macOS would beg the question of why Mac laptops don’t have touch screens and risk destroying what makes macOS such a great operating system. (<a href="https://www.thurrott.com/forums/microsoft/windows/thread/was-windows-8-really-that-bad">Windows 8</a> anyone?) In 2019 <a href="https://en.wikipedia.org/wiki/MacOS_Catalina#Catalyst">the ability to run iPad apps on the Mac was added to macOS</a>, but with a mouse and keyboard of course. Requiring a mouse and keyboard on the iPad would be more preferable approach and would keep the line between  ‘desktop’ and ‘mobile’, but it just doesn’t seem like something the Apple we all know would ever do. It’s too clunky having two versions of the same app.</p>
@@ -78,6 +81,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

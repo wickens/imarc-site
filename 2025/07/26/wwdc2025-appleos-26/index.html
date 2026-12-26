@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>appleOS 26</h1>
-  <p class="meta">26 Jul 2025</p>
+  <h1 class="post-title">appleOS 26</h1>
+  <p class="meta"><time datetime="2025-07-26T13:04:26.000+00:00">26 Jul 2025</time></p>
   <p>The public betas for Apple’s various operating systems are now out now, which will gradually make their way to many of the the <a href="https://www.macrumors.com/2025/01/30/apple-active-devices-worldwide-record/?utm_source=chatgpt.com">2.35 billion active iPhones, iPads, Macs and other Apple devices reports as active</a>, starting in the Autumn.</p>
 <p>I haven’t quite dared to try any of them in person yet, but from what I’ve observed this year’s operating system releases are generally positive.</p>
 <p>The new <em>Liquid Glass</em> UI theme is a welcome change, recalling the early days of Aqua when Apple crafted inventive, whimsical interfaces. Those were certainly fun times, but it’s important to remember it was a different era and Apple had far fewer customers. Early versions of Mac OS X also ran painfully slowly in part <em>because of their fancy user interface</em>. I’m hoping Liquid Glass won’t suffer the same performance issues, especially on older devices. I’m also aware of the legibility issues some beta testers are reporting, but I’m confident these will be ironed out before it rolls out in September.</p>
@@ -78,6 +81,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

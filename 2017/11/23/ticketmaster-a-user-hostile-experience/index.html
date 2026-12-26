@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Terrible UX experience with Ticketmaster today."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Ticketmaster – a user hostile experience</h1>
-  <p class="meta">23 Nov 2017</p>
+  <h1 class="post-title">Ticketmaster – a user hostile experience</h1>
+  <p class="meta"><time datetime="2017-11-23T08:59:02.000+00:00">23 Nov 2017</time></p>
   <p>Terrible UX experience with Ticketmaster today.</p>
 <p>To start with, the pre-sale function of the web site doesn’t work on an iPhone. I loaded it a minute before the pre-sale was about to begin, watched the clock tick over, and pressed refresh. Nothing. Nada. As a web developer, I had the inclination to try loading it on a desktop PC, and unsurprisingly an ugly popup appeared telling me that the pre-sale was now open. Not a great start. I was on the same Wi-Fi network, and cleared the cache on my phone, so I don’t think it was a CDN issue. Anyone who only had their phone would have missed out on tickets.</p>
 <p>Next, I had to register for an account (because this is a mandatory step – when it shouldn’t be), as usual I was careful to check the right boxes so that I opted out of marketing materials and to make sure they didn’t save my card details.</p>
@@ -87,6 +90,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

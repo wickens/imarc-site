@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="3 months after moving into our new place, we finally have a decent broadband connection."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Trouble with Talk Talk</h1>
-  <p class="meta">25 Sep 2010</p>
+  <h1 class="post-title">Trouble with Talk Talk</h1>
+  <p class="meta"><time datetime="2010-09-25T11:05:44.000+00:00">25 Sep 2010</time></p>
   <p>3 months after moving into our new place, we finally have a decent broadband connection.</p>
 <p>No thanks to Primus, our first choice of phone line provider – who never seemed to be able to hear or understand us at the other end of the phone. So we nipped that in the bud, and thought we’d go with Talk Talk instead, after hearing positive things about them from family members.</p>
 <p>Well, after the usual delays and waits, we paid £70 for an engineer to come out and spend 10 minutes configuring the line, only to be left with a connection that struggled to reach 1Mbs. 1.2Mb was about as good as it got, and the pings were awful. After weeks of waiting on hold and speaking to first line, second line and third line support, they determined it must be the wiring in our apartment and we’d have to pay BT Openreach £160 (+60/hour) to fix it, and even then there’d be no guarantees of a speed increase. Are you having a laugh? We live a few hundred meters from the exchange, that can’t be right.</p>
@@ -82,6 +85,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

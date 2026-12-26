@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Microsoft OneDrive Causing Sleepless Nights (on My Mac)</h1>
-  <p class="meta">22 Jan 2023</p>
+  <h1 class="post-title">Microsoft OneDrive Causing Sleepless Nights (on My Mac)</h1>
+  <p class="meta"><time datetime="2023-01-22T17:11:58.000+00:00">22 Jan 2023</time></p>
   <p><img src="/wp-content/uploads/2023/01/laptop_sleep.jpg?w=1024" alt=""></p>
 <p>My M1 Mac mini has been sleeping dreadfully recently. Perhaps it’s the thought of one day having <a href="https://mjtsai.com/blog/2022/12/27/ventura-issues/">macOS Ventura</a> installed on it, or the knowledge that its younger <a href="https://www.apple.com/uk/newsroom/2023/01/apple-introduces-new-mac-mini-with-m2-and-m2-pro-more-powerful-capable-and-versatile-than-ever/">M2 brethren</a> beats it in both <a href="https://www.tomsguide.com/news/mac-mini-m2-pro-first-benchmark-scores-are-in-this-is-big">performance</a> and <a href="https://twitter.com/felix_schwarz/status/1616365408356818945">power efficiency.</a> Or perhaps, it was something else altogether.</p>
 <p>I could tell it wasn’t sleeping due to the fact the attached USB storage would endlessly spin up and back down during the day; the Mac min sits under my desk while I work all day on my laptop. One time while it was supposedly asleep and idle, I went to plug a device into it, and could feel the fan blowing out hot air from the back. It wasn’t sleeping at all.</p>
@@ -82,6 +85,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

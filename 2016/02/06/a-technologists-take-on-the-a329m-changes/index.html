@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Recent changes to the A329M have been completed, to much disapproval from local residents, including myself. At peak times, what was a 15 minute journey from Winnersh to neighbouring Bracknell can take over twice as"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>A technologist’s take on the A329M changes</h1>
-  <p class="meta">6 Feb 2016</p>
+  <h1 class="post-title">A technologist’s take on the A329M changes</h1>
+  <p class="meta"><time datetime="2016-02-06T11:54:16.000+00:00">6 Feb 2016</time></p>
   <p>Recent <a href="http://www.getreading.co.uk/news/reading-berkshire-news/motorists-anger-signage-a329m-who-10249505">changes to the A329M</a> have been completed, to much disapproval from local residents, including myself. At peak times, what was a 15 minute journey from Winnersh to neighbouring Bracknell can take over twice as long as it once did.</p>
 <h3>What has changed?</h3>
 <p>The A329M was until recently a two lane ‘duel carriageway’ that ran all the way from Reading to Bracknell. The A329M was originally intended to directly link the M4 to the M3, but these plans were <a href="https://en.wikipedia.org/wiki/A329(M)_motorway#History">scaled back</a> in the 1970’s, no doubt due to costs (and you can bet local residents probably weren’t too happy about another new road being built through their town either). What’s changed recently is that just after the Winnersh junction, the left-hand lane has been turned into dedicated slip road to enter the M4, with the first exit taking you onto the M4 towards London, and the latter taking you onto the M4 towards South Wales. No longer is the A329M a duel carriageway for its entire stretch.</p>
@@ -100,6 +103,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I’ve been getting into running in a big way over the past couple of years, and completed my first Half Marathon recently, I thought why not write a post about the various gadgets I use when running."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Running Gadgets</h1>
-  <p class="meta">1 Apr 2017</p>
+  <h1 class="post-title">Running Gadgets</h1>
+  <p class="meta"><time datetime="2017-04-01T20:07:39.000+00:00">1 Apr 2017</time></p>
   <p>I’ve been getting into running in a big way over the past couple of years, and completed my first Half Marathon recently, I thought why not write a post about the various gadgets I use when running.</p>
 <h3>Apple Watch</h3>
 <p>Anyone who is into running will no doubt own a running watch of some sort. One I don’t see that much at events and running clubs is the Apple Watch. For me, the Series 2 with its built in GPS was a no-brainier. It’s a decent-looking watch that can serve as a daily fitness tracker, while also coming into its own as a way to measure runs. Starting a run is simple, and while on a run you can see your vital stats: current pace, average pace, heart rate, calories and distance are all available and you can add up to 4 stats to the screen at once. It’s actually quite nice that you can customise this screen, and and even remove stats so there are fewer than four, as sometimes it can feel like information overload. I have just my current pace and my heart rate. A handy, if not a little hidden feature is the ability to double-tap the workout screen and set a new ‘section’ – essentially a split. Once the run is finished a map of the route taken is shown, the marker is coloured from red through to yellow and then green, showing your pace from slower, average to fast. The weather forecast at the time alongside times for each kilometre (or miles if you have it set that way). That’s about it really – the Apple Watch isn’t able alert you when you’re drifting off your target pace as some dedicated running watches can, and the battery life will be severely drained if you run for more than about 30 minutes. My biggest complaint however is the reliability of the heart rate sensor. It seems to really struggle once you start to sweat, or if you’re running in cold, rainy or windy conditions (I live in the UK, so that’s basically 8 months of the year). Often I’ll look down at my wrist and see the heart rate greyed out where it can’t get a reading. Placing a finger under the watch to clear the sweat away seems to help, but it may well just be a placebo effect. On the plus side, being a fully fledged smartwatch, there are plenty of 3rd party apps available that could fill in at least some of these gaps. Nike Run Club is one of these apps, I’ve not tried it, but it may well (or at least could) implement features such as pace alerts. Of course as someone who was an iPhone developer a few years ago, I could roll my sleeves up and have a go at filling the gap myself, but that would be a lot of time and effort, but it’s good to know the option is there.
@@ -81,6 +84,7 @@ My only complaint would be the way it’s worn. It’s a strap you wear around y
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

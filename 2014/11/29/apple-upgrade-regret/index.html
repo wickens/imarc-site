@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="As someone who owns an iPhone, Mac, iPad and an Apple TV, I can safely say I’m deeply embedded into the Apple ecosystem. I got my first Mac, a white iMac n 2001 at the dawn of the OS X revolution and loved it. I had"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Apple Upgrade Regret</h1>
-  <p class="meta">29 Nov 2014</p>
+  <h1 class="post-title">Apple Upgrade Regret</h1>
+  <p class="meta"><time datetime="2014-11-29T11:10:49.000+00:00">29 Nov 2014</time></p>
   <p>As someone who owns an iPhone, Mac, iPad and an Apple TV, I can safely say I’m deeply embedded into the Apple ecosystem. I got my first Mac, a white iMac n 2001 at the dawn of the OS X revolution and loved it. I had switch back to a Windows PC for university as back then a lot of the software development tools I needed were PC-only or required I keep upgrading my OS on the iMac to install them (the poor G3 processor struggled from the offset with OS X).</p>
 <p>I came back into the Apple ecosystem with an iPhone in 2009, and later an iPod Touch (now retired), iPad and more recently and Apple TV. They all work well together, and the hardware design and quality is second to none.</p>
 <p>So I was excited when Apple announced as WWDC that iOS 8 and Mac OS X 10.10 Yosemite would further deepen that integration. About a month ago I finally upgraded my phone (a trusty 2-year old iPhone 5) and iPad to iOS 8., and two weeks later my MacBook Air to Yosemite. My Apple TV also got upgraded (after weeks of nagging me) to iOS version 7.0.2 (oddly it seems to be on a different versioning system).</p>
@@ -93,6 +96,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

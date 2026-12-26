@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I’m not a heavy Facebook user, I’ll check it a couple of times a day, perhaps a bit more if I’m on holiday and using it to check into places. For this reason I have the ‘Background App Refresh’ option turned off in iOS"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>How to make Facebook use less battery on iOS</h1>
-  <p class="meta">26 Mar 2016</p>
+  <h1 class="post-title">How to make Facebook use less battery on iOS</h1>
+  <p class="meta"><time datetime="2016-03-26T20:21:04.000+00:00">26 Mar 2016</time></p>
   <p>I’m not a heavy Facebook user, I’ll check it a couple of times a day, perhaps a bit more if I’m on holiday and using it to check into places. For this reason I have the ‘Background App Refresh’ option turned off in iOS settings (under Settings &gt; General). Despite this, when I looked at what was using up all of my battery, I was surprised to find that the biggest offender was not only Facebook, but it was background activity as well!</p>
 <p>I suspected that the app was receiving lots of ‘silent notifications’ which can cause the app to wake up and start fetching data in the background, regardless of the ‘Background App Refresh’ setting. To counter this, I decided to uninstall Facebook, wait 24 hours and then reinstall it. Upon launching it for the first time after reinstalling, it asked if I wanted to receive notifications. This time I chose “Don’t Allow”. This means the Facebook app won’t get access to a unique token enabling it to send those silent notifications which I guessed were causing all of this background activity.</p>
 <p>Sure enough Facebook is now reportedly using less battery, and none of it is background usage. Waiting 24 hours between deleting the app and reinsalling it is important because otherwise iOS will simply remember your previous notification settings, and not ask you if you’d like to allow them again.</p>
@@ -75,6 +78,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

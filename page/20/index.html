@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Microsoft Surface - Initial Thoughts</a></li>
+    
+      <li><a href="#post-2">Get Android photos into iCloud Photostream via Dropbox</a></li>
+    
+      <li><a href="#post-3">Review: Apple Smart Cover for iPad</a></li>
+    
+      <li><a href="#post-4">How long should a tablet be supported for?</a></li>
+    
+      <li><a href="#post-5">The Cult of Over-Protection</a></li>
+    
+      <li><a href="#post-6">iMarc.co.uk: Happy Anniversary</a></li>
+    
+      <li><a href="#post-7">A Popup Is Still A Popup</a></li>
+    
+      <li><a href="#post-8">My wish list for iOS 6</a></li>
+    
+      <li><a href="#post-9">Why We Still Need Dropbox</a></li>
+    
+      <li><a href="#post-10">5 Must have mobile apps for Android</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/11/11/microsoft-surface-initial-thoughts/">Microsoft Surface - Initial Thoughts</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2012/11/11/microsoft-surface-initial-thoughts/">Microsoft Surface - Initial Thoughts</a></h2>
   <p class="meta">
     <time datetime="2012-11-11T21:10:49.000+00:00">11 Nov 2012</time>
   </p>
@@ -82,10 +113,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Overall I’m impressed, though I think I’ll stick with. My iPad for now (despite that fact it feels really old now) and wait and see what Surface version 2 looks like.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/11/05/get-android-photos-into-icloud-photostream/">Get Android photos into iCloud Photostream via Dropbox</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2012/11/05/get-android-photos-into-icloud-photostream/">Get Android photos into iCloud Photostream via Dropbox</a></h2>
   <p class="meta">
     <time datetime="2012-11-05T22:23:23.000+00:00">5 Nov 2012</time>
   </p>
@@ -110,10 +140,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Now any photo you take will be uploaded to your PC, from your PC it will be sent to iCloud. and from iCloud it will find its way onto your iOS devices.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/09/22/apple-smart-cover-for-ipad/">Review: Apple Smart Cover for iPad</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2012/09/22/apple-smart-cover-for-ipad/">Review: Apple Smart Cover for iPad</a></h2>
   <p class="meta">
     <time datetime="2012-09-22T10:28:05.000+00:00">22 Sep 2012</time>
   </p>
@@ -123,10 +152,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>On the plus side, it does protect the iPad well, even the back. However, I can’t recommend this product for day-to-day use, and given how poor it is, it seems excessive to shell out for it on occasional trips to places such as the seaside. I’m not sure what has happened at Apple; it’s certainly not up to their usual standards (but it’s still at their usual prices). I have now reverted to using a Smart Cover and it’s like I have a brand-new iPad.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/09/02/how-long-should-a-tablet-be-supported-for/">How long should a tablet be supported for?</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2012/09/02/how-long-should-a-tablet-be-supported-for/">How long should a tablet be supported for?</a></h2>
   <p class="meta">
     <time datetime="2012-09-02T21:37:10.000+00:00">2 Sep 2012</time>
   </p>
@@ -136,10 +164,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>That said, I really think Apple should be sending the message to consumers that their tablet will be relevant in at least 2 years time (you would expect a laptop to be). If they can continue to support the iPhone 3GS (released roughly 6 months before the iPad in 2009) then why not iPad? </p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/08/27/the-cult-of-over-protection/">The Cult of Over-Protection</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2012/08/27/the-cult-of-over-protection/">The Cult of Over-Protection</a></h2>
   <p class="meta">
     <time datetime="2012-08-27T15:28:05.000+00:00">27 Aug 2012</time>
   </p>
@@ -148,10 +175,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 Yes, I get that these things aren’t cheap, but they’re also not as fragile as most people think. Why pay all that money for iconic design if you’re not going to ever see it? This is exactly the thinking behind the <a href="http://en.wikipedia.org/wiki/IPad_accessories#Smart_Cover">Smart Cover</a>, which protects the screen while not in use without sacrificing the slimness and design.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/07/22/happy-anniversary/">iMarc.co.uk: Happy Anniversary</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2012/07/22/happy-anniversary/">iMarc.co.uk: Happy Anniversary</a></h2>
   <p class="meta">
     <time datetime="2012-07-22T07:28:05.000+00:00">22 Jul 2012</time>
   </p>
@@ -164,10 +190,9 @@ Yes, I get that these things aren’t cheap, but they’re also not as fragile a
 <p>Happy anniversary.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/07/09/a-popup-is-still-a-popup/">A Popup Is Still A Popup</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2012/07/09/a-popup-is-still-a-popup/">A Popup Is Still A Popup</a></h2>
   <p class="meta">
     <time datetime="2012-07-09T20:08:58.000+00:00">9 Jul 2012</time>
   </p>
@@ -179,10 +204,9 @@ Yes, I get that these things aren’t cheap, but they’re also not as fragile a
 <p>I understand sites need to make money from advertising. My worry is that the more obtrusive advertisements become, the more likely users will be pushed to install ad-blockers, and then they wont see any advertisements at all.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/05/07/my-wish-list-for-ios-6/">My wish list for iOS 6</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2012/05/07/my-wish-list-for-ios-6/">My wish list for iOS 6</a></h2>
   <p class="meta">
     <time datetime="2012-05-07T21:12:40.000+00:00">7 May 2012</time>
   </p>
@@ -202,10 +226,9 @@ Yes, I get that these things aren’t cheap, but they’re also not as fragile a
 <p>I like the fact my iPad has push email. I don’t like the fact it notifies me of new email at 2 in the morning. ‘Nuff said?</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/04/29/why-we-still-need-dropbox/">Why We Still Need Dropbox</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2012/04/29/why-we-still-need-dropbox/">Why We Still Need Dropbox</a></h2>
   <p class="meta">
     <time datetime="2012-04-29T23:28:05.000+00:00">29 Apr 2012</time>
   </p>
@@ -219,10 +242,9 @@ Yes, I get that these things aren’t cheap, but they’re also not as fragile a
 <p>The purpose of these three services is to keep you within an ecosystem. Each has its own small limitations that might seem like a minor inconvenience now, but remember—this is your data, and one day you might decide you no longer want to belong to a particular ecosystem. How easy will it be to move all those gigabytes of data? Dropbox (and other pure‐cloud providers; I just happen to use Dropbox) is not trying to get me to adopt their phone operating system or make it difficult for me to share with a rival. They are just offering cloud synchronisation without the platform politics.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2012/02/26/5-must-have-mobile-apps-for-android/">5 Must have mobile apps for Android</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2012/02/26/5-must-have-mobile-apps-for-android/">5 Must have mobile apps for Android</a></h2>
   <p class="meta">
     <time datetime="2012-02-26T22:04:06.000+00:00">26 Feb 2012</time>
   </p>
@@ -241,7 +263,6 @@ Yes, I get that these things aren’t cheap, but they’re also not as fragile a
 <p>Hope you find this useful, let me know if you have any favourites.</p>
 
 </article>
-<hr>
 
 
 

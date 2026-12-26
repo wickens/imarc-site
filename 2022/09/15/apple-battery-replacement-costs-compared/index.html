@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Apple Battery Replacement Costs Compared</h1>
-  <p class="meta">15 Sep 2022</p>
+  <h1 class="post-title">Apple Battery Replacement Costs Compared</h1>
+  <p class="meta"><time datetime="2022-09-15T20:15:21.000+00:00">15 Sep 2022</time></p>
   <p><img src="/wp-content/uploads/2022/09/chart-apple-costs-battery-4.png?w=1024" alt=""></p>
 <p>Every year we marvel at the latest product releases from tech companies, with Apple often leading the way. What is often not said however is that that shiny new device with even more battery life than the previous model will quite likely be a shadow of its former self in little over 2 - 3 years. This is not a conspiracy, and there is nothing evil going on. Batteries, like brake pads on car, are consumable devices that we should expect to have to replace.</p>
 <p>Unlike brakes on a car, the cost of replacing a battery can be quite the expense relative to the original price of the device. In many cases, the price of the original (or equivalent) device may have gone down by the time the battery needs replacing further reducing the gap. Why is this bad? The closer the gap between replacing a battery and the cost of a new device makes it more likely for someone to say, “My battery sucks, I’ll just buy a new one”. This is great if you’re in the market for selling new devices, but it’s not so great for the environment.</p>
@@ -138,6 +141,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

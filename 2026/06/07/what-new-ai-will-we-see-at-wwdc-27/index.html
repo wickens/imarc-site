@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>What new AI will we see at WWDC 27?</h1>
-  <p class="meta">7 Jun 2026</p>
+  <h1 class="post-title">What new AI will we see at WWDC 27?</h1>
+  <p class="meta"><time datetime="2026-06-07T12:00:00.000+00:00">7 Jun 2026</time></p>
   <p>It’s only a day to go until WWDC 2026, and in a way it’s kind of strange when you stop to think about it. Each year we sit down to watch a marketing video, and over the next couple of hours Apple tells us the direction it has chosen for its platforms, its developers and a surprisingly large preportion of the human race.</p>
 <p>Apple devices are now used by <em>roughly</em> 1 in 5 humans on the planet. That’s roughly 1.4 to 1.7 billion people, depending on how you account for people who own more than one Apple device. The company says there are more than 2.5 billion active Apple devices in use, against a world population of about 8.3 billion.<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup> Around one in four active smartphones globally is an iPhone.<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup></p>
 <p>Which makes me wonder whether the yearly feature rollout process should be a bit more, say, democratic? But that’s a thought to explore another day…</p>
@@ -92,6 +95,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

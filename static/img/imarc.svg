@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 158 60" role="img" aria-label="iMarc">
+  <defs>
+    <radialGradient id="sun">
+      <stop stop-color="#b00068" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#b00068" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <circle cx="15" cy="16" r="14" fill="url(#sun)"/>
+  <circle cx="15" cy="16" r="6.5" fill="#b00068"/>
+  <circle cx="15" cy="16" r="3.5" fill="#fff4fa"/>
+  <path fill="#b00068" d="M10 26h10v31H10z"/>
+  <g transform="translate(0 8)" fill="#b00068">
+    <path d="M29 49V8h11l10 27L60 8h11v41h-9V23L53 47h-6l-9-24v26Z"/>
+    <path fill-rule="evenodd" d="M78 21q6-4 13-4 13 0 13 12v20h-8v-4q-4 5-11 5c-13 0-14-20 5-20h5v-1q0-5-6-5-4 0-9 3Zm17 15h-5c-8 0-8 8-2 8q5 0 7-5Z"/>
+    <path d="M110 49V18h8v5q3-7 11-6v9q-10-1-10 9v14Z"/>
+    <path transform="translate(6)" d="M152 21l-4 6c-6-5-13-2-13 7s7 11 13 6l4 6c-11 9-26 3-26-12s15-22 26-13Z"/>
+  </g>
+</svg>

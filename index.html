@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,14 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
-<!--   <h1 class="visually-hidden">Latest posts</h1> -->
-
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Microsoft &quot;Not quite&quot; 365</a></li>
+    
+      <li><a href="#post-2">Goodbye Apple Basingstoke</a></li>
+    
+      <li><a href="#post-3">AI is surely not conscious</a></li>
+    
+      <li><a href="#post-4">First impressions of the new Siri AI</a></li>
+    
+      <li><a href="#post-5">Google is no longer my friend</a></li>
+    
+      <li><a href="#post-6">How to show your next train on your Apple Watch or iPhone Home Screen</a></li>
+    
+      <li><a href="#post-7">nxTrain: New look for widgets and complications</a></li>
+    
+      <li><a href="#post-8">What new AI will we see at WWDC 27?</a></li>
+    
+      <li><a href="#post-9">nxTrain</a></li>
+    
+      <li><a href="#post-10">Vibe Coding Is the New RAD</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/11/15/microsoft-not-quite-365/">Microsoft &quot;Not quite&quot; 365</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2026/11/15/microsoft-not-quite-365/">Microsoft &quot;Not quite&quot; 365</a></h2>
   <p class="meta">
     <time datetime="2026-11-15T09:43:00.000+00:00">15 Nov 2026</time>
   </p>
@@ -79,10 +108,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>I know first-hand from my wife how useless Microsoft Copilot is, so it’s not as if it’s a leader in AI either. I doubt any of this had much to do with the outage, but it’s an interesting observation that companies that run on Microsoft are now in my experience likely to be laggards in technology uptake, which was certainly not the case 20 years ago.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/11/15/goodbye-apple-basingstoke/">Goodbye Apple Basingstoke</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2026/11/15/goodbye-apple-basingstoke/">Goodbye Apple Basingstoke</a></h2>
   <p class="meta">
     <time datetime="2026-11-14T22:00:00.000+00:00">14 Nov 2026</time>
   </p>
@@ -92,10 +120,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 The closure of the Basingstoke store is a real shame and perhaps reveals the true ruthlessness behind the friendly advertising and marketing speak that was always there.  Ordering something online is so much better when you know you can pop into town and return it if there’s a problem. The staff there have helped me with numerous issues over the past decade. My nearest store will now be in Reading, a 40-minute drive away- a far cry from 15 minutes on my bike!  Wishing all the staff who work there the very best.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/11/12/ai-is-surely-not-conscious/">AI is surely not conscious</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2026/11/12/ai-is-surely-not-conscious/">AI is surely not conscious</a></h2>
   <p class="meta">
     <time datetime="2026-11-12T18:00:00.000+00:00">12 Nov 2026</time>
   </p>
@@ -106,10 +133,9 @@ The closure of the Basingstoke store is a real shame and perhaps reveals the tru
 <p>In my view, LLMs and the agentic harnesses that control these iterations of the <strong>while</strong> loop are <em>simulating human intelligence</em>. LLMs work with language (hence the name), but they don’t have to. We know they can also work with images, music and other types of data. See also: World models.  Suppose a model used the same training algorithm to learn how to predict the positions of the planets around the Sun, given the current conditions of the Solar System, without ever having seen Newton’s laws of motion. Would we say it’s conscious? Because LLMs are predicting something we associate with consciousness, they fool many people. As a child, I used to wonder whether Mario really existed inside my Super Nintendo, or whether my reflection in the mirror was another person just like me in another world. LLMs give us that same illusion and nothing more. Though I keep an open mind.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/09/20/first-impressions-of-the-new-siri-ai/">First impressions of the new Siri AI</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2026/09/20/first-impressions-of-the-new-siri-ai/">First impressions of the new Siri AI</a></h2>
   <p class="meta">
     <time datetime="2026-09-20T12:00:00.000+00:00">20 Sep 2026</time>
   </p>
@@ -127,10 +153,9 @@ The closure of the Basingstoke store is a real shame and perhaps reveals the tru
 <p><strong>Overall Siri AI is an interesting step towards the future where LLM powered Agents can do useful things your phone, with all the guardrails that you don’t get with other more ‘homebrew’ solutions.</strong> It’s perhaps the best reason to upgrade to iOS / watchOS 27, if you can live with the watch version being a bit buggy.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/09/13/google-was-my-friend/">Google is no longer my friend</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2026/09/13/google-was-my-friend/">Google is no longer my friend</a></h2>
   <p class="meta">
     <time datetime="2026-09-13T14:45:00.000+00:00">13 Sep 2026</time>
   </p>
@@ -147,10 +172,9 @@ The closure of the Basingstoke store is a real shame and perhaps reveals the tru
 <p>So it turns out Google never was my friend, and probably isn’t yours either.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/09/13/how-to-show-your-next-train-on-your-apple-watch-or-iphone-home-screen/">How to show your next train on your Apple Watch or iPhone Home Screen</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2026/09/13/how-to-show-your-next-train-on-your-apple-watch-or-iphone-home-screen/">How to show your next train on your Apple Watch or iPhone Home Screen</a></h2>
   <p class="meta">
     <time datetime="2026-09-13T12:00:00.000+00:00">13 Sep 2026</time>
   </p>
@@ -162,10 +186,9 @@ If you regularly commute, then you’ll know the feeling of arriving at Waterloo
 <p>Hopefully you find this as useful as I do.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/08/05/nxtrain-major-update/">nxTrain: New look for widgets and complications</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2026/08/05/nxtrain-major-update/">nxTrain: New look for widgets and complications</a></h2>
   <p class="meta">
     <time datetime="2026-08-05T07:00:00.000+00:00">5 Aug 2026</time>
   </p>
@@ -189,41 +212,39 @@ If you regularly commute, then you’ll know the feeling of arriving at Waterloo
 <p>Also the big news (I’ve buried the lede) - I’ve set the app to be FREE until the end of August. In return, please do me a favour and add a review on the App Store if you find it useful.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/06/07/what-new-ai-will-we-see-at-wwdc-27/">What new AI will we see at WWDC 27?</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2026/06/07/what-new-ai-will-we-see-at-wwdc-27/">What new AI will we see at WWDC 27?</a></h2>
   <p class="meta">
     <time datetime="2026-06-07T12:00:00.000+00:00">7 Jun 2026</time>
   </p>
 
   <p>It’s only a day to go until WWDC 2026, and in a way it’s kind of strange when you stop to think about it. Each year we sit down to watch a marketing video, and over the next couple of hours Apple tells us the direction it has chosen for its platforms, its developers and a surprisingly large preportion of the human race.</p>
-<p>Apple devices are now used by <em>roughly</em> 1 in 5 humans on the planet. That’s roughly 1.4 to 1.7 billion people, depending on how you account for people who own more than one Apple device. The company says there are more than 2.5 billion active Apple devices in use, against a world population of about 8.3 billion.<sup class="footnote-ref"><a href="#fn1" id="fnref1">[1]</a></sup><sup class="footnote-ref"><a href="#fn2" id="fnref2">[2]</a></sup> Around one in four active smartphones globally is an iPhone.<sup class="footnote-ref"><a href="#fn3" id="fnref3">[3]</a></sup></p>
+<p>Apple devices are now used by <em>roughly</em> 1 in 5 humans on the planet. That’s roughly 1.4 to 1.7 billion people, depending on how you account for people who own more than one Apple device. The company says there are more than 2.5 billion active Apple devices in use, against a world population of about 8.3 billion.<sup class="footnote-ref"><a href="#fn-post-8-1" id="fnref-post-8-1">[1]</a></sup><sup class="footnote-ref"><a href="#fn-post-8-2" id="fnref-post-8-2">[2]</a></sup> Around one in four active smartphones globally is an iPhone.<sup class="footnote-ref"><a href="#fn-post-8-3" id="fnref-post-8-3">[3]</a></sup></p>
 <p>Which makes me wonder whether the yearly feature rollout process should be a bit more, say, democratic? But that’s a thought to explore another day…</p>
 <p>What I’m interested in is what Apple plans to do with AI. As I see it, there are three pillars to any AI strategy Apple might have.</p>
 <p>The first is consumer-facing features: making my phone better at understanding me and doing useful things automatically. While there are features that attempt this at the moment, they are often unreliable or inconsistent. In 2026, nobody should have to copy and paste text from a WhatsApp message into their Calendar app, manually create an appointment, and invite everyone. AI is more than capable of automating this.</p>
-<p>2023 was the year of using LLMs to improve spelling and grammar<sup class="footnote-ref"><a href="#fn4" id="fnref4">[4]</a></sup>, and Apple was late to that. 2025 was the year of using them to actually perform tasks, and Apple is again late to this. I use the Reminders app to collaborate with my wife on a shared shopping list throughout the week. One of us then logs into a supermarket website and adds everything from the reminders list to the grocery basket, most of which we bought the week before (we tend to buy a lot of the same things every week but not always). As I go down the list, I’m mainly checking that prices haven’t become unreasonably high and looking out for the occasional special offer. What if Siri could notice that I’m doing this and offer to take control of my browser and do it for me? Again, the technology is capable of this, as anyone who has used the Claude browser plugin will tell you. This could be genuinely useful: a reminders app that actually executes your tasks rather than just bothering you about them!  For a limited subset of life admin: things like booking car services, weekly grocery shopping, and holiday planning, I can see this being possible.</p>
+<p>2023 was the year of using LLMs to improve spelling and grammar<sup class="footnote-ref"><a href="#fn-post-8-4" id="fnref-post-8-4">[4]</a></sup>, and Apple was late to that. 2025 was the year of using them to actually perform tasks, and Apple is again late to this. I use the Reminders app to collaborate with my wife on a shared shopping list throughout the week. One of us then logs into a supermarket website and adds everything from the reminders list to the grocery basket, most of which we bought the week before (we tend to buy a lot of the same things every week but not always). As I go down the list, I’m mainly checking that prices haven’t become unreasonably high and looking out for the occasional special offer. What if Siri could notice that I’m doing this and offer to take control of my browser and do it for me? Again, the technology is capable of this, as anyone who has used the Claude browser plugin will tell you. This could be genuinely useful: a reminders app that actually executes your tasks rather than just bothering you about them!  For a limited subset of life admin: things like booking car services, weekly grocery shopping, and holiday planning, I can see this being possible.</p>
 <p>The second category is developer facing APIs. Here I think the ask is relativly simple. Allow developers to access AI models both on-device and in the cloud, automatically taking on user preferences, context and memory. I coudl go on here, but what I’m really interested in is the 3rd pillar.</p>
 <p>The third pillar is vibe coding. The name is somewhat dismissive, but it represents the biggest change in the software industry since the World Wide Web went mainstream in the mid-1990s. It is now possible to create useful utility apps without writing any code by hand. Google has leaned into this with the latest version of Android, and Apple needs to do the same to avoid falling behind.</p>
 <p>It should be possible to prompt my phone to  make an app that shows me a map of every run I’ve ever logged, with the routes marked using a colour gradient based on the temperature on the day of each run. Or any other unique, random idea I might have.  Apple needs to embrace the original vision of the Mac as a bicycle for the mind, only now it’s a motorbike for the mind. A consumer-facing vibe coding app, in the vein of Swift Playgrounds, could enable anyone to create small apps without ever needing to look at the underlying code. Those apps could then be saved to a private gallery and made available across all of their devices. The future is bespoke software, created by a prompt – that anyone can build regardless of how technical they are. I don’t think these small ‘applets’ will replace enterprise SaaS solutions, but for simple needs they will surfice. I’d like to see Apple embracing this in appleOS 27.</p>
 <section class="footnotes">
 <ol class="footnotes-list">
-<li id="fn1" class="footnote-item"><p>Apple quarterly results (Jan. 29, 2026): <a href="https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/">https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/</a> <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+<li id="fn-post-8-1" class="footnote-item"><p>Apple quarterly results (Jan. 29, 2026): <a href="https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/">https://www.apple.com/newsroom/2026/01/apple-reports-first-quarter-results/</a> <a href="#fnref-post-8-1" class="footnote-backref">↩︎</a></p>
 </li>
-<li id="fn2" class="footnote-item"><p>Worldometer, world population estimate based on United Nations data: <a href="https://www.worldometers.info/world-population/">https://www.worldometers.info/world-population/</a> <a href="#fnref2" class="footnote-backref">↩︎</a></p>
+<li id="fn-post-8-2" class="footnote-item"><p>Worldometer, world population estimate based on United Nations data: <a href="https://www.worldometers.info/world-population/">https://www.worldometers.info/world-population/</a> <a href="#fnref-post-8-2" class="footnote-backref">↩︎</a></p>
 </li>
-<li id="fn3" class="footnote-item"><p>Counterpoint Research (Feb. 10, 2026): <a href="https://counterpointresearch.com/en/insights/Active-Installed-Base-8-Smartphone-OEMs-Top-200-mn-Nearly-1-in-4-is-an-iPhone">https://counterpointresearch.com/en/insights/Active-Installed-Base-8-Smartphone-OEMs-Top-200-mn-Nearly-1-in-4-is-an-iPhone</a> <a href="#fnref3" class="footnote-backref">↩︎</a></p>
+<li id="fn-post-8-3" class="footnote-item"><p>Counterpoint Research (Feb. 10, 2026): <a href="https://counterpointresearch.com/en/insights/Active-Installed-Base-8-Smartphone-OEMs-Top-200-mn-Nearly-1-in-4-is-an-iPhone">https://counterpointresearch.com/en/insights/Active-Installed-Base-8-Smartphone-OEMs-Top-200-mn-Nearly-1-in-4-is-an-iPhone</a> <a href="#fnref-post-8-3" class="footnote-backref">↩︎</a></p>
 </li>
-<li id="fn4" class="footnote-item"><p>Unbeknown to me I was actually building “agentic” AI in 2023. I wrote an app that used an LLM to control Selenium and interact with online chatbots in a web browser, testing whether they were working correctly. It would automatically stop when it determined that the chatbot being tested had satisfied the objective it had been given. <a href="#fnref4" class="footnote-backref">↩︎</a></p>
+<li id="fn-post-8-4" class="footnote-item"><p>Unbeknown to me I was actually building “agentic” AI in 2023. I wrote an app that used an LLM to control Selenium and interact with online chatbots in a web browser, testing whether they were working correctly. It would automatically stop when it determined that the chatbot being tested had satisfied the objective it had been given. <a href="#fnref-post-8-4" class="footnote-backref">↩︎</a></p>
 </li>
 </ol>
 </section>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/05/23/nxtrain/">nxTrain</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2026/05/23/nxtrain/">nxTrain</a></h2>
   <p class="meta">
     <time datetime="2026-05-23T16:20:00.000+00:00">23 May 2026</time>
   </p>
@@ -235,10 +256,9 @@ If you regularly commute, then you’ll know the feeling of arriving at Waterloo
 <p>nxTrain is available in the <a href="https://apps.apple.com/gb/app/nxtrain-train-times-widgets/id6760363268">App Store</a> for less then at the price of a coffee.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2026/04/03/vibe-coding-is-the-new-rad/">Vibe Coding Is the New RAD</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2026/04/03/vibe-coding-is-the-new-rad/">Vibe Coding Is the New RAD</a></h2>
   <p class="meta">
     <time datetime="2026-04-03T20:27:31.000+00:00">3 Apr 2026</time>
   </p>
@@ -255,7 +275,6 @@ If you regularly commute, then you’ll know the feeling of arriving at Waterloo
 <p>AI is making it easier than ever to build your own software – and this is fantastic for users – but doing it well still takes care and attention.</p>
 
 </article>
-<hr>
 
 
 

@@ -20,19 +20,12 @@ document.addEventListener("DOMContentLoaded", () => {
     range.className = "compare__range";
     range.setAttribute("aria-label", "Image comparison slider");
 
-    const labels = document.createElement("div");
-    labels.className = "compare__labels";
-    const beforeLbl = wrapper.dataset.beforeLabel || "Before";
-    const afterLbl  = wrapper.dataset.afterLabel  || "After";
-    labels.innerHTML = `<span>${beforeLbl}</span><span>${afterLbl}</span>`;
-
     // Clear and rebuild
     wrapper.innerHTML = "";
     wrapper.appendChild(before);
     wrapper.appendChild(afterWrap);
     wrapper.appendChild(handle);
     wrapper.appendChild(range);
-    wrapper.appendChild(labels);
 
     // Ensure wrapper height matches first image aspect ratio
     const setHeight = () => {

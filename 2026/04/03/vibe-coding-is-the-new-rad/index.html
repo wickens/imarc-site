@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Vibe Coding Is the New RAD</h1>
-  <p class="meta">3 Apr 2026</p>
+  <h1 class="post-title">Vibe Coding Is the New RAD</h1>
+  <p class="meta"><time datetime="2026-04-03T20:27:31.000+00:00">3 Apr 2026</time></p>
   <p><img src="/static/img/vb6-llm-ui.gif" alt="Visual Basic 6 on Windows 98"></p>
 <p>In the late 90s, the term “RAD” was everywhere in software development. This had nothing to do with being stoner movies or being totally radical however. RAD stood for “Rapid Application Development”. It described an approach centred on speed and accessibility, where tools such as Delphi from Borland and Visual Basic from Microsoft made it possible to build working applications quickly, often with far less overhead and knowledge. This stood in contrast to more traditional methods of Windows development, which typically involved working directly with the C/C++ APIs and Win32 libraries, a process that was considerably more complex and time-consuming.</p>
 <p>Visual Basic even came packaged as a “Leaning Edition” aimed at hobbyists looking to learn to code.  The name Visual Studio was called this because it was “visual” - you could design your software by using a mouse and keyboard and by laying out elements on the screen. On the web development side, software like Microsoft FrontPage and Macromedia Dreamweaver also had this goal.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

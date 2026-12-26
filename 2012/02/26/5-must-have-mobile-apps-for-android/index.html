@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I thought I’d share with you some of the apps I use most often on my phone (a HTC desire S). Here are a few links to some “must have” apps (non-games)."/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>5 Must have mobile apps for Android</h1>
-  <p class="meta">26 Feb 2012</p>
+  <h1 class="post-title">5 Must have mobile apps for Android</h1>
+  <p class="meta"><time datetime="2012-02-26T22:04:06.000+00:00">26 Feb 2012</time></p>
   <p>I thought I’d share with you some of the apps I use most often on my phone (<a href="http://www.imarc.co.uk/marcwickens/2011/05/goodbye-iphone-hello-htc-desire-s/">a HTC desire S</a>). Here are a few links to some “must have” apps (non-games).</p>
 <h2><a href="https://market.android.com/details?id=com.audible.application">Audible</a></h2>
 <p>I enjoy listening to Audiobooks while at the gym or driving, and this app makes it so easy. You can download any books you’ve purchased from Audible and the 30s rewind button and sleep timer are excellent additions. The ability to bookmark is also nice. Being owned by Amazon, I’m surprised your position and bookmarks are not backed up to the cloud (as they are when reading a book using the Kindle app) – so this means when I launch the app on my iPad I’m not in sync. Great app and great service.</p>
@@ -97,6 +100,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">

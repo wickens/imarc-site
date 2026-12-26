@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="I bought an Amazon Echo back in January, unusually late for someone who is usually an early adopter of the latest gadgets. I had visions of all the endlessly useful conversations I would have with Alexa. I would always"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>An Echo from the void</h1>
-  <p class="meta">22 Apr 2018</p>
+  <h1 class="post-title">An Echo from the void</h1>
+  <p class="meta"><time datetime="2018-04-22T11:50:49.000+00:00">22 Apr 2018</time></p>
   <p>I bought an Amazon Echo back in January, unusually late for someone who is usually an early adopter of the latest gadgets. I had visions of all the endlessly useful conversations I would have with Alexa. I would always know the traffic on my route to work, train times would be available at a shout’s notice, and any song I could think of in history would be playing moments after barking the appropriate command across the room. I was ready for the Amazon Echo lifestyle.</p>
 <p>To my surprise, and much like the Kindle, Amazon’s previous foray into selling hardware, my usage of the Echo in the months since I bought it has dwindled to be at the point where I’m seriously considering whether or not I should simply sell it. It’s very disappointing.</p>
 <p>I should state now that I have no ‘smart home’ appliances – while it’s a pretty cool demo I’ve seen at friends’ houses, I’m quite OK with setting my thermostat on a timer or pressing a light switch when I need some light. I’m even OK with opening curtains manually, and don’t get enough visitors to warrant a smart doorbell. So perhaps I’m the wrong audience.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

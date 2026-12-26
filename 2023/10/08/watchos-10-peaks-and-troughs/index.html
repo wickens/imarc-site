@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>watchOS 10: Peaks and Troughs</h1>
-  <p class="meta">8 Oct 2023</p>
+  <h1 class="post-title">watchOS 10: Peaks and Troughs</h1>
+  <p class="meta"><time datetime="2023-10-08T06:00:00.000+00:00">8 Oct 2023</time></p>
   <p><img src="/wp-content/uploads/2023/10/watchos-10.png?w=1024" alt=""></p>
 <p>Another year and <a href="https://imarc.co.uk/2020/09/27/watchos-7-after-five-years-the-apple-watch-is-hitting-its-stride-but-at-what-expense/">another update</a> to the venerable operating system that runs on millions of watches is here. This time though, it’s a mixed bag. It’s easy for us technology enthusiasts become complacent about the fact we get new features released each year for ‘free’. There is though unwritten contract between Apple and its user base that these free updates won’t regress the product that was originally purchased. Unfortunately that’s not the case with watchOS 10. While there are some fantastic new features, the overall quality appears to have dropped significantly.</p>
 <p>Let’s start with the good. The new design is a welcome change. Having dropped the original 42/38mm watches, Apple have been able to stretch their design muscle and rethink many of the core apps. Stalwarts like Activity (which incidentally has not been renamed to Fitness like its iOS sibling - <a href="https://imarc.co.uk/2021/02/18/squashing-services-into-apps/">a plus in my view</a>) now look much more modern, though there is still no way to see a map of a run or cycle on the watch itself - surprising considering the Apple Watch has shipped with a maps app since day one. The Fitness app remains the same, but now asks for confirmation when ending a workout. After eight years of not requiring one and having recorded workouts nearly every day of those eight years, this will definitely take some getting used to. The Weather app looks great, taking inspiration from its iOS counterpart. Overall, Apple have done a fantastic job with the new design.</p>
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

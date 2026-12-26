@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="Microsoft’s new search engine isn’t half bad. I’ve noticed it ranks Wikipedia,Windows Live and FaceBook profiles more prominatly than Google. There is no automatic spell-checker, or search suggestions like Google has,"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,15 +67,16 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>Bing! And the work is done</h1>
-  <p class="meta">8 Jun 2009</p>
+  <h1 class="post-title">Bing! And the work is done</h1>
+  <p class="meta"><time datetime="2009-06-08T22:53:08.000+00:00">8 Jun 2009</time></p>
   <p>Microsoft’s new search engine isn’t half bad. I’ve noticed it ranks Wikipedia,Windows Live and FaceBook profiles more prominatly than Google. There is no automatic spell-checker, or search suggestions like Google has, which is dissapointing.  I’ve also not noticed the ability to search <a href="http://www.google.com/help/features.html#keyword">synonyms</a> like Google can. The lack of a decent News agregstor is also a let down. However on search results alone, Bing is just as good, and certainly more visually attractive as Google.</p>
 <p>Where Google really comes in handy is tring to find an answer to an error message or programming query. I’ll be giving Bing a test over the next few weeks.</p>
 
   
 </article>
+
     </main>
 
     <footer class="site-footer">

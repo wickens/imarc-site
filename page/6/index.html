@@ -27,6 +27,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -40,20 +41,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -62,12 +65,40 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
-      
+    <main id="content" class="content inner">
+      <h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    
+      <li><a href="#post-1">Developer Centric Design</a></li>
+    
+      <li><a href="#post-2">Glass: Half Empty</a></li>
+    
+      <li><a href="#post-3">Google’s Native Advertising Problem</a></li>
+    
+      <li><a href="#post-4">How to Remove Clickbait Headlines From Apple News</a></li>
+    
+      <li><a href="#post-5">Fancier MacBooks Are on the Way, but You Probably Don’t Need One</a></li>
+    
+      <li><a href="#post-6">WWDC 2021: Quick Thoughts</a></li>
+    
+      <li><a href="#post-7">All News Is Breaking News</a></li>
+    
+      <li><a href="#post-8">The Tablet Dilemma: Powerful Laptop Replacement or Casual Consumption Device?</a></li>
+    
+      <li><a href="#post-9">Apple, Please Make It Easier To Report Scam Apps</a></li>
+    
+      <li><a href="#post-10">The Little Things: View Current Headphone Decibel Level on iOS</a></li>
+    
+    </ol>
+  </nav>
+</details>
 
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/10/17/developer-centric-design/">Developer Centric Design</a></h2>
+  <h2 class="post-title" id="post-1" tabindex="-1"><a href="/2021/10/17/developer-centric-design/">Developer Centric Design</a></h2>
   <p class="meta">
     <time datetime="2021-10-17T09:29:54.000+00:00">17 Oct 2021</time>
   </p>
@@ -100,10 +131,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Importantly, Apple need to learn how to <em>think like their users</em> again, and not build products simply for themselves. While I can’t claim to represent all Apple users, I’m certainly <a href="https://daringfireball.net/linked/2021/10/15/safari-15-favorites-bar">not the only one</a> who finds the new design messy and confusing.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/09/01/glass-half-empty/">Glass: Half Empty</a></h2>
+  <h2 class="post-title" id="post-2" tabindex="-1"><a href="/2021/09/01/glass-half-empty/">Glass: Half Empty</a></h2>
   <p class="meta">
     <time datetime="2021-09-01T07:56:56.000+00:00">1 Sep 2021</time>
   </p>
@@ -119,10 +149,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So is Glass for me? While I really wanted to like Glass, and I have genuinely found some great photographs on it, the staleness and sameness of the content leaves me wanting more for my £4.49/month. I’ll be checking back in a few months, hopefully by then this glass will be brimming.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/07/15/googles-native-advertising-problem/">Google’s Native Advertising Problem</a></h2>
+  <h2 class="post-title" id="post-3" tabindex="-1"><a href="/2021/07/15/googles-native-advertising-problem/">Google’s Native Advertising Problem</a></h2>
   <p class="meta">
     <time datetime="2021-07-15T19:50:15.000+00:00">15 Jul 2021</time>
   </p>
@@ -137,10 +166,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>While I’ve nothing against so called “inbound marketing” articles, they can often have genuine value (Digital Ocean’s vast array of tutorials for configuring Linux servers are some of the best on the web), it’s clear that Google has a big problem on its hand in distinguishing the cruft from the genuinely useful content.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/06/19/how-to-remove-click-bait-headlines-from-apple-news/">How to Remove Clickbait Headlines From Apple News</a></h2>
+  <h2 class="post-title" id="post-4" tabindex="-1"><a href="/2021/06/19/how-to-remove-click-bait-headlines-from-apple-news/">How to Remove Clickbait Headlines From Apple News</a></h2>
   <p class="meta">
     <time datetime="2021-06-19T06:44:50.000+00:00">19 Jun 2021</time>
   </p>
@@ -151,10 +179,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p><img src="/wp-content/uploads/2021/06/img_0069.jpg?w=1024" alt=""></p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/06/11/fancier-macbooks-are-on-the-way-but-you-probably-dont-need-one/">Fancier MacBooks Are on the Way, but You Probably Don’t Need One</a></h2>
+  <h2 class="post-title" id="post-5" tabindex="-1"><a href="/2021/06/11/fancier-macbooks-are-on-the-way-but-you-probably-dont-need-one/">Fancier MacBooks Are on the Way, but You Probably Don’t Need One</a></h2>
   <p class="meta">
     <time datetime="2021-06-11T17:39:20.000+00:00">11 Jun 2021</time>
   </p>
@@ -167,10 +194,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>So while the latest, shiniest, <em>fastest</em> laptop might seem temping, the mid-range is where the value is right now.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/06/07/wwdc-2021-quick-thoughts/">WWDC 2021: Quick Thoughts</a></h2>
+  <h2 class="post-title" id="post-6" tabindex="-1"><a href="/2021/06/07/wwdc-2021-quick-thoughts/">WWDC 2021: Quick Thoughts</a></h2>
   <p class="meta">
     <time datetime="2021-06-07T19:42:42.000+00:00">7 Jun 2021</time>
   </p>
@@ -192,10 +218,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 </ul>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/05/31/all-news-is-breaking-news/">All News Is Breaking News</a></h2>
+  <h2 class="post-title" id="post-7" tabindex="-1"><a href="/2021/05/31/all-news-is-breaking-news/">All News Is Breaking News</a></h2>
   <p class="meta">
     <time datetime="2021-05-31T09:05:56.000+00:00">31 May 2021</time>
   </p>
@@ -207,10 +232,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>While there is no doubt an audience of avid news junkies who enjoy receiving notifications about mundane events as they happen, I think there’s a larger need for alerts about serious and important events only. Please, news broadcasters, give us the choice!</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/04/25/the-tablet-dilemma-powerful-laptop-replacement-or-casual-consumption-device/">The Tablet Dilemma: Powerful Laptop Replacement or Casual Consumption Device?</a></h2>
+  <h2 class="post-title" id="post-8" tabindex="-1"><a href="/2021/04/25/the-tablet-dilemma-powerful-laptop-replacement-or-casual-consumption-device/">The Tablet Dilemma: Powerful Laptop Replacement or Casual Consumption Device?</a></h2>
   <p class="meta">
     <time datetime="2021-04-25T15:55:23.000+00:00">25 Apr 2021</time>
   </p>
@@ -224,10 +248,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>Is it a stretch? Yes. But giving the iPad the same processor as a Mac is a bold move, and that makes me hopeful that we can expect similarly bold moves from the software team over the coming year.</p>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/04/18/apple-please-make-it-easier-to-report-scam-apps/">Apple, Please Make It Easier To Report Scam Apps</a></h2>
+  <h2 class="post-title" id="post-9" tabindex="-1"><a href="/2021/04/18/apple-please-make-it-easier-to-report-scam-apps/">Apple, Please Make It Easier To Report Scam Apps</a></h2>
   <p class="meta">
     <time datetime="2021-04-18T06:04:55.000+00:00">18 Apr 2021</time>
   </p>
@@ -256,10 +279,9 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 </ul>
 
 </article>
-<hr>
 
 <article class="post-full">
-  <h2 class="post-title"><a href="/2021/04/12/the-little-things-view-current-headphone-decibel-level-on-ios/">The Little Things: View Current Headphone Decibel Level on iOS</a></h2>
+  <h2 class="post-title" id="post-10" tabindex="-1"><a href="/2021/04/12/the-little-things-view-current-headphone-decibel-level-on-ios/">The Little Things: View Current Headphone Decibel Level on iOS</a></h2>
   <p class="meta">
     <time datetime="2021-04-12T19:58:09.000+00:00">12 Apr 2021</time>
   </p>
@@ -269,7 +291,6 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 <p>To view the decibel level, you’ll first need to add the “Hearing” widget to Control Centre. You can do this by going to the Control Centre menu within the Settings app. Once you’ve added <em>Hearing</em>, the next time you swipe open Control Centre and select the newly added widget, you will see live a dB meter beneath the name of your headphones.</p>
 
 </article>
-<hr>
 
 
 

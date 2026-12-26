@@ -29,6 +29,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
     <meta name="description" content="A couple of years ago I remember reading in the technology press about how desktop software was dead, and that the web was the future. Skip forward to today and I still hear the same thing, only with the word ‘web’"/>
 
     <link rel="stylesheet" href="/static/css/site.css"/>
+    <script src="/static/js/theme.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com"/>
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin"/>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -42,20 +43,22 @@ Coded and designed by Marc Wickens. Powered by 11ty.
 
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     <header class="site-header">
       <div class="inner">
+        <button id="theme-picker" type="button" hidden></button>
         <a class="site-title" href="/">iMarc</a>
         <p class="tagline">thoughts on tech • by Marc Wickens</p>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main">
           <a href="/">Home</a>
           <a href="/archive/">Archive</a>
-          <a href="/projects">Projects</a>
+          <a href="/projects/">Projects</a>
           <a href="http://marc.wickens.org.uk">About</a>
 
           <!-- <a href="https://mandiandmarc.wickens.uk/">Wedding</a> -->
 
-          <form class="site-search" action="/search/" method="get">
+          <form class="site-search" action="/search/" method="get" role="search">
             <label for="search-input" class="visually-hidden">Search</label>
             <input id="search-input" name="q" type="search" placeholder="Search…"/>
           </form>
@@ -64,10 +67,10 @@ Coded and designed by Marc Wickens. Powered by 11ty.
       </div>
     </header>
 
-    <main class="content inner">
+    <main id="content" class="content inner">
       <article>
-  <h1>The application bandwagon?</h1>
-  <p class="meta">17 Feb 2010</p>
+  <h1 class="post-title">The application bandwagon?</h1>
+  <p class="meta"><time datetime="2010-02-17T22:30:47.000+00:00">17 Feb 2010</time></p>
   <p>A couple of years ago I remember reading in the technology press about how desktop software was dead, and that the web was the future. Skip forward to today and I still hear the same thing, only with the word ‘web’ replaced with ‘cloud’ – cloud being a buzzword, simply meaning some server, somewhere.</p>
 <p>I liked that promise, in a world where Microsoft Outlook takes about 10 times longer than the combination of Google Chrome and Gmail to load, web based software certainly seems to me to be the future. So I was surprised today when I discovered that the BBC is launching some new pieces of client software for mobile phones. These days, all the major web sites have their own ‘app’ – The Guardian, RadioTimes, WordPress, even the White House to name just a few examples – yet nearly all of those apps could work just fine in the web browser. Does this mean the web application is dead? I pondered this, and came to the conclusion that no, web apps aren’t dead. The fact that The Guardian and The Whitehouse haven’t released an application for Windows or MacOSX tells me that this is just a mobile thing, and that installable applications are perhaps easier to use than web sites, with their caching, gestures and smooth animations. The BBC’s applications will feature high-quality flash, something Apple don’t allow inside the iPhone’s web browser so that’s probably their reasoning. Installable applications (on the iPhone in particular) create a desktop presence, you can bet that people who’ve installed The Guardian’s app visit The Guardian more often that those who have a bookmark buried away somewhere, or type the address manually, so there is added benefit to the content provider. Of course, as the Windows Quick Launch area taught us, too much branding on the desktop can get annoying, so maybe it is a fad after all, and we’ll all be using web based mobile apps in 2 years time?</p>
 
@@ -81,6 +84,7 @@ Coded and designed by Marc Wickens. Powered by 11ty.
   </p>
   
 </article>
+
     </main>
 
     <footer class="site-footer">
