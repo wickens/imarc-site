@@ -43,6 +43,13 @@ module.exports = function (eleventyConfig) {
 
     eleventyConfig.setLibrary("md", md);
 
+    // Each post starts its footnotes at 1. Scope the generated anchors only
+    // when rendering several posts together, preserving standalone deep links.
+    eleventyConfig.addFilter("scopeFootnotes", (html, postNumber) =>
+        html.replace(/\b(id|href)="(#?fn(?:ref)?)(\d+(?::\d+)?)"/g,
+            (_, attribute, prefix, number) => `${attribute}="${prefix}-post-${postNumber}-${number}"`)
+    );
+
     /* ---------------- Date filters ---------------- */
     function toDate(d) {
         return (d instanceof Date) ? d : new Date(d);

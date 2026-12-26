@@ -6,20 +6,27 @@ pagination:
   alias: posts
 permalink: "{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber + 1 }}/{% else %}index.html{% endif %}"
 ---
-{% if pagination.pageNumber == 0 %}
-<!--   <h1 class="visually-hidden">Latest posts</h1> -->
-{% endif %}
+<h1 class="visually-hidden">Posts</h1>
+<details class="post-index">
+  <summary>Jump to a post</summary>
+  <nav aria-label="Jump to a post">
+    <ol>
+    {% for post in posts %}
+      <li><a href="#post-{{ loop.index }}">{{ post.data.title }}</a></li>
+    {% endfor %}
+    </ol>
+  </nav>
+</details>
 
 {% for post in posts %}
 <article class="post-full">
-  <h2 class="post-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+  <h2 class="post-title" id="post-{{ loop.index }}" tabindex="-1"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
   <p class="meta">
     <time datetime="{{ post.date | isoDate }}">{{ post.date | date }}</time>
   </p>
 
-  {{ post.templateContent | safe }}
+  {{ post.templateContent | scopeFootnotes(loop.index) | safe }}
 </article>
-<hr>
 {% endfor %}
 
 {% if pagination.href.next %}
